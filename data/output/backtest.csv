@@ -1,0 +1,5 @@
+model,median_error_%,mean_error_%,within_10%_of_actual
+lstm_plain,3.5,6.72,83.3
+lstm_trend,3.7,6.74,83.13
+no_change,3.78,7.67,79.72
+recent_trend,4.24,7.24,80.68

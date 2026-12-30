@@ -1,0 +1,26 @@
+{
+  "model": "lstm_plain",
+  "data_up_to": 2025,
+  "backtest": {
+    "lstm_plain": {
+      "median_error_%": 3.5,
+      "mean_error_%": 6.72,
+      "within_10%_of_actual": 83.3
+    },
+    "lstm_trend": {
+      "median_error_%": 3.7,
+      "mean_error_%": 6.74,
+      "within_10%_of_actual": 83.13
+    },
+    "no_change": {
+      "median_error_%": 3.78,
+      "mean_error_%": 7.67,
+      "within_10%_of_actual": 79.72
+    },
+    "recent_trend": {
+      "median_error_%": 4.24,
+      "mean_error_%": 7.24,
+      "within_10%_of_actual": 80.68
+    }
+  }
+}
