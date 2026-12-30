@@ -1,0 +1,136 @@
+:root {
+  --indigo: #6F71A3;
+  --blue: #7C8DBE;
+  --sky: #C5D9ED;
+  --cream: #FFF5D4;
+  --peach: #FFE7BD;
+  --coral: #F0AD8E;
+  --rose: #BA7590;
+  --plum: #A1689E;
+  --ink: #2F3050;   /* dark shade of indigo, so text stays readable */
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--ink);
+  background: linear-gradient(135deg, var(--sky), var(--cream) 55%, var(--peach));
+}
+
+main {
+  width: 100%;
+  max-width: 560px;
+  padding: 32px;
+  background: var(--white);
+  border-top: 8px solid;
+  border-image: linear-gradient(90deg, var(--indigo), var(--blue), var(--plum), var(--rose), var(--coral)) 1;
+  box-shadow: 0 16px 40px rgba(111, 113, 163, 0.25);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--indigo);
+}
+
+#status {
+  margin: 0 0 24px;
+  font-size: 0.85rem;
+  text-align: center;
+  color: var(--indigo);
+}
+
+/* From and To sit side by side; Amount and Year take the full width */
+#form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+#form p {
+  margin: 0;
+  min-width: 0;
+}
+
+#form p:first-child,
+#form p:last-child {
+  grid-column: 1 / -1;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--indigo);
+}
+
+label br {
+  display: none;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--white);
+  border: 2px solid var(--sky);
+  border-radius: 8px;
+}
+
+input:hover,
+select:hover {
+  border-color: var(--blue);
+}
+
+input:focus,
+select:focus {
+  outline: 3px solid var(--plum);
+  outline-offset: 1px;
+}
+
+#result {
+  display: block;
+  padding: 20px;
+  font-size: 1.2rem;
+  text-align: center;
+  background: var(--cream);
+  border: 2px solid var(--coral);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+#result:empty {
+  display: none;
+}
+
+small {
+  display: block;
+  text-align: center;
+  color: var(--indigo);
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 24px 18px;
+  }
+
+  #form {
+    grid-template-columns: 1fr;
+  }
+}
