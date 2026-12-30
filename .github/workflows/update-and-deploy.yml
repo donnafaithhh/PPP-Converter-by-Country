@@ -1,0 +1,60 @@
+name: Update data and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 3 1 * *"   # 1st of every month, 03:00 UTC
+  workflow_dispatch:        # "Run workflow" button
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        if: github.event_name != 'push'
+        with:
+          python-version: "3.12"
+
+      - name: Download new data and retrain
+        if: github.event_name != 'push'
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install numpy pandas xlrd openpyxl
+          curl -fL --retry 3 -o data/PA.NUS.PPP.xls "https://api.worldbank.org/v2/en/indicator/PA.NUS.PPP?downloadformat=excel"
+          python data/predict_future_ppp.py
+
+      - name: Save the new data in the repository
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/PA.NUS.PPP.xls data/output
+          git diff --cached --quiet || (git commit -m "Update PPP data" && git push)
+
+      - name: Collect the website files
+        run: |
+          mkdir -p _site/data/output
+          cp index.html _site/
+          cp -r src _site/
+          cp data/output/ppp_all_countries.csv _site/data/output/
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

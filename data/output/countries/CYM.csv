@@ -1,0 +1,24 @@
+country_code,country_name,year,ppp,type,low_80,high_80
+CYM,Cayman Islands,2006,0.96515473,actual,,
+CYM,Cayman Islands,2007,0.96857137,actual,,
+CYM,Cayman Islands,2008,0.97922398,actual,,
+CYM,Cayman Islands,2009,0.97916165,actual,,
+CYM,Cayman Islands,2010,0.96540813,actual,,
+CYM,Cayman Islands,2011,0.94153792,actual,,
+CYM,Cayman Islands,2012,0.96690504,actual,,
+CYM,Cayman Islands,2013,0.98344453,actual,,
+CYM,Cayman Islands,2014,0.99439361,actual,,
+CYM,Cayman Islands,2015,0.99437222,actual,,
+CYM,Cayman Islands,2016,0.98713274,actual,,
+CYM,Cayman Islands,2017,0.98079437,actual,,
+CYM,Cayman Islands,2018,0.97320485,actual,,
+CYM,Cayman Islands,2019,1.011659,actual,,
+CYM,Cayman Islands,2020,1.0377614,actual,,
+CYM,Cayman Islands,2021,0.97142166,actual,,
+CYM,Cayman Islands,2022,0.94226704,actual,,
+CYM,Cayman Islands,2023,0.94334734,actual,,
+CYM,Cayman Islands,2024,0.94261798,actual,,
+CYM,Cayman Islands,2025,0.92848098,actual,,
+CYM,Cayman Islands,2026,0.92134692,forecast,0.88565427,0.96612795
+CYM,Cayman Islands,2027,0.91467197,forecast,0.85730859,0.99208388
+CYM,Cayman Islands,2028,0.90792424,forecast,0.81950061,1.0186256
