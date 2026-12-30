@@ -178,3 +178,16 @@ small {
 body {
   padding-bottom: 24px;
 }
+
+/* Failsafe messages */
+input[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border-color: #B3261E;
+}
+
+.field-error {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #B3261E;
+}

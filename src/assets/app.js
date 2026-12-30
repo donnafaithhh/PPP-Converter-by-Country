@@ -13,14 +13,16 @@ function splitLine(line) {
 }
 
 async function loadCsv() {
-  const response = await fetch(CSV_URL, { cache: "no-store" });
+  const response = await fetch(CSV_URL, { cache: "no-store", signal: AbortSignal.timeout(8000) });
   if (!response.ok) throw new Error("ppp_all_countries.csv was not found");
   data = {};
   for (const line of (await response.text()).trim().split(/\r?\n/).slice(1)) {
     const [code, name, year, ppp, type] = splitLine(line);
+    if (!code || !name || !(Number(ppp) > 0)) continue;  // skips broken rows
     data[code] ??= { name, years: {} };
     data[code].years[year] = { ppp: Number(ppp), type };
   }
+  if (!Object.keys(data).length) throw new Error("the data file has no usable rows");
   fillMenus();
   convert();
 }
@@ -46,31 +48,39 @@ function fillMenus() {
 }
 
 function convert() {
-  const from = data[$("from").value];
-  const to = data[$("to").value];
-  const year = $("year").value;
-  const amount = $("amount").valueAsNumber;
-  if (!from || !to) return;
+  if (!Object.keys(data).length) return;  // still loading
+  const from = $("from").value;
+  const to = $("to").value;
+  const year = Number($("year").value);
+  const series = Object.fromEntries(Object.entries(data).map(([code, country]) =>
+    [code, Object.fromEntries(Object.entries(country.years).map(([y, row]) => [y, row.ppp]))]));
+  const result = PPPFailsafes.convert({ amount: $("amount").value, from, to, year }, series);
 
-  const a = from.years[year];
-  const b = to.years[year];
-  if (!(amount >= 0)) {
-    $("result").textContent = "Enter an amount.";
-  } else if (!a || !b) {
-    $("result").textContent = `No data for ${(a ? to : from).name} in ${year}.`;
-  } else {
-    const value = (amount * b.ppp) / a.ppp;
-    const note = a.type === "forecast" || b.type === "forecast" ? " (forecast)" : "";
-    const show = (n) => n.toLocaleString(undefined, { maximumFractionDigits: 2 });
-    $("result").textContent =
-      `${show(amount)} in ${from.name} has about the same buying power as ` +
-      `${show(value)} in ${to.name}'s currency, ${year}${note}.`;
+  for (const id of ["amount", "from", "to", "year"]) {
+    $(id).setAttribute("aria-invalid", String(!result.ok && result.field === id));
   }
+  if (!result.ok) {
+    $("result").textContent = result.message;
+    return;
+  }
+
+  // Was either figure used (the newest one up to this year) a forecast?
+  const forecast = [from, to].some((code) => {
+    const used = Object.keys(data[code].years).filter((y) => y <= year).sort().pop();
+    return data[code].years[used].type === "forecast";
+  });
+  const notes = result.warnings.map((w) =>
+    w.replace(/^([A-Z]{3}):/, (match, code) => `${data[code].name}:`));
+  const show = (n) => n.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  $("result").textContent =
+    `${show(PPPFailsafes.parseAmount($("amount").value).value)} in ${data[from].name} has about ` +
+    `the same buying power as ${show(result.value)} in ${data[to].name}'s currency, ` +
+    `${year}${forecast ? " (forecast)" : ""}. ${notes.join(" ")}`;
 }
 
 // Replaces saved values with the World Bank's current actual figures
 async function loadLatest() {
-  const response = await fetch(API_URL);
+  const response = await fetch(API_URL, { signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error(`World Bank returned ${response.status}`);
   const rows = (await response.json())[1];
   if (!rows) throw new Error("World Bank sent no data");
