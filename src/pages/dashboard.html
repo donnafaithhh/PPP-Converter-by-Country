@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PPP Dashboard</title>
+  <link rel="stylesheet" href="../styles/index.css">
+  <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+<body class="dashboard">
+  <header class="site-header">
+    <a class="brand" href="../../index.html">PPP by Country</a>
+    <nav>
+      <a href="../../index.html">Converter</a>
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <section class="top">
+      <div>
+        <h1>PPP Dashboard</h1>
+        <p><span id="home-name">Philippines</span> and neighboring countries</p>
+        <p id="status">Loading...</p>
+      </div>
+      <div>
+        <div id="cards" class="cards"></div>
+        <label class="amount"><span>Declare <span class="home-code">PHP</span> amount here:</span>
+          <input id="amount" type="number" min="0" step="any" value="50000">
+        </label>
+      </div>
+    </section>
+
+    <section class="controls">
+      <label>Home country and currency
+        <select id="home"></select>
+      </label>
+      <label>Compare with
+        <select id="scope">
+          <option value="near">Neighbors</option>
+          <option value="all">All countries</option>
+        </select>
+      </label>
+    </section>
+
+    <div class="grid">
+      <section class="panel">
+        <h2>Where could I move for work?</h2>
+        <p class="hint">Score: 70% income per person (PPP, so prices are already counted) and
+          30% low unemployment. It does not check visas, licensing, actual salaries for your
+          job, or how foreigners are treated.</p>
+        <div class="table-box">
+          <table>
+            <thead><tr><th>Country</th><th>Income vs home</th><th>Unemployment</th><th>Score</th></tr></thead>
+            <tbody id="migrate"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Where does my money go further on vacation?</h2>
+        <p class="hint">How much more (or less) your money buys there than at home, after
+          exchanging it. Averages for the whole economy, not tourist prices.
+          Excludes some countries with unreliable exchange rates.</p>
+        <div id="vacation" class="bars"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Price levels compared with home</h2>
+        <p class="hint">100 = same prices as home. Higher means more expensive.</p>
+        <div id="prices" class="bars"></div>
+      </section>
+
+      <section class="panel">
+        <h2>PPP over time</h2>
+        <label>Country <select id="trend-country"></select></label>
+        <p class="hint" id="trend-caption"></p>
+        <svg id="trend" viewBox="0 0 520 260" role="img" aria-label="PPP trend line chart"></svg>
+        <p class="hint">Solid line: actual. Dashed line: forecast.</p>
+      </section>
+    </div>
+
+    <p class="source">Source: World Bank (PPP, official exchange rate, GDP per capita PPP,
+      ILO-modeled unemployment). Forecasts are model estimates.</p>
+  </div>
+
+  <script src="../assets/dashboard.js"></script>
+</body>
+</html>
