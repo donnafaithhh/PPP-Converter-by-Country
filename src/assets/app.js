@@ -38,7 +38,7 @@ function fillMenus() {
   const countries = Object.entries(data)
     .map(([code, country]) => [code, country.name])
     .sort((a, b) => a[1].localeCompare(b[1]));
-  fillSelect($("from"), countries, "USA");
+  fillSelect($("from"), countries, "SGP");
   fillSelect($("to"), countries, "PHL");
 
   const years = [...new Set(Object.values(data).flatMap((c) => Object.keys(c.years)))]

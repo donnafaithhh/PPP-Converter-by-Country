@@ -50,3 +50,18 @@ test("error 10: data fails to load", async () => {
   assert.equal(r.ok, false);
   assert.equal(r.field, "data");
 });
+
+const { parseAmount } = require("../src/assets/failsafes.js");
+
+test("calculations", () => {
+  for (const [input, value] of [["=12*6000", 72000], ["12 * 6,000", 72000], ["=(100+50)*2", 300],
+    ["=1000/4-50", 200], ["=2+3*4", 14]]) {
+    assert.equal(parseAmount(input).value, value, input);
+  }
+});
+
+test("bad calculations", () => {
+  for (const input of ["=", "=12*", "=(1+2", "=1/0", "=0/0", "=5-10", "=alert(1)", "=1,00+1", "=2**3"]) {
+    assert.equal(parseAmount(input).ok, false, input);
+  }
+});

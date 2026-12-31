@@ -5,14 +5,50 @@
   const has = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
   const fail = (field, message) => ({ ok: false, field, message });
 
+  // Safe calculator for + - * / and parentheses. Returns NaN if invalid.
+  // Deliberately avoids eval(), which would run any code typed into the box.
+  function calculate(text) {
+    const tokens = text.match(/\d[\d,]*(\.\d+)?|\.\d+|\S/g) || [];
+    let at = 0;
+    function sum() {
+      let value = product();
+      while (tokens[at] === "+" || tokens[at] === "-") {
+        value = tokens[at++] === "+" ? value + product() : value - product();
+      }
+      return value;
+    }
+    function product() {
+      let value = factor();
+      while (tokens[at] === "*" || tokens[at] === "/") {
+        value = tokens[at++] === "*" ? value * factor() : value / factor();
+      }
+      return value;
+    }
+    function factor() {
+      const token = tokens[at++];
+      if (token === "-") return -factor();
+      if (token === "+") return factor();
+      if (token === "(") {
+        const value = sum();
+        return tokens[at++] === ")" ? value : NaN;
+      }
+      // Plain digits, or correctly grouped thousands, with optional decimals.
+      return /^((\d+|\d{1,3}(,\d{3})+)(\.\d+)?|\.\d+)$/.test(token)
+        ? Number(token.replace(/,/g, "")) : NaN;
+    }
+    const value = sum();
+    return at === tokens.length ? value : NaN;
+  }
+
   function parseAmount(raw) {
-    const text = String(raw ?? "").trim();
+    const text = String(raw ?? "").trim().replace(/^=/, "").trim();
     if (!text) return fail("amount", "Enter an amount.");
-    if (text.startsWith("-")) return fail("amount", "Amount cannot be negative.");
-    // Plain digits, or correctly grouped thousands, with optional decimals.
-    if (!/^(\d+|\d{1,3}(,\d{3})+)(\.\d+)?$/.test(text))
-      return fail("amount", "Use numbers only, for example 1,500.50.");
-    const value = Number(text.replace(/,/g, ""));
+    if (text.length > 100) return fail("amount", "That calculation is too long.");
+    const value = calculate(text);
+    if (Number.isNaN(value))
+      return fail("amount", "Enter a number or a calculation, for example =12*6000.");
+    if (!Number.isFinite(value)) return fail("amount", "You cannot divide by zero.");
+    if (value < 0) return fail("amount", "Amount cannot be negative.");
     if (value > MAX_AMOUNT) return fail("amount", "Amount is too large (limit: 1 trillion).");
     return { ok: true, value };
   }

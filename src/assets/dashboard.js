@@ -142,14 +142,14 @@ function drawPrices() {
   // Vacation: 2 means your money buys twice as much as at home
   const vacation = list
     .map((r) => ({ iso: r.iso, value: home / r.level, style: home > r.level ? "good" : "bad" }))
-    .sort((a, b) => b.value - a.value).slice(0, 10);
+    .sort((a, b) => b.value - a.value).slice(0, 6);
   drawBars($("vacation"), vacation, (v) => `${v.toFixed(2)}x`);
 
   const prices = list
     .map((r) => ({ iso: r.iso, value: (r.level / home) * 100, style: r.level < home ? "good" : "bad" }))
     .sort((a, b) => a.value - b.value);
-  // With all countries, show the 6 cheapest and 6 most expensive
-  drawBars($("prices"), prices.length > 14 ? [...prices.slice(0, 6), ...prices.slice(-6)] : prices,
+  // Show 6 countries: the 3 cheapest and 3 most expensive
+  drawBars($("prices"), prices.length > 6 ? [...prices.slice(0, 3), ...prices.slice(-3)] : prices,
     (v) => v.toFixed(0));
 }
 
@@ -167,7 +167,7 @@ function drawMigration() {
 
   const top = all.filter((r) => pool.includes(r.iso))
     .map((r) => ({ ...r, score: 0.7 * rank(r.gdp, gdps) + 0.3 * rank(-r.out, outs) }))
-    .sort((a, b) => b.score - a.score).slice(0, 10);
+    .sort((a, b) => b.score - a.score).slice(0, 5);
 
   $("migrate").replaceChildren(...top.map((r) => {
     const tr = document.createElement("tr");
