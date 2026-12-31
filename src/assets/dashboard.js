@@ -44,23 +44,25 @@ function splitLine(line) {
 }
 
 async function loadCsv() {
-  const response = await fetch(CSV_URL, { cache: "no-store" });
+  const response = await fetch(CSV_URL, { cache: "no-store", signal: AbortSignal.timeout(8000) });
   if (!response.ok) throw new Error("ppp_all_countries.csv was not found");
   for (const line of (await response.text()).trim().split(/\r?\n/).slice(1)) {
     const [iso, name, year, value, type] = splitLine(line);
+    if (!iso || !name || !(Number(value) > 0)) continue;  // skips broken rows
     names[iso] = name;
     (ppp[iso] ??= {})[year] = { value: Number(value), type };
   }
+  if (!Object.keys(names).length) throw new Error("the data file has no usable rows");
 }
 
 async function loadIndicator(id) {
-  const response = await fetch(`${API}${id}?format=json&per_page=20000&date=2018:2040`);
+  const response = await fetch(`${API}${id}?format=json&per_page=20000&date=2018:2040`, { signal: AbortSignal.timeout(20000) });
   const rows = response.ok ? (await response.json())[1] : null;
   if (!rows) throw new Error(`no data for ${id}`);
   const result = {};
   for (const row of rows) {
     const iso = row.countryiso3code;
-    if (names[iso] && row.value !== null) (result[iso] ??= {})[row.date] = row.value;
+    if (names[iso] && row.value > 0) (result[iso] ??= {})[row.date] = row.value;
   }
   return result;
 }
@@ -87,8 +89,11 @@ function others() {
 function drawCards() {
   const home = $("home").value;
   const year = String(new Date().getFullYear());
-  const amount = Math.max($("amount").valueAsNumber || 0, 0);
-  const targets = [...CARDS, "PHL", "THA"].filter((iso) => iso !== home).slice(0, 4);
+  const parsed = PPPFailsafes.parseAmount($("amount").value);
+  const amount = parsed.value;
+  $("amount-error").textContent = parsed.ok ? "" : parsed.message;
+  $("amount").setAttribute("aria-invalid", String(!parsed.ok));
+  const targets = [...CARDS, "PHL", "THA"].filter((iso) => iso !== home && names[iso]).slice(0, 4);
 
   $("home-name").textContent = names[home];
   document.querySelector(".home-code").textContent = code(home);
@@ -98,10 +103,10 @@ function drawCards() {
     const card = document.createElement("div");
     card.className = "card";
     const big = document.createElement("strong");
-    big.textContent = from && to ? `${number((amount * to.value) / from.value)} ${code(iso)}` : "No data";
+    big.textContent = parsed.ok && from && to ? `${number((amount * to.value) / from.value)} ${code(iso)}` : parsed.ok ? "No data" : "-";
     const small = document.createElement("span");
     const forecast = from?.type === "forecast" || to?.type === "forecast";
-    small.textContent = `${number(amount)} ${code(home)} in ${names[iso]} ` +
+    small.textContent = `${parsed.ok ? `${number(amount)} ${code(home)} in ` : ""}${names[iso]} ` +
       `(PPP adjusted, ${year}${forecast ? " forecast" : ""})`;
     card.append(big, small);
     return card;
@@ -137,14 +142,14 @@ function drawPrices() {
   // Vacation: 2 means your money buys twice as much as at home
   const vacation = list
     .map((r) => ({ iso: r.iso, value: home / r.level, style: home > r.level ? "good" : "bad" }))
-    .sort((a, b) => b.value - a.value).slice(0, 10);
+    .sort((a, b) => b.value - a.value).slice(0, 6);
   drawBars($("vacation"), vacation, (v) => `${v.toFixed(2)}x`);
 
   const prices = list
     .map((r) => ({ iso: r.iso, value: (r.level / home) * 100, style: r.level < home ? "good" : "bad" }))
     .sort((a, b) => a.value - b.value);
-  // With all countries, show the 6 cheapest and 6 most expensive
-  drawBars($("prices"), prices.length > 14 ? [...prices.slice(0, 6), ...prices.slice(-6)] : prices,
+  // Show 6 countries: the 3 cheapest and 3 most expensive
+  drawBars($("prices"), prices.length > 6 ? [...prices.slice(0, 3), ...prices.slice(-3)] : prices,
     (v) => v.toFixed(0));
 }
 
@@ -162,7 +167,7 @@ function drawMigration() {
 
   const top = all.filter((r) => pool.includes(r.iso))
     .map((r) => ({ ...r, score: 0.7 * rank(r.gdp, gdps) + 0.3 * rank(-r.out, outs) }))
-    .sort((a, b) => b.score - a.score).slice(0, 10);
+    .sort((a, b) => b.score - a.score).slice(0, 5);
 
   $("migrate").replaceChildren(...top.map((r) => {
     const tr = document.createElement("tr");
@@ -214,6 +219,7 @@ function drawTrend() {
 }
 
 function drawAll() {
+  if (!Object.keys(names).length) return;  // still loading or failed to load
   drawCards();
   drawPrices();
   drawMigration();

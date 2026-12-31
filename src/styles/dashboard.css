@@ -222,3 +222,39 @@ tbody tr:nth-child(-n + 3) {
     padding: 6px 3px;
   }
 }
+
+/* Compact top row: work table and PPP trend */
+.panel:has(#migrate),
+.panel:has(#trend) {
+  padding: 14px 16px;
+}
+
+.panel:has(#migrate) {
+  align-self: start;  /* box ends where the table ends */
+}
+
+.panel:has(#migrate) th,
+.panel:has(#migrate) td {
+  padding-block: 4px;
+}
+
+.panel:has(#trend) select {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  margin: 0 0 0 6px;
+  padding: 4px 8px;
+}
+
+.panel:has(#trend) .hint {
+  margin: 4px 0;
+}
+
+#trend {
+  display: block;
+  max-height: 170px;
+}
+
+#trend text {
+  font-size: 17px;  /* stays readable in the smaller chart */
+}

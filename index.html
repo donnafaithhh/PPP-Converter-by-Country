@@ -21,18 +21,19 @@
 
   <form id="form">
     <p><label>Amount (in the "from" country's currency)<br>
-      <input id="amount" type="number" min="0" step="any" value="1000" required></label></p>
+      <input id="amount" type="text" inputmode="text" value="6000" autocomplete="off" required></label></p>
     <p><label>From<br><select id="from"></select></label></p>
     <p><label>To<br><select id="to"></select></label></p>
     <p><label>Year<br><select id="year"></select></label></p>
   </form>
 
-  <p><strong id="result"></strong></p>
+  <p><strong id="result" aria-live="polite"></strong></p>
   <p><small>Source: World Bank, indicator PA.NUS.PPP. Forecasts are model estimates.
     PPP conversion is not a market exchange rate.</small></p>
 
   </main>
 
+  <script src="src/assets/failsafes.js"></script>
   <script src="src/assets/app.js"></script>
 </body>
 </html>

@@ -26,8 +26,9 @@
       <div>
         <div id="cards" class="cards"></div>
         <label class="amount"><span>Declare <span class="home-code">PHP</span> amount here:</span>
-          <input id="amount" type="number" min="0" step="any" value="50000">
+          <input id="amount" type="text" inputmode="decimal" value="50000" autocomplete="off" aria-describedby="amount-error">
         </label>
+        <p id="amount-error" class="field-error" role="alert"></p>
       </div>
     </section>
 
@@ -58,11 +59,11 @@
       </section>
 
       <section class="panel">
-        <h2>Where does my money go further on vacation?</h2>
-        <p class="hint">How much more (or less) your money buys there than at home, after
-          exchanging it. Averages for the whole economy, not tourist prices.
-          Excludes some countries with unreliable exchange rates.</p>
-        <div id="vacation" class="bars"></div>
+        <h2>PPP over time</h2>
+        <label>Country <select id="trend-country"></select></label>
+        <p class="hint" id="trend-caption"></p>
+        <svg id="trend" viewBox="0 0 520 260" role="img" aria-label="PPP trend line chart"></svg>
+        <p class="hint">Solid line: actual. Dashed line: forecast.</p>
       </section>
 
       <section class="panel">
@@ -72,11 +73,11 @@
       </section>
 
       <section class="panel">
-        <h2>PPP over time</h2>
-        <label>Country <select id="trend-country"></select></label>
-        <p class="hint" id="trend-caption"></p>
-        <svg id="trend" viewBox="0 0 520 260" role="img" aria-label="PPP trend line chart"></svg>
-        <p class="hint">Solid line: actual. Dashed line: forecast.</p>
+        <h2>Where does my money go further on vacation?</h2>
+        <p class="hint">How much more (or less) your money buys there than at home, after
+          exchanging it. Averages for the whole economy, not tourist prices.
+          Excludes some countries with unreliable exchange rates.</p>
+        <div id="vacation" class="bars"></div>
       </section>
     </div>
 
@@ -84,6 +85,7 @@
       ILO-modeled unemployment). Forecasts are model estimates.</p>
   </div>
 
+  <script src="../assets/failsafes.js"></script>
   <script src="../assets/dashboard.js"></script>
 </body>
 </html>
