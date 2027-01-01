@@ -35,9 +35,9 @@ ABW,Aruba,2022,1.3255273,actual,,
 ABW,Aruba,2023,1.3144839,actual,,
 ABW,Aruba,2024,1.3174357,actual,,
 ABW,Aruba,2025,1.3116125,actual,,
-ABW,Aruba,2026,1.3047428,forecast,1.2652943,1.353758
-ABW,Aruba,2027,1.2973268,forecast,1.2336511,1.3818664
-ABW,Aruba,2028,1.2891229,forecast,1.1904615,1.409677
+ABW,Aruba,2026,1.3047428,forecast,1.2652943,1.3537579
+ABW,Aruba,2027,1.2973268,forecast,1.2336517,1.3818664
+ABW,Aruba,2028,1.2891229,forecast,1.1904616,1.409677
 AFG,Afghanistan,2000,10.19987,actual,,
 AFG,Afghanistan,2001,8.8007175,actual,,
 AFG,Afghanistan,2002,9.1968883,actual,,
@@ -63,10 +63,10 @@ AFG,Afghanistan,2021,14.587942,actual,,
 AFG,Afghanistan,2022,14.900332,actual,,
 AFG,Afghanistan,2023,14.788752,actual,,
 AFG,Afghanistan,2024,13.232057,actual,,
-AFG,Afghanistan,2025,12.979003,forecast,12.326118,13.809133
-AFG,Afghanistan,2026,12.753768,forecast,11.719099,14.181732
-AFG,Afghanistan,2027,12.583684,forecast,11.007187,14.624393
-AFG,Afghanistan,2028,12.438304,forecast,10.88002,14.455436
+AFG,Afghanistan,2025,12.979003,forecast,12.326118,13.80913
+AFG,Afghanistan,2026,12.753768,forecast,11.719108,14.181732
+AFG,Afghanistan,2027,12.583684,forecast,11.007188,14.624393
+AFG,Afghanistan,2028,12.438303,forecast,10.880021,14.455436
 AGO,Angola,1990,1.0819094e-08,actual,,
 AGO,Angola,1991,2.1590713e-08,actual,,
 AGO,Angola,1992,1.2170048e-07,actual,,
@@ -103,9 +103,9 @@ AGO,Angola,2022,191.89616,actual,,
 AGO,Angola,2023,220.82628,actual,,
 AGO,Angola,2024,275.54133,actual,,
 AGO,Angola,2025,320.58439,actual,,
-AGO,Angola,2026,363.4672,forecast,347.30072,383.88443
-AGO,Angola,2027,403.53197,forecast,374.5301,443.10676
-AGO,Angola,2028,441.30857,forecast,392.19106,503.82522
+AGO,Angola,2026,363.4672,forecast,347.30073,383.88436
+AGO,Angola,2027,403.53197,forecast,374.53036,443.10675
+AGO,Angola,2028,441.30856,forecast,392.19109,503.82521
 ALB,Albania,1990,2.2668242,actual,,
 ALB,Albania,1991,2.9713831,actual,,
 ALB,Albania,1992,9.6737981,actual,,
@@ -142,9 +142,9 @@ ALB,Albania,2022,39.607925,actual,,
 ALB,Albania,2023,39.454785,actual,,
 ALB,Albania,2024,39.66725,actual,,
 ALB,Albania,2025,39.980538,actual,,
-ALB,Albania,2026,39.90154,forecast,38.685957,41.412309
-ALB,Albania,2027,39.765511,forecast,37.799044,42.377458
-ALB,Albania,2028,39.614973,forecast,36.56061,43.34953
+ALB,Albania,2026,39.90154,forecast,38.685958,41.412303
+ALB,Albania,2027,39.765511,forecast,37.799061,42.377458
+ALB,Albania,2028,39.614972,forecast,36.560611,43.34953
 AND,Andorra,1990,0.48116919,actual,,
 AND,Andorra,1991,0.49770746,actual,,
 AND,Andorra,1992,0.51927396,actual,,
@@ -181,9 +181,9 @@ AND,Andorra,2022,0.58834143,actual,,
 AND,Andorra,2023,0.60306631,actual,,
 AND,Andorra,2024,0.60482666,actual,,
 AND,Andorra,2025,0.61333405,actual,,
-AND,Andorra,2026,0.61301447,forecast,0.59399452,0.63666825
-AND,Andorra,2027,0.61157902,forecast,0.58078282,0.65252784
-AND,Andorra,2028,0.60954484,forecast,0.56170235,0.66813532
+AND,Andorra,2026,0.61301447,forecast,0.59399452,0.63666817
+AND,Andorra,2027,0.61157902,forecast,0.58078309,0.65252784
+AND,Andorra,2028,0.60954484,forecast,0.56170238,0.66813532
 ARE,United Arab Emirates,1990,1.1084988,actual,,
 ARE,United Arab Emirates,1991,1.0809309,actual,,
 ARE,United Arab Emirates,1992,1.0759414,actual,,
@@ -220,9 +220,9 @@ ARE,United Arab Emirates,2022,2.483557,actual,,
 ARE,United Arab Emirates,2023,2.3465496,actual,,
 ARE,United Arab Emirates,2024,2.3885796,actual,,
 ARE,United Arab Emirates,2025,2.313029,actual,,
-ARE,United Arab Emirates,2026,2.297181,forecast,2.152316,2.4841416
-ARE,United Arab Emirates,2027,2.284113,forecast,2.0527873,2.611482
-ARE,United Arab Emirates,2028,2.2744738,forecast,1.9209469,2.7495136
+ARE,United Arab Emirates,2026,2.297181,forecast,2.152316,2.484141
+ARE,United Arab Emirates,2027,2.2841129,forecast,2.0527893,2.611482
+ARE,United Arab Emirates,2028,2.2744738,forecast,1.9209471,2.7495136
 ARG,Argentina,1990,0.29393947,actual,,
 ARG,Argentina,1991,0.68380638,actual,,
 ARG,Argentina,1992,0.77602325,actual,,
@@ -259,9 +259,9 @@ ARG,Argentina,2022,61.189344,actual,,
 ARG,Argentina,2023,140.80165,actual,,
 ARG,Argentina,2024,419.71217,actual,,
 ARG,Argentina,2025,568.53196,actual,,
-ARG,Argentina,2026,732.41475,forecast,639.31838,862.33531
-ARG,Argentina,2027,891.15491,forecast,713.13349,1178.5652
-ARG,Argentina,2028,1035.1502,forecast,727.59284,1537.8745
+ARG,Argentina,2026,732.41475,forecast,639.31841,862.33484
+ARG,Argentina,2027,891.15491,forecast,713.13496,1178.5652
+ARG,Argentina,2028,1035.1502,forecast,727.59303,1537.8745
 ARM,Armenia,1990,0.0051311814,actual,,
 ARM,Armenia,1991,0.008903526,actual,,
 ARM,Armenia,1992,0.058220667,actual,,
@@ -298,9 +298,9 @@ ARM,Armenia,2022,149.44996,actual,,
 ARM,Armenia,2023,148.58534,actual,,
 ARM,Armenia,2024,147.83039,actual,,
 ARM,Armenia,2025,148.58602,actual,,
-ARM,Armenia,2026,148.20928,forecast,141.30825,156.94586
-ARM,Armenia,2027,147.66301,forecast,136.56074,162.87416
-ARM,Armenia,2028,147.13417,forecast,130.01976,169.049
+ARM,Armenia,2026,148.20928,forecast,141.30825,156.94583
+ARM,Armenia,2027,147.66301,forecast,136.56084,162.87416
+ARM,Armenia,2028,147.13417,forecast,130.01977,169.049
 ATG,Antigua and Barbuda,1990,1.577021,actual,,
 ATG,Antigua and Barbuda,1991,1.5728288,actual,,
 ATG,Antigua and Barbuda,1992,1.5828572,actual,,
@@ -337,9 +337,9 @@ ATG,Antigua and Barbuda,2022,1.8147137,actual,,
 ATG,Antigua and Barbuda,2023,1.863542,actual,,
 ATG,Antigua and Barbuda,2024,1.8668121,actual,,
 ATG,Antigua and Barbuda,2025,1.850657,actual,,
-ATG,Antigua and Barbuda,2026,1.8399713,forecast,1.7679858,1.930326
-ATG,Antigua and Barbuda,2027,1.8294218,forecast,1.7135689,1.985881
-ATG,Antigua and Barbuda,2028,1.8195064,forecast,1.6406042,2.0437286
+ATG,Antigua and Barbuda,2026,1.8399712,forecast,1.7679858,1.9303257
+ATG,Antigua and Barbuda,2027,1.8294218,forecast,1.7135699,1.985881
+ATG,Antigua and Barbuda,2028,1.8195064,forecast,1.6406043,2.0437286
 AUS,Australia,1990,1.365893,actual,,
 AUS,Australia,1991,1.348856,actual,,
 AUS,Australia,1992,1.328189,actual,,
@@ -376,9 +376,9 @@ AUS,Australia,2022,1.358727,actual,,
 AUS,Australia,2023,1.337468,actual,,
 AUS,Australia,2024,1.366527,actual,,
 AUS,Australia,2025,1.398943,actual,,
-AUS,Australia,2026,1.4031308,forecast,1.3612682,1.4551221
-AUS,Australia,2027,1.4028582,forecast,1.3349039,1.4930096
-AUS,Australia,2028,1.4000876,forecast,1.2943156,1.5291835
+AUS,Australia,2026,1.4031308,forecast,1.3612682,1.4551219
+AUS,Australia,2027,1.4028582,forecast,1.3349045,1.4930096
+AUS,Australia,2028,1.4000876,forecast,1.2943157,1.5291835
 AUT,Austria,1990,0.920033,actual,,
 AUT,Austria,1991,0.922348,actual,,
 AUT,Austria,1992,0.933171,actual,,
@@ -415,9 +415,9 @@ AUT,Austria,2022,0.687544,actual,,
 AUT,Austria,2023,0.704634,actual,,
 AUT,Austria,2024,0.710451,actual,,
 AUT,Austria,2025,0.725357,actual,,
-AUT,Austria,2026,0.72697995,forecast,0.70257509,0.75741857
-AUT,Austria,2027,0.72660749,forecast,0.68705261,0.77945909
-AUT,Austria,2028,0.72533389,forecast,0.66386295,0.80116203
+AUT,Austria,2026,0.72697995,forecast,0.7025751,0.75741847
+AUT,Austria,2027,0.72660749,forecast,0.68705296,0.77945909
+AUT,Austria,2028,0.72533388,forecast,0.66386299,0.80116203
 AZE,Azerbaijan,1990,7.6485598e-06,actual,,
 AZE,Azerbaijan,1991,1.3579656e-05,actual,,
 AZE,Azerbaijan,1992,0.00015472182,actual,,
@@ -454,9 +454,9 @@ AZE,Azerbaijan,2022,0.58584835,actual,,
 AZE,Azerbaijan,2023,0.51227664,actual,,
 AZE,Azerbaijan,2024,0.49314864,actual,,
 AZE,Azerbaijan,2025,0.48245913,actual,,
-AZE,Azerbaijan,2026,0.47664519,forecast,0.4181614,0.55780875
-AZE,Azerbaijan,2027,0.47162967,forecast,0.38054539,0.61730701
-AZE,Azerbaijan,2028,0.46746089,forecast,0.33289427,0.6843682
+AZE,Azerbaijan,2026,0.47664519,forecast,0.41816141,0.55780846
+AZE,Azerbaijan,2027,0.47162966,forecast,0.38054615,0.61730701
+AZE,Azerbaijan,2028,0.46746089,forecast,0.33289435,0.68436821
 BDI,Burundi,1990,71.203365,actual,,
 BDI,Burundi,1991,71.693287,actual,,
 BDI,Burundi,1992,73.882317,actual,,
@@ -493,9 +493,9 @@ BDI,Burundi,2022,654.25616,actual,,
 BDI,Burundi,2023,751.11356,actual,,
 BDI,Burundi,2024,871.29437,actual,,
 BDI,Burundi,2025,1084.8108,actual,,
-BDI,Burundi,2026,1261.9169,forecast,1146.8066,1415.564
-BDI,Burundi,2027,1425.0174,forecast,1218.215,1734.7532
-BDI,Burundi,2028,1575.8479,forecast,1229.6525,2081.9762
+BDI,Burundi,2026,1261.9168,forecast,1146.8066,1415.5635
+BDI,Burundi,2027,1425.0174,forecast,1218.2167,1734.7531
+BDI,Burundi,2028,1575.8479,forecast,1229.6527,2081.9762
 BEL,Belgium,1990,0.913185,actual,,
 BEL,Belgium,1991,0.908722,actual,,
 BEL,Belgium,1992,0.918901,actual,,
@@ -532,9 +532,9 @@ BEL,Belgium,2022,0.698153,actual,,
 BEL,Belgium,2023,0.703466,actual,,
 BEL,Belgium,2024,0.704288,actual,,
 BEL,Belgium,2025,0.719942,actual,,
-BEL,Belgium,2026,0.72085929,forecast,0.69905208,0.7479555
-BEL,Belgium,2027,0.71995983,forecast,0.684603,0.76690321
-BEL,Belgium,2028,0.71828232,forecast,0.66327938,0.78549348
+BEL,Belgium,2026,0.72085929,forecast,0.69905208,0.74795541
+BEL,Belgium,2027,0.71995982,forecast,0.68460332,0.7669032
+BEL,Belgium,2028,0.71828231,forecast,0.66327942,0.78549347
 BEN,Benin,1990,117.0652,actual,,
 BEN,Benin,1991,114.09254,actual,,
 BEN,Benin,1992,114.92502,actual,,
@@ -571,9 +571,9 @@ BEN,Benin,2022,205.39937,actual,,
 BEN,Benin,2023,203.93317,actual,,
 BEN,Benin,2024,203.58979,actual,,
 BEN,Benin,2025,200.95702,actual,,
-BEN,Benin,2026,199.46757,forecast,194.11559,206.09185
-BEN,Benin,2027,198.01334,forecast,189.37889,209.40284
-BEN,Benin,2028,196.6656,forecast,183.27165,212.87433
+BEN,Benin,2026,199.46757,forecast,194.11559,206.09182
+BEN,Benin,2027,198.01333,forecast,189.37896,209.40284
+BEN,Benin,2028,196.6656,forecast,183.27166,212.87433
 BFA,Burkina Faso,1990,162.6036,actual,,
 BFA,Burkina Faso,1991,151.04383,actual,,
 BFA,Burkina Faso,1992,148.01377,actual,,
@@ -610,9 +610,9 @@ BFA,Burkina Faso,2022,195.11927,actual,,
 BFA,Burkina Faso,2023,191.79464,actual,,
 BFA,Burkina Faso,2024,205.35037,actual,,
 BFA,Burkina Faso,2025,217.41076,actual,,
-BFA,Burkina Faso,2026,222.35738,forecast,211.05143,236.74171
-BFA,Burkina Faso,2027,225.47028,forecast,206.98463,251.00969
-BFA,Burkina Faso,2028,227.74896,forecast,198.92125,265.12412
+BFA,Burkina Faso,2026,222.35738,forecast,211.05143,236.74166
+BFA,Burkina Faso,2027,225.47028,forecast,206.9848,251.00969
+BFA,Burkina Faso,2028,227.74895,forecast,198.92127,265.12412
 BGD,Bangladesh,1990,13.555576,actual,,
 BGD,Bangladesh,1991,13.470048,actual,,
 BGD,Bangladesh,1992,13.509993,actual,,
@@ -649,9 +649,9 @@ BGD,Bangladesh,2022,27.751563,actual,,
 BGD,Bangladesh,2023,28.607099,actual,,
 BGD,Bangladesh,2024,29.835458,actual,,
 BGD,Bangladesh,2025,30.916016,actual,,
-BGD,Bangladesh,2026,31.336536,forecast,30.13974,32.837128
-BGD,Bangladesh,2027,31.596106,forecast,29.642243,34.230062
-BGD,Bangladesh,2028,31.757144,forecast,28.706679,35.570156
+BGD,Bangladesh,2026,31.336536,forecast,30.139741,32.837123
+BGD,Bangladesh,2027,31.596106,forecast,29.64226,34.230062
+BGD,Bangladesh,2028,31.757144,forecast,28.706681,35.570156
 BGR,Bulgaria,1990,0.00035202539,actual,,
 BGR,Bulgaria,1991,0.0011118815,actual,,
 BGR,Bulgaria,1992,0.0017347834,actual,,
@@ -688,9 +688,9 @@ BGR,Bulgaria,2022,0.36658009,actual,,
 BGR,Bulgaria,2023,0.37762191,actual,,
 BGR,Bulgaria,2024,0.38753324,actual,,
 BGR,Bulgaria,2025,0.4057046,actual,,
-BGR,Bulgaria,2026,0.4138671,forecast,0.40124462,0.42955536
-BGR,Bulgaria,2027,0.41992218,forecast,0.39913322,0.44753679
-BGR,Bulgaria,2028,0.42478173,forecast,0.39199456,0.46487437
+BGR,Bulgaria,2026,0.4138671,forecast,0.40124463,0.42955531
+BGR,Bulgaria,2027,0.41992218,forecast,0.3991334,0.44753679
+BGR,Bulgaria,2028,0.42478172,forecast,0.39199458,0.46487437
 BHR,Bahrain,1990,0.13057716,actual,,
 BHR,Bahrain,1991,0.123928,actual,,
 BHR,Bahrain,1992,0.11688638,actual,,
@@ -727,9 +727,9 @@ BHR,Bahrain,2022,0.18578418,actual,,
 BHR,Bahrain,2023,0.17147939,actual,,
 BHR,Bahrain,2024,0.16620004,actual,,
 BHR,Bahrain,2025,0.16203993,actual,,
-BHR,Bahrain,2026,0.15972491,forecast,0.15078976,0.17116059
-BHR,Bahrain,2027,0.15777985,forecast,0.14357157,0.17760668
-BHR,Bahrain,2028,0.15614276,forecast,0.13448826,0.18463813
+BHR,Bahrain,2026,0.15972491,forecast,0.15078976,0.17116055
+BHR,Bahrain,2027,0.15777985,forecast,0.14357169,0.17760668
+BHR,Bahrain,2028,0.15614276,forecast,0.13448828,0.18463813
 BHS,"Bahamas, The",1990,0.98148575,actual,,
 BHS,"Bahamas, The",1991,0.97365079,actual,,
 BHS,"Bahamas, The",1992,0.98913639,actual,,
@@ -766,9 +766,9 @@ BHS,"Bahamas, The",2022,0.92967329,actual,,
 BHS,"Bahamas, The",2023,0.9436653,actual,,
 BHS,"Bahamas, The",2024,0.92096572,actual,,
 BHS,"Bahamas, The",2025,0.92633435,actual,,
-BHS,"Bahamas, The",2026,0.92288387,forecast,0.89148487,0.96206604
-BHS,"Bahamas, The",2027,0.91914494,forecast,0.86844178,0.98695121
-BHS,"Bahamas, The",2028,0.91498014,forecast,0.83642046,1.0120135
+BHS,"Bahamas, The",2026,0.92288387,forecast,0.89148487,0.9620659
+BHS,"Bahamas, The",2027,0.91914494,forecast,0.86844224,0.9869512
+BHS,"Bahamas, The",2028,0.91498013,forecast,0.83642051,1.0120135
 BIH,Bosnia and Herzegovina,1990,0.00023657193,actual,,
 BIH,Bosnia and Herzegovina,1991,0.00033975419,actual,,
 BIH,Bosnia and Herzegovina,1992,0.0048566286,actual,,
@@ -805,9 +805,9 @@ BIH,Bosnia and Herzegovina,2022,0.65743131,actual,,
 BIH,Bosnia and Herzegovina,2023,0.67047236,actual,,
 BIH,Bosnia and Herzegovina,2024,0.67549364,actual,,
 BIH,Bosnia and Herzegovina,2025,0.69764696,actual,,
-BIH,Bosnia and Herzegovina,2026,0.7033466,forecast,0.68049904,0.73180764
-BIH,Bosnia and Herzegovina,2027,0.70648337,forecast,0.66925516,0.7561228
-BIH,Bosnia and Herzegovina,2028,0.70843293,forecast,0.65028586,0.77993905
+BIH,Bosnia and Herzegovina,2026,0.70334659,forecast,0.68049904,0.73180754
+BIH,Bosnia and Herzegovina,2027,0.70648337,forecast,0.66925549,0.7561228
+BIH,Bosnia and Herzegovina,2028,0.70843292,forecast,0.65028589,0.77993904
 BLR,Belarus,1990,8.140133e-09,actual,,
 BLR,Belarus,1991,1.6564755e-08,actual,,
 BLR,Belarus,1992,1.8313698e-07,actual,,
@@ -844,9 +844,9 @@ BLR,Belarus,2022,0.73860169,actual,,
 BLR,Belarus,2023,0.76955985,actual,,
 BLR,Belarus,2024,0.84228241,actual,,
 BLR,Belarus,2025,0.90876978,actual,,
-BLR,Belarus,2026,0.95716303,forecast,0.91541207,1.0098396
-BLR,Belarus,2027,0.9985444,forecast,0.92814512,1.0944485
-BLR,Belarus,2028,1.036829,forecast,0.92358007,1.180615
+BLR,Belarus,2026,0.95716302,forecast,0.91541208,1.0098394
+BLR,Belarus,2027,0.99854438,forecast,0.92814574,1.0944485
+BLR,Belarus,2028,1.036829,forecast,0.92358013,1.180615
 BLZ,Belize,1990,1.3370927,actual,,
 BLZ,Belize,1991,1.2627338,actual,,
 BLZ,Belize,1992,1.2769301,actual,,
@@ -883,9 +883,9 @@ BLZ,Belize,2022,1.0517347,actual,,
 BLZ,Belize,2023,1.0834392,actual,,
 BLZ,Belize,2024,1.083646,actual,,
 BLZ,Belize,2025,1.0619017,actual,,
-BLZ,Belize,2026,1.0523501,forecast,1.001321,1.1170963
-BLZ,Belize,2027,1.0433953,forecast,0.96174968,1.1556781
-BLZ,Belize,2028,1.0354914,forecast,0.910254,1.1967549
+BLZ,Belize,2026,1.0523501,forecast,1.001321,1.1170961
+BLZ,Belize,2027,1.0433953,forecast,0.9617504,1.1556781
+BLZ,Belize,2028,1.0354914,forecast,0.91025408,1.1967549
 BMU,Bermuda,1990,0.87340338,actual,,
 BMU,Bermuda,1991,0.89916047,actual,,
 BMU,Bermuda,1992,0.90386403,actual,,
@@ -922,9 +922,9 @@ BMU,Bermuda,2022,1.1435518,actual,,
 BMU,Bermuda,2023,1.170478,actual,,
 BMU,Bermuda,2024,1.1981206,actual,,
 BMU,Bermuda,2025,1.1870111,actual,,
-BMU,Bermuda,2026,1.181784,forecast,1.1373814,1.2374184
-BMU,Bermuda,2027,1.1753851,forecast,1.1038647,1.2716852
-BMU,Bermuda,2028,1.1689083,forecast,1.0583926,1.3068055
+BMU,Bermuda,2026,1.181784,forecast,1.1373814,1.2374182
+BMU,Bermuda,2027,1.1753851,forecast,1.1038654,1.2716852
+BMU,Bermuda,2028,1.1689083,forecast,1.0583927,1.3068055
 BOL,Bolivia,1990,0.94828483,actual,,
 BOL,Bolivia,1991,1.0795237,actual,,
 BOL,Bolivia,1992,1.1947848,actual,,
@@ -961,9 +961,9 @@ BOL,Bolivia,2022,2.3695246,actual,,
 BOL,Bolivia,2023,2.2892974,actual,,
 BOL,Bolivia,2024,2.3689097,actual,,
 BOL,Bolivia,2025,2.7632458,actual,,
-BOL,Bolivia,2026,2.9251524,forecast,2.7213601,3.1902249
-BOL,Bolivia,2027,3.0310643,forecast,2.6926726,3.5162849
-BOL,Bolivia,2028,3.1098644,forecast,2.5787279,3.837651
+BOL,Bolivia,2026,2.9251524,forecast,2.7213601,3.190224
+BOL,Bolivia,2027,3.0310643,forecast,2.6926755,3.5162849
+BOL,Bolivia,2028,3.1098644,forecast,2.5787283,3.837651
 BRA,Brazil,1990,1.1578222e-05,actual,,
 BRA,Brazil,1991,5.7865243e-05,actual,,
 BRA,Brazil,1992,0.00060480434,actual,,
@@ -1000,9 +1000,9 @@ BRA,Brazil,2022,2.4116556,actual,,
 BRA,Brazil,2023,2.4455928,actual,,
 BRA,Brazil,2024,2.4837102,actual,,
 BRA,Brazil,2025,2.5544084,actual,,
-BRA,Brazil,2026,2.584113,forecast,2.5004982,2.6882563
-BRA,Brazil,2027,2.6061757,forecast,2.4693735,2.788541
-BRA,Brazil,2028,2.6225126,forecast,2.4080792,2.8861159
+BRA,Brazil,2026,2.584113,forecast,2.5004982,2.6882559
+BRA,Brazil,2027,2.6061757,forecast,2.4693747,2.788541
+BRA,Brazil,2028,2.6225125,forecast,2.4080793,2.8861159
 BRB,Barbados,1990,1.6357788,actual,,
 BRB,Barbados,1991,1.6533969,actual,,
 BRB,Barbados,1992,1.6508676,actual,,
@@ -1039,9 +1039,9 @@ BRB,Barbados,2022,2.2223932,actual,,
 BRB,Barbados,2023,2.2077899,actual,,
 BRB,Barbados,2024,2.1921443,actual,,
 BRB,Barbados,2025,2.1898656,actual,,
-BRB,Barbados,2026,2.1799715,forecast,2.0826626,2.3028889
-BRB,Barbados,2027,2.1702162,forecast,2.0136926,2.3838678
-BRB,Barbados,2028,2.1595931,forecast,1.918402,2.4667216
+BRB,Barbados,2026,2.1799715,forecast,2.0826627,2.3028885
+BRB,Barbados,2027,2.1702161,forecast,2.013694,2.3838678
+BRB,Barbados,2028,2.1595931,forecast,1.9184022,2.4667216
 BRN,Brunei Darussalam,1990,0.61085117,actual,,
 BRN,Brunei Darussalam,1991,0.56940042,actual,,
 BRN,Brunei Darussalam,1992,0.54560188,actual,,
@@ -1078,9 +1078,9 @@ BRN,Brunei Darussalam,2022,0.61762989,actual,,
 BRN,Brunei Darussalam,2023,0.51907455,actual,,
 BRN,Brunei Darussalam,2024,0.49210297,actual,,
 BRN,Brunei Darussalam,2025,0.45354406,actual,,
-BRN,Brunei Darussalam,2026,0.44301968,forecast,0.40137842,0.49878976
-BRN,Brunei Darussalam,2027,0.43439787,forecast,0.36949944,0.53215337
-BRN,Brunei Darussalam,2028,0.42773367,forecast,0.33112832,0.57016842
+BRN,Brunei Darussalam,2026,0.44301968,forecast,0.40137843,0.49878957
+BRN,Brunei Darussalam,2027,0.43439787,forecast,0.36949999,0.53215336
+BRN,Brunei Darussalam,2028,0.42773366,forecast,0.33112838,0.57016842
 BTN,Bhutan,1990,5.6647452,actual,,
 BTN,Bhutan,1991,5.9693733,actual,,
 BTN,Bhutan,1992,6.3571671,actual,,
@@ -1117,9 +1117,9 @@ BTN,Bhutan,2022,19.369154,actual,,
 BTN,Bhutan,2023,19.500531,actual,,
 BTN,Bhutan,2024,19.907195,actual,,
 BTN,Bhutan,2025,20.240126,actual,,
-BTN,Bhutan,2026,20.340812,forecast,19.76599,21.053436
-BTN,Bhutan,2027,20.384468,forecast,19.448714,21.622159
-BTN,Bhutan,2028,20.392897,forecast,18.931787,22.168236
+BTN,Bhutan,2026,20.340812,forecast,19.76599,21.053433
+BTN,Bhutan,2027,20.384468,forecast,19.448723,21.622159
+BTN,Bhutan,2028,20.392897,forecast,18.931788,22.168236
 BWA,Botswana,1990,0.856542,actual,,
 BWA,Botswana,1991,0.87142143,actual,,
 BWA,Botswana,1992,0.9085725,actual,,
@@ -1156,9 +1156,9 @@ BWA,Botswana,2022,5.1576005,actual,,
 BWA,Botswana,2023,5.0606704,actual,,
 BWA,Botswana,2024,5.0336247,actual,,
 BWA,Botswana,2025,5.073514,actual,,
-BWA,Botswana,2026,5.0788259,forecast,4.89318,5.3111601
-BWA,Botswana,2027,5.0773663,forecast,4.7767002,5.4814108
-BWA,Botswana,2028,5.0708459,forecast,4.6040428,5.6516057
+BWA,Botswana,2026,5.0788259,forecast,4.89318,5.3111593
+BWA,Botswana,2027,5.0773662,forecast,4.7767029,5.4814107
+BWA,Botswana,2028,5.0708458,forecast,4.6040431,5.6516057
 CAF,Central African Republic,1990,220.15756,actual,,
 CAF,Central African Republic,1991,212.12562,actual,,
 CAF,Central African Republic,1992,213.17057,actual,,
@@ -1195,9 +1195,9 @@ CAF,Central African Republic,2022,240.27165,actual,,
 CAF,Central African Republic,2023,239.57611,actual,,
 CAF,Central African Republic,2024,250.35478,actual,,
 CAF,Central African Republic,2025,248.6765,actual,,
-CAF,Central African Republic,2026,248.06148,forecast,237.74271,261.05026
-CAF,Central African Republic,2027,247.05806,forecast,230.43636,269.61316
-CAF,Central African Republic,2028,245.95951,forecast,220.29752,278.35186
+CAF,Central African Republic,2026,248.06148,forecast,237.74272,261.05022
+CAF,Central African Republic,2027,247.05806,forecast,230.43651,269.61316
+CAF,Central African Republic,2028,245.95951,forecast,220.29754,278.35186
 CAN,Canada,1990,1.241789,actual,,
 CAN,Canada,1991,1.237884,actual,,
 CAN,Canada,1992,1.228105,actual,,
@@ -1234,9 +1234,9 @@ CAN,Canada,2022,1.145083,actual,,
 CAN,Canada,2023,1.139727,actual,,
 CAN,Canada,2024,1.150472,actual,,
 CAN,Canada,2025,1.166683,actual,,
-CAN,Canada,2026,1.1667599,forecast,1.1348717,1.2062511
-CAN,Canada,2027,1.1645037,forecast,1.1127886,1.2327847
-CAN,Canada,2028,1.1606586,forecast,1.0801732,1.258196
+CAN,Canada,2026,1.1667599,forecast,1.1348717,1.206251
+CAN,Canada,2027,1.1645037,forecast,1.1127891,1.2327847
+CAN,Canada,2028,1.1606585,forecast,1.0801732,1.258196
 CHE,Switzerland,1990,1.932927,actual,,
 CHE,Switzerland,1991,1.970833,actual,,
 CHE,Switzerland,1992,1.96786,actual,,
@@ -1273,9 +1273,9 @@ CHE,Switzerland,2022,0.986913,actual,,
 CHE,Switzerland,2023,0.999013,actual,,
 CHE,Switzerland,2024,0.972889,actual,,
 CHE,Switzerland,2025,0.930746,actual,,
-CHE,Switzerland,2026,0.91524355,forecast,0.88515735,0.95273831
-CHE,Switzerland,2027,0.90211631,forecast,0.85401707,0.96629868
-CHE,Switzerland,2028,0.89112354,forecast,0.81713043,0.98221704
+CHE,Switzerland,2026,0.91524355,forecast,0.88515735,0.95273818
+CHE,Switzerland,2027,0.90211631,forecast,0.8540175,0.96629868
+CHE,Switzerland,2028,0.89112354,forecast,0.81713048,0.98221704
 CHL,Chile,1990,170.54299,actual,,
 CHL,Chile,1991,199.96724,actual,,
 CHL,Chile,1992,218.52602,actual,,
@@ -1312,9 +1312,9 @@ CHL,Chile,2022,434.95225,actual,,
 CHL,Chile,2023,432.56212,actual,,
 CHL,Chile,2024,435.77895,actual,,
 CHL,Chile,2025,453.18856,actual,,
-CHL,Chile,2026,459.02926,forecast,446.73867,474.24065
-CHL,Chile,2027,463.13514,forecast,442.98186,489.71603
-CHL,Chile,2028,466.0898,forecast,434.41166,504.41908
+CHL,Chile,2026,459.02926,forecast,446.73867,474.24059
+CHL,Chile,2027,463.13514,forecast,442.98204,489.71602
+CHL,Chile,2028,466.08979,forecast,434.41168,504.41907
 CHN,China,1990,1.6813803,actual,,
 CHN,China,1991,1.7355573,actual,,
 CHN,China,1992,1.8360669,actual,,
@@ -1351,9 +1351,9 @@ CHN,China,2022,3.7946546,actual,,
 CHN,China,2023,3.6407092,actual,,
 CHN,China,2024,3.5253789,actual,,
 CHN,China,2025,3.3976859,actual,,
-CHN,China,2026,3.3409597,forecast,3.20648,3.5099747
-CHN,China,2027,3.2937727,forecast,3.0792476,3.5841202
-CHN,China,2028,3.2536924,forecast,2.9248458,3.6671816
+CHN,China,2026,3.3409596,forecast,3.20648,3.5099741
+CHN,China,2027,3.2937727,forecast,3.0792495,3.5841201
+CHN,China,2028,3.2536923,forecast,2.924846,3.6671816
 CIV,Cote d'Ivoire,1990,133.16279,actual,,
 CIV,Cote d'Ivoire,1991,129.66141,actual,,
 CIV,Cote d'Ivoire,1992,126.74223,actual,,
@@ -1390,9 +1390,9 @@ CIV,Cote d'Ivoire,2022,216.63901,actual,,
 CIV,Cote d'Ivoire,2023,217.06147,actual,,
 CIV,Cote d'Ivoire,2024,215.36013,actual,,
 CIV,Cote d'Ivoire,2025,216.22133,actual,,
-CIV,Cote d'Ivoire,2026,215.12267,forecast,208.91383,222.8252
-CIV,Cote d'Ivoire,2027,213.89809,forecast,203.87174,227.17485
-CIV,Cote d'Ivoire,2028,212.68998,forecast,197.13395,231.62385
+CIV,Cote d'Ivoire,2026,215.12267,forecast,208.91383,222.82517
+CIV,Cote d'Ivoire,2027,213.89809,forecast,203.87184,227.17485
+CIV,Cote d'Ivoire,2028,212.68998,forecast,197.13396,231.62385
 CMR,Cameroon,1990,164.47722,actual,,
 CMR,Cameroon,1991,164.77457,actual,,
 CMR,Cameroon,1992,159.04489,actual,,
@@ -1429,9 +1429,9 @@ CMR,Cameroon,2022,192.95024,actual,,
 CMR,Cameroon,2023,192.7136,actual,,
 CMR,Cameroon,2024,198.24831,actual,,
 CMR,Cameroon,2025,198.83373,actual,,
-CMR,Cameroon,2026,198.42556,forecast,191.19959,207.46739
-CMR,Cameroon,2027,197.68805,forecast,186.02473,213.35748
-CMR,Cameroon,2028,196.82519,forecast,178.77182,219.27702
+CMR,Cameroon,2026,198.42556,forecast,191.19959,207.46736
+CMR,Cameroon,2027,197.68805,forecast,186.02483,213.35748
+CMR,Cameroon,2028,196.82519,forecast,178.77183,219.27702
 COD,"Congo, Dem. Rep.",1990,6.8428202e-10,actual,,
 COD,"Congo, Dem. Rep.",1991,1.6140047e-08,actual,,
 COD,"Congo, Dem. Rep.",1992,6.241647e-07,actual,,
@@ -1468,9 +1468,9 @@ COD,"Congo, Dem. Rep.",2022,868.1558,actual,,
 COD,"Congo, Dem. Rep.",2023,931.66259,actual,,
 COD,"Congo, Dem. Rep.",2024,1086.9497,actual,,
 COD,"Congo, Dem. Rep.",2025,1147.6608,actual,,
-COD,"Congo, Dem. Rep.",2026,1210.98,forecast,1081.9115,1386.5333
-COD,"Congo, Dem. Rep.",2027,1264.8318,forecast,1051.4733,1594.6894
-COD,"Congo, Dem. Rep.",2028,1315.2887,forecast,981.94185,1826.1823
+COD,"Congo, Dem. Rep.",2026,1210.98,forecast,1081.9115,1386.5327
+COD,"Congo, Dem. Rep.",2027,1264.8318,forecast,1051.4751,1594.6894
+COD,"Congo, Dem. Rep.",2028,1315.2887,forecast,981.94205,1826.1823
 COG,"Congo, Rep.",1990,101.71225,actual,,
 COG,"Congo, Rep.",1991,96.928332,actual,,
 COG,"Congo, Rep.",1992,93.281516,actual,,
@@ -1507,9 +1507,9 @@ COG,"Congo, Rep.",2022,245.9621,actual,,
 COG,"Congo, Rep.",2023,219.23621,actual,,
 COG,"Congo, Rep.",2024,214.90185,actual,,
 COG,"Congo, Rep.",2025,201.89095,actual,,
-COG,"Congo, Rep.",2026,197.88121,forecast,184.32763,215.48581
-COG,"Congo, Rep.",2027,194.59582,forecast,173.22908,225.16188
-COG,"Congo, Rep.",2028,191.95092,forecast,159.68951,236.00297
+COG,"Congo, Rep.",2026,197.88121,forecast,184.32764,215.48575
+COG,"Congo, Rep.",2027,194.59582,forecast,173.22927,225.16187
+COG,"Congo, Rep.",2028,191.95092,forecast,159.68953,236.00297
 COL,Colombia,1990,174.3543,actual,,
 COL,Colombia,1991,214.19631,actual,,
 COL,Colombia,1992,256.88848,actual,,
@@ -1546,9 +1546,9 @@ COL,Colombia,2022,1363.4443,actual,,
 COL,Colombia,2023,1425.4339,actual,,
 COL,Colombia,2024,1443.7185,actual,,
 COL,Colombia,2025,1532.7193,actual,,
-COL,Colombia,2026,1568.9973,forecast,1507.8282,1645.7635
-COL,Colombia,2027,1595.7072,forecast,1495.0044,1731.6704
-COL,Colombia,2028,1617.0441,forecast,1458.5883,1815.5621
+COL,Colombia,2026,1568.9973,forecast,1507.8282,1645.7632
+COL,Colombia,2027,1595.7072,forecast,1495.0053,1731.6704
+COL,Colombia,2028,1617.044,forecast,1458.5884,1815.5621
 COM,Comoros,1990,159.01458,actual,,
 COM,Comoros,1991,169.43799,actual,,
 COM,Comoros,1992,157.7797,actual,,
@@ -1585,9 +1585,9 @@ COM,Comoros,2022,193.03239,actual,,
 COM,Comoros,2023,199.1279,actual,,
 COM,Comoros,2024,206.93811,actual,,
 COM,Comoros,2025,209.03394,actual,,
-COM,Comoros,2026,210.63496,forecast,200.97584,222.85324
-COM,Comoros,2027,211.51346,forecast,195.84787,232.94738
-COM,Comoros,2028,211.88183,forecast,187.59567,242.9166
+COM,Comoros,2026,210.63495,forecast,200.97584,222.8532
+COM,Comoros,2027,211.51346,forecast,195.84801,232.94738
+COM,Comoros,2028,211.88182,forecast,187.59568,242.91659
 CPV,Cabo Verde,1990,56.19684,actual,,
 CPV,Cabo Verde,1991,56.963626,actual,,
 CPV,Cabo Verde,1992,53.402135,actual,,
@@ -1624,9 +1624,9 @@ CPV,Cabo Verde,2022,47.82452,actual,,
 CPV,Cabo Verde,2023,47.621042,actual,,
 CPV,Cabo Verde,2024,47.114071,actual,,
 CPV,Cabo Verde,2025,46.629436,actual,,
-CPV,Cabo Verde,2026,46.294081,forecast,44.691993,48.294627
-CPV,Cabo Verde,2027,45.950651,forecast,43.372833,49.401877
-CPV,Cabo Verde,2028,45.624875,forecast,41.642181,50.552332
+CPV,Cabo Verde,2026,46.294081,forecast,44.691993,48.29462
+CPV,Cabo Verde,2027,45.95065,forecast,43.372856,49.401877
+CPV,Cabo Verde,2028,45.624875,forecast,41.642184,50.552331
 CRI,Costa Rica,1990,33.29629,actual,,
 CRI,Costa Rica,1991,53.069159,actual,,
 CRI,Costa Rica,1992,62.123394,actual,,
@@ -1663,9 +1663,9 @@ CRI,Costa Rica,2022,336.22039,actual,,
 CRI,Costa Rica,2023,318.84176,actual,,
 CRI,Costa Rica,2024,307.79235,actual,,
 CRI,Costa Rica,2025,297.35177,actual,,
-CRI,Costa Rica,2026,292.72515,forecast,282.24277,305.83261
-CRI,Costa Rica,2027,288.95487,forecast,272.18772,311.45491
-CRI,Costa Rica,2028,285.85059,forecast,260.05585,317.87419
+CRI,Costa Rica,2026,292.72515,forecast,282.24278,305.83257
+CRI,Costa Rica,2027,288.95486,forecast,272.18787,311.45491
+CRI,Costa Rica,2028,285.85059,forecast,260.05587,317.87419
 CUB,Cuba,2011,0.32193871,actual,,
 CUW,Curacao,2000,1.2953177,actual,,
 CUW,Curacao,2001,1.289469,actual,,
@@ -1693,8 +1693,8 @@ CUW,Curacao,2022,1.2526385,actual,,
 CUW,Curacao,2023,1.2358133,actual,,
 CUW,Curacao,2024,1.2483752,actual,,
 CUW,Curacao,2025,1.2368876,actual,,
-CUW,Curacao,2026,1.2283641,forecast,1.1953884,1.2691796
-CUW,Curacao,2027,1.2195596,forecast,1.1663529,1.2897452
+CUW,Curacao,2026,1.2283641,forecast,1.1953884,1.2691795
+CUW,Curacao,2027,1.2195596,forecast,1.1663533,1.2897452
 CUW,Curacao,2028,1.2110179,forecast,1.1284994,1.3108818
 CYM,Cayman Islands,2006,0.96515473,actual,,
 CYM,Cayman Islands,2007,0.96857137,actual,,
@@ -1716,9 +1716,9 @@ CYM,Cayman Islands,2022,0.94226704,actual,,
 CYM,Cayman Islands,2023,0.94334734,actual,,
 CYM,Cayman Islands,2024,0.94261798,actual,,
 CYM,Cayman Islands,2025,0.92848098,actual,,
-CYM,Cayman Islands,2026,0.92134692,forecast,0.88565427,0.96612795
-CYM,Cayman Islands,2027,0.91467197,forecast,0.85730859,0.99208388
-CYM,Cayman Islands,2028,0.90792424,forecast,0.81950061,1.0186256
+CYM,Cayman Islands,2026,0.92134692,forecast,0.88565428,0.9661278
+CYM,Cayman Islands,2027,0.91467197,forecast,0.8573091,0.99208388
+CYM,Cayman Islands,2028,0.90792423,forecast,0.81950067,1.0186256
 CYP,Cyprus,1990,0.56413006,actual,,
 CYP,Cyprus,1991,0.56689225,actual,,
 CYP,Cyprus,1992,0.58774649,actual,,
@@ -1755,9 +1755,9 @@ CYP,Cyprus,2022,0.56476447,actual,,
 CYP,Cyprus,2023,0.5656986,actual,,
 CYP,Cyprus,2024,0.56709452,actual,,
 CYP,Cyprus,2025,0.57262027,actual,,
-CYP,Cyprus,2026,0.5715035,forecast,0.55169394,0.59624148
-CYP,Cyprus,2027,0.56953436,forecast,0.53753307,0.61238279
-CYP,Cyprus,2028,0.56730195,forecast,0.51770386,0.62867526
+CYP,Cyprus,2026,0.5715035,forecast,0.55169395,0.5962414
+CYP,Cyprus,2027,0.56953435,forecast,0.53753335,0.61238279
+CYP,Cyprus,2028,0.56730194,forecast,0.51770389,0.62867526
 CZE,Czechia,1990,5.546441,actual,,
 CZE,Czechia,1991,7.30673,actual,,
 CZE,Czechia,1992,8.026724,actual,,
@@ -1794,9 +1794,9 @@ CZE,Czechia,2022,12.476407,actual,,
 CZE,Czechia,2023,12.576104,actual,,
 CZE,Czechia,2024,12.823227,actual,,
 CZE,Czechia,2025,12.993503,actual,,
-CZE,Czechia,2026,13.046213,forecast,12.662433,13.522622
-CZE,Czechia,2027,13.070104,forecast,12.445779,13.897703
-CZE,Czechia,2028,13.079997,forecast,12.105368,14.268129
+CZE,Czechia,2026,13.046213,forecast,12.662433,13.52262
+CZE,Czechia,2027,13.070104,forecast,12.445785,13.897703
+CZE,Czechia,2028,13.079997,forecast,12.105369,14.268129
 DEU,Germany,1990,0.949917,actual,,
 DEU,Germany,1991,0.947191,actual,,
 DEU,Germany,1992,0.97527,actual,,
@@ -1833,9 +1833,9 @@ DEU,Germany,2022,0.688423,actual,,
 DEU,Germany,2023,0.701054,actual,,
 DEU,Germany,2024,0.700862,actual,,
 DEU,Germany,2025,0.709983,actual,,
-DEU,Germany,2026,0.7097778,forecast,0.69042557,0.73374228
-DEU,Germany,2027,0.7083581,forecast,0.67697483,0.74978923
-DEU,Germany,2028,0.70635088,forecast,0.6574839,0.7655601
+DEU,Germany,2026,0.70977779,forecast,0.69042557,0.7337422
+DEU,Germany,2027,0.7083581,forecast,0.67697511,0.74978922
+DEU,Germany,2028,0.70635087,forecast,0.65748393,0.76556009
 DJI,Djibouti,2011,93.571823,actual,,
 DJI,Djibouti,2012,97.23897,actual,,
 DJI,Djibouti,2013,98.062565,actual,,
@@ -1851,9 +1851,9 @@ DJI,Djibouti,2022,84.11197,actual,,
 DJI,Djibouti,2023,83.095147,actual,,
 DJI,Djibouti,2024,80.724026,actual,,
 DJI,Djibouti,2025,80.973641,actual,,
-DJI,Djibouti,2026,80.233296,forecast,77.458275,83.698418
-DJI,Djibouti,2027,79.544763,forecast,75.084858,85.515534
-DJI,Djibouti,2028,78.875739,forecast,71.994346,87.389032
+DJI,Djibouti,2026,80.233296,forecast,77.458275,83.698406
+DJI,Djibouti,2027,79.544763,forecast,75.084898,85.515533
+DJI,Djibouti,2028,78.875739,forecast,71.99435,87.389031
 DMA,Dominica,1990,1.8568057,actual,,
 DMA,Dominica,1991,1.9334782,actual,,
 DMA,Dominica,1992,1.9733284,actual,,
@@ -1890,9 +1890,9 @@ DMA,Dominica,2022,1.3391004,actual,,
 DMA,Dominica,2023,1.3182973,actual,,
 DMA,Dominica,2024,1.3170239,actual,,
 DMA,Dominica,2025,1.3235542,actual,,
-DMA,Dominica,2026,1.3141139,forecast,1.2636954,1.3773435
-DMA,Dominica,2027,1.3040448,forecast,1.223039,1.4132837
-DMA,Dominica,2028,1.2937405,forecast,1.1689165,1.4498462
+DMA,Dominica,2026,1.3141139,forecast,1.2636954,1.3773432
+DMA,Dominica,2027,1.3040448,forecast,1.2230397,1.4132837
+DMA,Dominica,2028,1.2937405,forecast,1.1689166,1.4498462
 DNK,Denmark,1990,9.129245,actual,,
 DNK,Denmark,1991,9.05875,actual,,
 DNK,Denmark,1992,9.003617,actual,,
@@ -1929,9 +1929,9 @@ DNK,Denmark,2022,6.105718,actual,,
 DNK,Denmark,2023,6.054859,actual,,
 DNK,Denmark,2024,6.050211,actual,,
 DNK,Denmark,2025,6.124666,actual,,
-DNK,Denmark,2026,6.1073679,forecast,5.9494924,6.3025575
-DNK,Denmark,2027,6.0813461,forecast,5.8257838,6.4178239
-DNK,Denmark,2028,6.0518196,forecast,5.6544194,6.5314002
+DNK,Denmark,2026,6.1073679,forecast,5.9494924,6.3025568
+DNK,Denmark,2027,6.0813461,forecast,5.8257861,6.4178239
+DNK,Denmark,2028,6.0518195,forecast,5.6544196,6.5314001
 DOM,Dominican Republic,1990,2.9705648,actual,,
 DOM,Dominican Republic,1991,4.5470958,actual,,
 DOM,Dominican Republic,1992,4.6926395,actual,,
@@ -1968,9 +1968,9 @@ DOM,Dominican Republic,2022,22.628556,actual,,
 DOM,Dominican Republic,2023,23.083954,actual,,
 DOM,Dominican Republic,2024,23.486992,actual,,
 DOM,Dominican Republic,2025,23.868251,actual,,
-DOM,Dominican Republic,2026,24.061219,forecast,23.282563,25.03105
-DOM,Dominican Republic,2027,24.181855,forecast,22.912349,25.874195
-DOM,Dominican Republic,2028,24.272201,forecast,22.2873,26.712273
+DOM,Dominican Republic,2026,24.061219,forecast,23.282564,25.031047
+DOM,Dominican Republic,2027,24.181855,forecast,22.91236,25.874194
+DOM,Dominican Republic,2028,24.272201,forecast,22.287301,26.712272
 DZA,Algeria,1990,3.1268167,actual,,
 DZA,Algeria,1991,4.6513866,actual,,
 DZA,Algeria,1992,5.5448948,actual,,
@@ -2007,9 +2007,9 @@ DZA,Algeria,2022,44.483808,actual,,
 DZA,Algeria,2023,43.326167,actual,,
 DZA,Algeria,2024,43.703532,actual,,
 DZA,Algeria,2025,42.846051,actual,,
-DZA,Algeria,2026,42.791687,forecast,40.245252,46.064384
-DZA,Algeria,2027,42.727541,forecast,38.63936,48.472568
-DZA,Algeria,2028,42.674782,forecast,36.397402,51.022045
+DZA,Algeria,2026,42.791687,forecast,40.245253,46.064372
+DZA,Algeria,2027,42.727541,forecast,38.639396,48.472567
+DZA,Algeria,2028,42.674781,forecast,36.397406,51.022044
 ECU,Ecuador,1990,0.30049488,actual,,
 ECU,Ecuador,1991,0.31068998,actual,,
 ECU,Ecuador,1992,0.31683938,actual,,
@@ -2046,9 +2046,9 @@ ECU,Ecuador,2022,0.42877924,actual,,
 ECU,Ecuador,2023,0.42232928,actual,,
 ECU,Ecuador,2024,0.43074097,actual,,
 ECU,Ecuador,2025,0.4252207,actual,,
-ECU,Ecuador,2026,0.42171911,forecast,0.40795257,0.43887111
-ECU,Ecuador,2027,0.41815445,forecast,0.39601252,0.44768714
-ECU,Ecuador,2028,0.41476186,forecast,0.38055579,0.45684579
+ECU,Ecuador,2026,0.42171911,forecast,0.40795257,0.43887105
+ECU,Ecuador,2027,0.41815445,forecast,0.39601271,0.44768714
+ECU,Ecuador,2028,0.41476185,forecast,0.38055582,0.45684579
 EGY,"Egypt, Arab Rep.",1990,0.46003647,actual,,
 EGY,"Egypt, Arab Rep.",1991,0.51674332,actual,,
 EGY,"Egypt, Arab Rep.",1992,0.59794349,actual,,
@@ -2085,9 +2085,9 @@ EGY,"Egypt, Arab Rep.",2022,3.973854,actual,,
 EGY,"Egypt, Arab Rep.",2023,4.782375,actual,,
 EGY,"Egypt, Arab Rep.",2024,6.23876,actual,,
 EGY,"Egypt, Arab Rep.",2025,7.5837097,actual,,
-EGY,"Egypt, Arab Rep.",2026,8.8639655,forecast,7.9267934,10.137321
-EGY,"Egypt, Arab Rep.",2027,10.047326,forecast,8.3655753,12.642736
-EGY,"Egypt, Arab Rep.",2028,11.132368,forecast,8.3315879,15.413561
+EGY,"Egypt, Arab Rep.",2026,8.8639655,forecast,7.9267937,10.137317
+EGY,"Egypt, Arab Rep.",2027,10.047326,forecast,8.3655896,12.642736
+EGY,"Egypt, Arab Rep.",2028,11.132368,forecast,8.3315898,15.413561
 ERI,Eritrea,1992,1.0624916,actual,,
 ERI,Eritrea,1993,1.0235345,actual,,
 ERI,Eritrea,1994,1.2241102,actual,,
@@ -2154,9 +2154,9 @@ ESP,Spain,2022,0.55926,actual,,
 ESP,Spain,2023,0.556506,actual,,
 ESP,Spain,2024,0.562107,actual,,
 ESP,Spain,2025,0.570991,actual,,
-ESP,Spain,2026,0.57049688,forecast,0.55112382,0.59467035
-ESP,Spain,2027,0.56872116,forecast,0.53740737,0.6105925
-ESP,Spain,2028,0.56647955,forecast,0.51793158,0.62643277
+ESP,Spain,2026,0.57049688,forecast,0.55112382,0.59467027
+ESP,Spain,2027,0.56872116,forecast,0.53740765,0.6105925
+ESP,Spain,2028,0.56647954,forecast,0.51793161,0.62643277
 EST,Estonia,1990,0.0045159523,actual,,
 EST,Estonia,1991,0.010159205,actual,,
 EST,Estonia,1992,0.096710479,actual,,
@@ -2193,9 +2193,9 @@ EST,Estonia,2022,0.560333,actual,,
 EST,Estonia,2023,0.572987,actual,,
 EST,Estonia,2024,0.576166,actual,,
 EST,Estonia,2025,0.584555,actual,,
-EST,Estonia,2026,0.58797123,forecast,0.56777533,0.61318264
-EST,Estonia,2027,0.59011729,forecast,0.55725623,0.63409045
-EST,Estonia,2028,0.59162494,forecast,0.54035551,0.65500956
+EST,Estonia,2026,0.58797123,forecast,0.56777533,0.61318255
+EST,Estonia,2027,0.59011729,forecast,0.55725653,0.63409044
+EST,Estonia,2028,0.59162493,forecast,0.54035554,0.65500955
 ETH,Ethiopia,1990,1.3010336,actual,,
 ETH,Ethiopia,1991,1.4986452,actual,,
 ETH,Ethiopia,1992,1.6928408,actual,,
@@ -2232,9 +2232,9 @@ ETH,Ethiopia,2022,17.263366,actual,,
 ETH,Ethiopia,2023,22.12654,actual,,
 ETH,Ethiopia,2024,27.104554,actual,,
 ETH,Ethiopia,2025,30.765022,actual,,
-ETH,Ethiopia,2026,34.313564,forecast,31.609108,37.869811
-ETH,Ethiopia,2027,37.636799,forecast,32.897795,44.557946
-ETH,Ethiopia,2028,40.812537,forecast,32.985953,51.833776
+ETH,Ethiopia,2026,34.313564,forecast,31.609108,37.869799
+ETH,Ethiopia,2027,37.636799,forecast,32.897835,44.557945
+ETH,Ethiopia,2028,40.812536,forecast,32.985957,51.833775
 FIN,Finland,1990,1.005162,actual,,
 FIN,Finland,1991,0.987025,actual,,
 FIN,Finland,1992,0.973657,actual,,
@@ -2271,9 +2271,9 @@ FIN,Finland,2022,0.770918,actual,,
 FIN,Finland,2023,0.770345,actual,,
 FIN,Finland,2024,0.753945,actual,,
 FIN,Finland,2025,0.754195,actual,,
-FIN,Finland,2026,0.748576,forecast,0.7318986,0.76911216
-FIN,Finland,2027,0.74304203,forecast,0.71609913,0.77827609
-FIN,Finland,2028,0.73770711,forecast,0.69583689,0.78772882
+FIN,Finland,2026,0.748576,forecast,0.73189861,0.76911209
+FIN,Finland,2027,0.74304202,forecast,0.71609937,0.77827608
+FIN,Finland,2028,0.73770711,forecast,0.69583692,0.78772882
 FJI,Fiji,1990,0.64757626,actual,,
 FJI,Fiji,1991,0.66393338,actual,,
 FJI,Fiji,1992,0.69007957,actual,,
@@ -2310,9 +2310,9 @@ FJI,Fiji,2022,0.91822627,actual,,
 FJI,Fiji,2023,0.90882021,actual,,
 FJI,Fiji,2024,0.94356618,actual,,
 FJI,Fiji,2025,0.93409444,actual,,
-FJI,Fiji,2026,0.93227498,forecast,0.89995605,0.97263477
-FJI,Fiji,2027,0.92916138,forecast,0.87694639,0.99907576
-FJI,Fiji,2028,0.9253522,forecast,0.84444012,1.0254751
+FJI,Fiji,2026,0.93227498,forecast,0.89995605,0.97263463
+FJI,Fiji,2027,0.92916137,forecast,0.87694685,0.99907575
+FJI,Fiji,2028,0.92535219,forecast,0.84444017,1.0254751
 FRA,France,1990,1.025418,actual,,
 FRA,France,1991,1.016227,actual,,
 FRA,France,1992,1.013658,actual,,
@@ -2349,9 +2349,9 @@ FRA,France,2022,0.682729,actual,,
 FRA,France,2023,0.678524,actual,,
 FRA,France,2024,0.681239,actual,,
 FRA,France,2025,0.677618,actual,,
-FRA,France,2026,0.67345583,forecast,0.65066488,0.70189032
-FRA,France,2027,0.66912886,forecast,0.63241155,0.71821458
-FRA,France,2028,0.66515392,forecast,0.60833955,0.73529224
+FRA,France,2026,0.67345583,forecast,0.65066488,0.70189022
+FRA,France,2027,0.66912886,forecast,0.63241187,0.71821457
+FRA,France,2028,0.66515391,forecast,0.60833959,0.73529223
 FRO,Faroe Islands,2008,6.352568,actual,,
 FRO,Faroe Islands,2009,6.4142959,actual,,
 FRO,Faroe Islands,2010,6.777634,actual,,
@@ -2370,9 +2370,9 @@ FRO,Faroe Islands,2022,6.3023256,actual,,
 FRO,Faroe Islands,2023,6.2553288,actual,,
 FRO,Faroe Islands,2024,6.2214369,actual,,
 FRO,Faroe Islands,2025,6.267422,actual,,
-FRO,Faroe Islands,2026,6.2419124,forecast,5.9949658,6.5520313
-FRO,Faroe Islands,2027,6.2123155,forecast,5.8145421,6.7499636
-FRO,Faroe Islands,2028,6.178239,forecast,5.5641606,6.9488492
+FRO,Faroe Islands,2026,6.2419123,forecast,5.9949658,6.5520302
+FRO,Faroe Islands,2027,6.2123155,forecast,5.8145456,6.7499636
+FRO,Faroe Islands,2028,6.178239,forecast,5.564161,6.9488492
 FSM,"Micronesia, Fed. Sts.",1990,0.86891582,actual,,
 FSM,"Micronesia, Fed. Sts.",1991,0.88336877,actual,,
 FSM,"Micronesia, Fed. Sts.",1992,0.88986083,actual,,
@@ -2409,9 +2409,9 @@ FSM,"Micronesia, Fed. Sts.",2022,0.90616388,actual,,
 FSM,"Micronesia, Fed. Sts.",2023,0.92182659,actual,,
 FSM,"Micronesia, Fed. Sts.",2024,0.9385658,actual,,
 FSM,"Micronesia, Fed. Sts.",2025,0.96758626,actual,,
-FSM,"Micronesia, Fed. Sts.",2026,0.97568873,forecast,0.92701147,1.0375511
-FSM,"Micronesia, Fed. Sts.",2027,0.97902482,forecast,0.90024138,1.0876675
-FSM,"Micronesia, Fed. Sts.",2028,0.98057532,forecast,0.85869562,1.1381542
+FSM,"Micronesia, Fed. Sts.",2026,0.97568872,forecast,0.92701148,1.0375509
+FSM,"Micronesia, Fed. Sts.",2027,0.97902481,forecast,0.90024207,1.0876675
+FSM,"Micronesia, Fed. Sts.",2028,0.98057531,forecast,0.8586957,1.1381542
 GAB,Gabon,1990,146.77914,actual,,
 GAB,Gabon,1991,125.84038,actual,,
 GAB,Gabon,1992,123.29969,actual,,
@@ -2448,9 +2448,9 @@ GAB,Gabon,2022,269.67302,actual,,
 GAB,Gabon,2023,251.55425,actual,,
 GAB,Gabon,2024,252.09709,actual,,
 GAB,Gabon,2025,238.13953,actual,,
-GAB,Gabon,2026,234.5573,forecast,220.68082,252.3842
-GAB,Gabon,2027,231.47684,forecast,209.45584,262.40125
-GAB,Gabon,2028,228.91204,forecast,195.42659,273.3935
+GAB,Gabon,2026,234.5573,forecast,220.68082,252.38414
+GAB,Gabon,2027,231.47684,forecast,209.45603,262.40124
+GAB,Gabon,2028,228.91204,forecast,195.42661,273.3935
 GBR,United Kingdom,1990,0.651578,actual,,
 GBR,United Kingdom,1991,0.672007,actual,,
 GBR,United Kingdom,1992,0.672865,actual,,
@@ -2487,9 +2487,9 @@ GBR,United Kingdom,2022,0.633175,actual,,
 GBR,United Kingdom,2023,0.660709,actual,,
 GBR,United Kingdom,2024,0.664153,actual,,
 GBR,United Kingdom,2025,0.677133,actual,,
-GBR,United Kingdom,2026,0.67952851,forecast,0.65350493,0.71216186
-GBR,United Kingdom,2027,0.68002417,forecast,0.63785838,0.73687837
-GBR,United Kingdom,2028,0.67962408,forecast,0.61416847,0.7614667
+GBR,United Kingdom,2026,0.67952851,forecast,0.65350494,0.71216175
+GBR,United Kingdom,2027,0.68002417,forecast,0.63785875,0.73687836
+GBR,United Kingdom,2028,0.67962407,forecast,0.61416851,0.7614667
 GEO,Georgia,1990,5.4201261e-07,actual,,
 GEO,Georgia,1991,8.480375e-07,actual,,
 GEO,Georgia,1992,1.1754693e-05,actual,,
@@ -2526,9 +2526,9 @@ GEO,Georgia,2022,0.87388802,actual,,
 GEO,Georgia,2023,0.8675499,actual,,
 GEO,Georgia,2024,0.88766617,actual,,
 GEO,Georgia,2025,0.92806715,actual,,
-GEO,Georgia,2026,0.94358663,forecast,0.90094467,0.99748506
-GEO,Georgia,2027,0.95459736,forecast,0.88490708,1.0498256
-GEO,Georgia,2028,0.96322329,forecast,0.85436157,1.1020679
+GEO,Georgia,2026,0.94358663,forecast,0.90094467,0.99748487
+GEO,Georgia,2027,0.95459735,forecast,0.88490769,1.0498255
+GEO,Georgia,2028,0.96322328,forecast,0.85436163,1.1020679
 GHA,Ghana,1990,0.017222948,actual,,
 GHA,Ghana,1991,0.019998354,actual,,
 GHA,Ghana,1992,0.021732925,actual,,
@@ -2565,9 +2565,9 @@ GHA,Ghana,2022,2.571451,actual,,
 GHA,Ghana,2023,3.4741992,actual,,
 GHA,Ghana,2024,4.2672331,actual,,
 GHA,Ghana,2025,4.7500898,actual,,
-GHA,Ghana,2026,5.2347364,forecast,4.7634457,5.862901
-GHA,Ghana,2027,5.6879831,forecast,4.8729446,6.9057366
-GHA,Ghana,2028,6.1223504,forecast,4.7935431,8.0580266
+GHA,Ghana,2026,5.2347364,forecast,4.7634458,5.8628988
+GHA,Ghana,2027,5.687983,forecast,4.8729515,6.9057365
+GHA,Ghana,2028,6.1223503,forecast,4.793544,8.0580266
 GIN,Guinea,1990,444.7262,actual,,
 GIN,Guinea,1991,541.24471,actual,,
 GIN,Guinea,1992,667.93888,actual,,
@@ -2604,9 +2604,9 @@ GIN,Guinea,2022,2956.4301,actual,,
 GIN,Guinea,2023,3129.1137,actual,,
 GIN,Guinea,2024,3099.9283,actual,,
 GIN,Guinea,2025,3118.807,actual,,
-GIN,Guinea,2026,3124.3,forecast,2989.2822,3294.5709
-GIN,Guinea,2027,3123.8635,forecast,2905.6365,3420.9189
-GIN,Guinea,2028,3118.9774,forecast,2781.3486,3547.147
+GIN,Guinea,2026,3124.3,forecast,2989.2822,3294.5704
+GIN,Guinea,2027,3123.8635,forecast,2905.6385,3420.9189
+GIN,Guinea,2028,3118.9774,forecast,2781.3488,3547.147
 GMB,"Gambia, The",1990,2.3622285,actual,,
 GMB,"Gambia, The",1991,2.4736093,actual,,
 GMB,"Gambia, The",1992,2.5906922,actual,,
@@ -2643,9 +2643,9 @@ GMB,"Gambia, The",2022,14.976421,actual,,
 GMB,"Gambia, The",2023,16.423365,actual,,
 GMB,"Gambia, The",2024,17.529525,actual,,
 GMB,"Gambia, The",2025,19.052774,actual,,
-GMB,"Gambia, The",2026,19.957182,forecast,18.945999,21.243424
-GMB,"Gambia, The",2027,20.696191,forecast,19.005218,23.031591
-GMB,"Gambia, The",2028,21.325986,forecast,18.635684,24.812158
+GMB,"Gambia, The",2026,19.957182,forecast,18.945999,21.24342
+GMB,"Gambia, The",2027,20.696191,forecast,19.005233,23.031591
+GMB,"Gambia, The",2028,21.325985,forecast,18.635686,24.812158
 GNB,Guinea-Bissau,1990,26.573816,actual,,
 GNB,Guinea-Bissau,1991,43.156469,actual,,
 GNB,Guinea-Bissau,1992,69.613662,actual,,
@@ -2682,9 +2682,9 @@ GNB,Guinea-Bissau,2022,197.53225,actual,,
 GNB,Guinea-Bissau,2023,198.17444,actual,,
 GNB,Guinea-Bissau,2024,196.01892,actual,,
 GNB,Guinea-Bissau,2025,199.04716,actual,,
-GNB,Guinea-Bissau,2026,198.57254,forecast,193.46453,204.88692
-GNB,Guinea-Bissau,2027,197.78391,forecast,189.51255,208.67152
-GNB,Guinea-Bissau,2028,196.86453,forecast,183.99908,212.38494
+GNB,Guinea-Bissau,2026,198.57254,forecast,193.46454,204.8869
+GNB,Guinea-Bissau,2027,197.78391,forecast,189.51262,208.67152
+GNB,Guinea-Bissau,2028,196.86453,forecast,183.99909,212.38494
 GNQ,Equatorial Guinea,1990,140.0164,actual,,
 GNQ,Equatorial Guinea,1991,140.24705,actual,,
 GNQ,Equatorial Guinea,1992,115.97291,actual,,
@@ -2721,9 +2721,9 @@ GNQ,Equatorial Guinea,2022,261.0062,actual,,
 GNQ,Equatorial Guinea,2023,242.25504,actual,,
 GNQ,Equatorial Guinea,2024,248.73956,actual,,
 GNQ,Equatorial Guinea,2025,238.61517,actual,,
-GNQ,Equatorial Guinea,2026,236.46674,forecast,219.96421,257.93461
-GNQ,Equatorial Guinea,2027,234.57343,forecast,208.34167,272.19616
-GNQ,Equatorial Guinea,2028,232.94539,forecast,193.09636,287.56758
+GNQ,Equatorial Guinea,2026,236.46674,forecast,219.96422,257.93454
+GNQ,Equatorial Guinea,2027,234.57343,forecast,208.3419,272.19616
+GNQ,Equatorial Guinea,2028,232.94538,forecast,193.09639,287.56758
 GRC,Greece,1990,0.335502,actual,,
 GRC,Greece,1991,0.388744,actual,,
 GRC,Greece,1992,0.43633,actual,,
@@ -2760,9 +2760,9 @@ GRC,Greece,2022,0.502755,actual,,
 GRC,Greece,2023,0.506626,actual,,
 GRC,Greece,2024,0.515086,actual,,
 GRC,Greece,2025,0.526872,actual,,
-GRC,Greece,2026,0.52827185,forecast,0.51087234,0.54995747
-GRC,Greece,2027,0.52806418,forecast,0.49985424,0.56571141
-GRC,Greece,2028,0.52715646,forecast,0.48330146,0.5811566
+GRC,Greece,2026,0.52827184,forecast,0.51087234,0.54995739
+GRC,Greece,2027,0.52806417,forecast,0.49985449,0.5657114
+GRC,Greece,2028,0.52715645,forecast,0.48330148,0.58115659
 GRD,Grenada,1990,1.652636,actual,,
 GRD,Grenada,1991,1.7051988,actual,,
 GRD,Grenada,1992,1.7340869,actual,,
@@ -2799,9 +2799,9 @@ GRD,Grenada,2022,1.6116366,actual,,
 GRD,Grenada,2023,1.623789,actual,,
 GRD,Grenada,2024,1.6114518,actual,,
 GRD,Grenada,2025,1.5425169,actual,,
-GRD,Grenada,2026,1.5214747,forecast,1.4726685,1.5822441
-GRD,Grenada,2027,1.503692,forecast,1.4254344,1.6079581
-GRD,Grenada,2028,1.4883737,forecast,1.3676971,1.6366037
+GRD,Grenada,2026,1.5214747,forecast,1.4726685,1.5822439
+GRD,Grenada,2027,1.5036919,forecast,1.4254351,1.6079581
+GRD,Grenada,2028,1.4883737,forecast,1.3676972,1.6366037
 GRL,Greenland,1990,5.5399932,actual,,
 GRL,Greenland,1991,5.5316048,actual,,
 GRL,Greenland,1992,5.4919521,actual,,
@@ -2836,11 +2836,11 @@ GRL,Greenland,2020,5.5168594,actual,,
 GRL,Greenland,2021,5.2741265,actual,,
 GRL,Greenland,2022,5.1999721,actual,,
 GRL,Greenland,2023,5.1078838,actual,,
-GRL,Greenland,2024,5.0554743,forecast,4.85122,5.3122273
-GRL,Greenland,2025,5.008556,forecast,4.6811401,5.4518237
-GRL,Greenland,2026,4.9651064,forecast,4.4614707,5.5986487
-GRL,Greenland,2027,4.9241672,forecast,4.4246842,5.5524856
-GRL,Greenland,2028,4.8851458,forecast,4.389621,5.5084852
+GRL,Greenland,2024,5.0554743,forecast,4.85122,5.3122264
+GRL,Greenland,2025,5.0085559,forecast,4.6811431,5.4518236
+GRL,Greenland,2026,4.9651063,forecast,4.4614711,5.5986486
+GRL,Greenland,2027,4.9241671,forecast,4.4246845,5.5524856
+GRL,Greenland,2028,4.8851457,forecast,4.3896213,5.5084851
 GTM,Guatemala,1990,1.0018998,actual,,
 GTM,Guatemala,1991,1.2886956,actual,,
 GTM,Guatemala,1992,1.3716343,actual,,
@@ -2877,9 +2877,9 @@ GTM,Guatemala,2022,3.1908009,actual,,
 GTM,Guatemala,2023,3.2773281,actual,,
 GTM,Guatemala,2024,3.3156239,actual,,
 GTM,Guatemala,2025,3.3345116,actual,,
-GTM,Guatemala,2026,3.337777,forecast,3.2497641,3.4466556
-GTM,Guatemala,2027,3.3358804,forecast,3.1929047,3.5243106
-GTM,Guatemala,2028,3.3314076,forecast,3.1083503,3.6009876
+GTM,Guatemala,2026,3.337777,forecast,3.2497641,3.4466552
+GTM,Guatemala,2027,3.3358804,forecast,3.192906,3.5243105
+GTM,Guatemala,2028,3.3314076,forecast,3.1083504,3.6009876
 GUY,Guyana,1990,17.274281,actual,,
 GUY,Guyana,1991,39.18938,actual,,
 GUY,Guyana,1992,42.646226,actual,,
@@ -2916,9 +2916,9 @@ GUY,Guyana,2022,94.068599,actual,,
 GUY,Guyana,2023,77.933968,actual,,
 GUY,Guyana,2024,77.079568,actual,,
 GUY,Guyana,2025,68.201109,actual,,
-GUY,Guyana,2026,66.6154,forecast,60.053599,75.452161
-GUY,Guyana,2027,65.210555,forecast,55.016423,80.709021
-GUY,Guyana,2028,64.138839,forecast,49.014558,86.748047
+GUY,Guyana,2026,66.6154,forecast,60.053601,75.45213
+GUY,Guyana,2027,65.210555,forecast,55.016509,80.70902
+GUY,Guyana,2028,64.138838,forecast,49.014568,86.748047
 HKG,"Hong Kong SAR, China",1990,5.7555824,actual,,
 HKG,"Hong Kong SAR, China",1991,6.0761861,actual,,
 HKG,"Hong Kong SAR, China",1992,6.5289044,actual,,
@@ -2955,9 +2955,9 @@ HKG,"Hong Kong SAR, China",2022,5.5746942,actual,,
 HKG,"Hong Kong SAR, China",2023,5.5312561,actual,,
 HKG,"Hong Kong SAR, China",2024,5.6206431,actual,,
 HKG,"Hong Kong SAR, China",2025,5.5144671,actual,,
-HKG,"Hong Kong SAR, China",2026,5.4694407,forecast,5.2653482,5.7250834
-HKG,"Hong Kong SAR, China",2027,5.4240002,forecast,5.0961922,5.8651652
-HKG,"Hong Kong SAR, China",2028,5.3807878,forecast,4.8754364,6.0108802
+HKG,"Hong Kong SAR, China",2026,5.4694407,forecast,5.2653483,5.7250825
+HKG,"Hong Kong SAR, China",2027,5.4240002,forecast,5.0961951,5.8651651
+HKG,"Hong Kong SAR, China",2028,5.3807877,forecast,4.8754367,6.0108801
 HND,Honduras,1990,5.7095276,actual,,
 HND,Honduras,1991,5.611955,actual,,
 HND,Honduras,1992,5.799416,actual,,
@@ -2994,8 +2994,8 @@ HND,Honduras,2022,10.807421,actual,,
 HND,Honduras,2023,11.052053,actual,,
 HND,Honduras,2024,11.291247,actual,,
 HND,Honduras,2025,11.864084,actual,,
-HND,Honduras,2026,12.096551,forecast,11.730006,12.552021
-HND,Honduras,2027,12.255314,forecast,11.652479,13.055776
+HND,Honduras,2026,12.096551,forecast,11.730006,12.55202
+HND,Honduras,2027,12.255314,forecast,11.652484,13.055776
 HND,Honduras,2028,12.370269,forecast,11.421483,13.529808
 HRV,Croatia,1990,0.00084027038,actual,,
 HRV,Croatia,1991,0.0016198404,actual,,
@@ -3033,9 +3033,9 @@ HRV,Croatia,2022,0.41628591,actual,,
 HRV,Croatia,2023,0.42957154,actual,,
 HRV,Croatia,2024,0.44841836,actual,,
 HRV,Croatia,2025,0.47081305,actual,,
-HRV,Croatia,2026,0.48014921,forecast,0.45933336,0.50640421
-HRV,Croatia,2027,0.48647716,forecast,0.45238625,0.53289482
-HRV,Croatia,2028,0.49146651,forecast,0.43810205,0.55916838
+HRV,Croatia,2026,0.4801492,forecast,0.45933336,0.50640412
+HRV,Croatia,2027,0.48647715,forecast,0.45238655,0.53289482
+HRV,Croatia,2028,0.4914665,forecast,0.43810208,0.55916837
 HTI,Haiti,1990,1.7673908,actual,,
 HTI,Haiti,1991,1.9593496,actual,,
 HTI,Haiti,1992,2.3162302,actual,,
@@ -3072,9 +3072,9 @@ HTI,Haiti,2022,57.675938,actual,,
 HTI,Haiti,2023,72.62276,actual,,
 HTI,Haiti,2024,85.946453,actual,,
 HTI,Haiti,2025,112.35972,actual,,
-HTI,Haiti,2026,137.92698,forecast,128.67613,149.92259
-HTI,Haiti,2027,162.97536,forecast,145.44403,187.98372
-HTI,Haiti,2028,186.518,forecast,155.78515,228.30624
+HTI,Haiti,2026,137.92698,forecast,128.67613,149.92255
+HTI,Haiti,2027,162.97535,forecast,145.44418,187.98372
+HTI,Haiti,2028,186.51799,forecast,155.78517,228.30623
 HUN,Hungary,1990,22.90996,actual,,
 HUN,Hungary,1991,30.075264,actual,,
 HUN,Hungary,1992,35.729972,actual,,
@@ -3111,9 +3111,9 @@ HUN,Hungary,2022,155.23013,actual,,
 HUN,Hungary,2023,169.08707,actual,,
 HUN,Hungary,2024,175.57809,actual,,
 HUN,Hungary,2025,183.57556,actual,,
-HUN,Hungary,2026,189.16331,forecast,182.32339,197.71956
-HUN,Hungary,2027,193.93044,forecast,182.56882,209.18698
-HUN,Hungary,2028,198.23856,forecast,180.18045,220.67972
+HUN,Hungary,2026,189.16331,forecast,182.32339,197.71953
+HUN,Hungary,2027,193.93044,forecast,182.56892,209.18697
+HUN,Hungary,2028,198.23856,forecast,180.18046,220.67972
 IDN,Indonesia,1990,350.17698,actual,,
 IDN,Indonesia,1991,368.41794,actual,,
 IDN,Indonesia,1992,386.46443,actual,,
@@ -3150,9 +3150,9 @@ IDN,Indonesia,2022,4918.7042,actual,,
 IDN,Indonesia,2023,4815.7734,actual,,
 IDN,Indonesia,2024,4740.937,actual,,
 IDN,Indonesia,2025,4720.9975,actual,,
-IDN,Indonesia,2026,4693.8878,forecast,4542.654,4882.222
-IDN,Indonesia,2027,4667.045,forecast,4423.0979,4992.1548
-IDN,Indonesia,2028,4640.1887,forecast,4262.3526,5104.4807
+IDN,Indonesia,2026,4693.8878,forecast,4542.654,4882.2213
+IDN,Indonesia,2027,4667.045,forecast,4423.1001,4992.1548
+IDN,Indonesia,2028,4640.1887,forecast,4262.3529,5104.4807
 IND,India,1990,5.4954884,actual,,
 IND,India,1991,6.0467291,actual,,
 IND,India,1992,6.4420232,actual,,
@@ -3189,9 +3189,9 @@ IND,India,2022,20.492705,actual,,
 IND,India,2023,20.450063,actual,,
 IND,India,2024,20.360498,actual,,
 IND,India,2025,19.95127,actual,,
-IND,India,2026,19.793928,forecast,19.213439,20.514447
-IND,India,2027,19.651914,forecast,18.71605,20.892271
-IND,India,2028,19.523774,forecast,18.073365,21.291456
+IND,India,2026,19.793928,forecast,19.213439,20.514445
+IND,India,2027,19.651913,forecast,18.716059,20.892271
+IND,India,2028,19.523773,forecast,18.073366,21.291456
 IRL,Ireland,1990,0.783812,actual,,
 IRL,Ireland,1991,0.77183,actual,,
 IRL,Ireland,1992,0.775855,actual,,
@@ -3228,9 +3228,9 @@ IRL,Ireland,2022,0.721422,actual,,
 IRL,Ireland,2023,0.740333,actual,,
 IRL,Ireland,2024,0.740894,actual,,
 IRL,Ireland,2025,0.750891,actual,,
-IRL,Ireland,2026,0.75059485,forecast,0.72721618,0.7796732
-IRL,Ireland,2027,0.74883432,forecast,0.71098233,0.79917656
-IRL,Ireland,2028,0.74614906,forecast,0.68736398,0.81816498
+IRL,Ireland,2026,0.75059484,forecast,0.72721618,0.7796731
+IRL,Ireland,2027,0.74883432,forecast,0.71098267,0.79917656
+IRL,Ireland,2028,0.74614906,forecast,0.68736402,0.81816498
 IRN,"Iran, Islamic Rep.",1990,96.237305,actual,,
 IRN,"Iran, Islamic Rep.",1991,116.93597,actual,,
 IRN,"Iran, Islamic Rep.",1992,147.87688,actual,,
@@ -3267,9 +3267,9 @@ IRN,"Iran, Islamic Rep.",2022,71211.431,actual,,
 IRN,"Iran, Islamic Rep.",2023,94280.267,actual,,
 IRN,"Iran, Islamic Rep.",2024,118391.3,actual,,
 IRN,"Iran, Islamic Rep.",2025,171498.55,actual,,
-IRN,"Iran, Islamic Rep.",2026,229234.6,forecast,203098.57,265113.31
-IRN,"Iran, Islamic Rep.",2027,290915.6,forecast,238553.14,373138.89
-IRN,"Iran, Islamic Rep.",2028,351713.01,forecast,256947.31,500352.36
+IRN,"Iran, Islamic Rep.",2026,229234.6,forecast,203098.58,265113.18
+IRN,"Iran, Islamic Rep.",2027,290915.61,forecast,238553.59,373138.9
+IRN,"Iran, Islamic Rep.",2028,351713.03,forecast,256947.38,500352.39
 IRQ,Iraq,1995,79.073471,actual,,
 IRQ,Iraq,1996,69.282436,actual,,
 IRQ,Iraq,1997,87.098933,actual,,
@@ -3301,9 +3301,9 @@ IRQ,Iraq,2022,657.11031,actual,,
 IRQ,Iraq,2023,544.40562,actual,,
 IRQ,Iraq,2024,552.51085,actual,,
 IRQ,Iraq,2025,492.93355,actual,,
-IRQ,Iraq,2026,484.28679,forecast,428.51128,560.96422
-IRQ,Iraq,2027,476.51965,forecast,389.91448,612.84461
-IRQ,Iraq,2028,470.6447,forecast,342.67163,672.09699
+IRQ,Iraq,2026,484.28679,forecast,428.51129,560.96394
+IRQ,Iraq,2027,476.51965,forecast,389.9152,612.8446
+IRQ,Iraq,2028,470.64469,forecast,342.67171,672.09699
 ISL,Iceland,1990,67.297073,actual,,
 ISL,Iceland,1991,70.541136,actual,,
 ISL,Iceland,1992,71.348377,actual,,
@@ -3340,9 +3340,9 @@ ISL,Iceland,2022,134.89949,actual,,
 ISL,Iceland,2023,137.85032,actual,,
 ISL,Iceland,2024,141.75811,actual,,
 ISL,Iceland,2025,151.36799,actual,,
-ISL,Iceland,2026,154.7822,forecast,148.005,163.33452
-ISL,Iceland,2027,156.96379,forecast,145.85607,172.10059
-ISL,Iceland,2028,158.52427,forecast,141.14575,180.59939
+ISL,Iceland,2026,154.78219,forecast,148.005,163.33449
+ISL,Iceland,2027,156.96379,forecast,145.85617,172.10059
+ISL,Iceland,2028,158.52427,forecast,141.14576,180.59939
 ISR,Israel,1990,1.70674,actual,,
 ISR,Israel,1991,1.983234,actual,,
 ISR,Israel,1992,2.172858,actual,,
@@ -3379,9 +3379,9 @@ ISR,Israel,2022,3.442983,actual,,
 ISR,Israel,2023,3.456822,actual,,
 ISR,Israel,2024,3.50198,actual,,
 ISR,Israel,2025,3.487723,actual,,
-ISR,Israel,2026,3.4715271,forecast,3.355043,3.6168076
-ISR,Israel,2027,3.4523401,forecast,3.2644914,3.703328
-ISR,Israel,2028,3.4314689,forecast,3.1407926,3.7900194
+ISR,Israel,2026,3.4715271,forecast,3.355043,3.616807
+ISR,Israel,2027,3.45234,forecast,3.264493,3.703328
+ISR,Israel,2028,3.4314688,forecast,3.1407927,3.7900193
 ITA,Italy,1990,0.691461,actual,,
 ITA,Italy,1991,0.71955,actual,,
 ITA,Italy,1992,0.734248,actual,,
@@ -3418,9 +3418,9 @@ ITA,Italy,2022,0.59129,actual,,
 ITA,Italy,2023,0.601949,actual,,
 ITA,Italy,2024,0.599627,actual,,
 ITA,Italy,2025,0.610275,actual,,
-ITA,Italy,2026,0.60958095,forecast,0.58683591,0.63807092
-ITA,Italy,2027,0.60763943,forecast,0.57091818,0.65705875
-ITA,Italy,2028,0.60524686,forecast,0.54840709,0.67611645
+ITA,Italy,2026,0.60958095,forecast,0.58683592,0.63807082
+ITA,Italy,2027,0.60763942,forecast,0.57091851,0.65705875
+ITA,Italy,2028,0.60524685,forecast,0.54840713,0.67611645
 JAM,Jamaica,1990,2.7453689,actual,,
 JAM,Jamaica,1991,4.0664992,actual,,
 JAM,Jamaica,1992,6.3628517,actual,,
@@ -3457,9 +3457,9 @@ JAM,Jamaica,2022,85.536624,actual,,
 JAM,Jamaica,2023,91.832864,actual,,
 JAM,Jamaica,2024,93.965711,actual,,
 JAM,Jamaica,2025,95.681835,actual,,
-JAM,Jamaica,2026,97.625521,forecast,94.855539,101.05999
-JAM,Jamaica,2027,99.330508,forecast,94.7525,105.38701
-JAM,Jamaica,2028,100.80428,forecast,93.553399,109.61741
+JAM,Jamaica,2026,97.62552,forecast,94.855539,101.05998
+JAM,Jamaica,2027,99.330507,forecast,94.75254,105.38701
+JAM,Jamaica,2028,100.80428,forecast,93.553402,109.61741
 JOR,Jordan,1990,0.18185299,actual,,
 JOR,Jordan,1991,0.18546508,actual,,
 JOR,Jordan,1992,0.19355221,actual,,
@@ -3496,9 +3496,9 @@ JOR,Jordan,2022,0.31023206,actual,,
 JOR,Jordan,2023,0.30421425,actual,,
 JOR,Jordan,2024,0.30231407,actual,,
 JOR,Jordan,2025,0.30058844,actual,,
-JOR,Jordan,2026,0.29875285,forecast,0.28329565,0.31843915
-JOR,Jordan,2027,0.29680864,forecast,0.27205395,0.33106899
-JOR,Jordan,2028,0.29497295,forecast,0.25700793,0.34432273
+JOR,Jordan,2026,0.29875285,forecast,0.28329565,0.31843909
+JOR,Jordan,2027,0.29680864,forecast,0.27205417,0.33106899
+JOR,Jordan,2028,0.29497294,forecast,0.25700796,0.34432273
 JPN,Japan,1990,187.6197,actual,,
 JPN,Japan,1991,186.75359,actual,,
 JPN,Japan,1992,185.65514,actual,,
@@ -3535,9 +3535,9 @@ JPN,Japan,2022,94.922107,actual,,
 JPN,Japan,2023,93.831737,actual,,
 JPN,Japan,2024,94.462599,actual,,
 JPN,Japan,2025,97.08005,actual,,
-JPN,Japan,2026,97.277734,forecast,94.25538,101.0366
-JPN,Japan,2027,97.17949,forecast,92.279375,103.69556
-JPN,Japan,2028,96.913637,forecast,89.296859,106.24268
+JPN,Japan,2026,97.277734,forecast,94.255381,101.03659
+JPN,Japan,2027,97.17949,forecast,92.279419,103.69556
+JPN,Japan,2028,96.913636,forecast,89.296864,106.24268
 KAZ,Kazakhstan,1990,0.00068628928,actual,,
 KAZ,Kazakhstan,1991,0.001303492,actual,,
 KAZ,Kazakhstan,1992,0.020037097,actual,,
@@ -3574,9 +3574,9 @@ KAZ,Kazakhstan,2022,144.3132,actual,,
 KAZ,Kazakhstan,2023,152.41536,actual,,
 KAZ,Kazakhstan,2024,162.09867,actual,,
 KAZ,Kazakhstan,2025,172.87826,actual,,
-KAZ,Kazakhstan,2026,180.34698,forecast,170.37937,193.09407
-KAZ,Kazakhstan,2027,186.58947,forecast,169.98494,209.72957
-KAZ,Kazakhstan,2028,192.38448,forecast,166.0098,227.02309
+KAZ,Kazakhstan,2026,180.34698,forecast,170.37937,193.09402
+KAZ,Kazakhstan,2027,186.58946,forecast,169.98508,209.72957
+KAZ,Kazakhstan,2028,192.38448,forecast,166.00982,227.02309
 KEN,Kenya,1990,8.4644538,actual,,
 KEN,Kenya,1991,9.2136284,actual,,
 KEN,Kenya,1992,10.710669,actual,,
@@ -3613,9 +3613,9 @@ KEN,Kenya,2022,42.270219,actual,,
 KEN,Kenya,2023,42.969528,actual,,
 KEN,Kenya,2024,43.256017,actual,,
 KEN,Kenya,2025,43.547148,actual,,
-KEN,Kenya,2026,43.59616,forecast,42.669631,44.73575
-KEN,Kenya,2027,43.567788,forecast,42.060281,45.535377
-KEN,Kenya,2028,43.487909,forecast,41.131414,46.29505
+KEN,Kenya,2026,43.59616,forecast,42.669631,44.735746
+KEN,Kenya,2027,43.567787,forecast,42.060295,45.535376
+KEN,Kenya,2028,43.487908,forecast,41.131415,46.295049
 KGZ,Kyrgyz Republic,1990,0.0038316343,actual,,
 KGZ,Kyrgyz Republic,1991,0.0087013256,actual,,
 KGZ,Kyrgyz Republic,1992,0.079128921,actual,,
@@ -3652,9 +3652,9 @@ KGZ,Kyrgyz Republic,2022,22.251862,actual,,
 KGZ,Kyrgyz Republic,2023,25.719236,actual,,
 KGZ,Kyrgyz Republic,2024,26.701476,actual,,
 KGZ,Kyrgyz Republic,2025,29.193566,actual,,
-KGZ,Kyrgyz Republic,2026,31.048999,forecast,28.995083,33.709427
-KGZ,Kyrgyz Republic,2027,32.710052,forecast,29.238613,37.652993
-KGZ,Kyrgyz Republic,2028,34.280426,forecast,28.705259,41.840513
+KGZ,Kyrgyz Republic,2026,31.048999,forecast,28.995083,33.709418
+KGZ,Kyrgyz Republic,2027,32.710052,forecast,29.238643,37.652993
+KGZ,Kyrgyz Republic,2028,34.280425,forecast,28.705262,41.840512
 KHM,Cambodia,1990,73.241283,actual,,
 KHM,Cambodia,1991,146.96178,actual,,
 KHM,Cambodia,1992,252.05887,actual,,
@@ -3691,8 +3691,8 @@ KHM,Cambodia,2022,1378.6845,actual,,
 KHM,Cambodia,2023,1343.0209,actual,,
 KHM,Cambodia,2024,1340.8205,actual,,
 KHM,Cambodia,2025,1349.4922,actual,,
-KHM,Cambodia,2026,1343.3999,forecast,1305.443,1390.456
-KHM,Cambodia,2027,1336.1256,forecast,1274.8016,1417.2361
+KHM,Cambodia,2026,1343.3999,forecast,1305.443,1390.4558
+KHM,Cambodia,2027,1336.1256,forecast,1274.8021,1417.2361
 KHM,Cambodia,2028,1328.1174,forecast,1232.9775,1443.7166
 KIR,Kiribati,1990,0.52473871,actual,,
 KIR,Kiribati,1991,0.60864634,actual,,
@@ -3730,9 +3730,9 @@ KIR,Kiribati,2022,0.88807251,actual,,
 KIR,Kiribati,2023,0.94117131,actual,,
 KIR,Kiribati,2024,1.0620216,actual,,
 KIR,Kiribati,2025,1.1148055,actual,,
-KIR,Kiribati,2026,1.1518464,forecast,1.0731206,1.2540848
-KIR,Kiribati,2027,1.180349,forecast,1.051016,1.3653117
-KIR,Kiribati,2028,1.2052198,forecast,1.0030648,1.4811371
+KIR,Kiribati,2026,1.1518464,forecast,1.0731206,1.2540845
+KIR,Kiribati,2027,1.180349,forecast,1.0510172,1.3653117
+KIR,Kiribati,2028,1.2052198,forecast,1.0030649,1.4811371
 KNA,St. Kitts and Nevis,1990,1.486415,actual,,
 KNA,St. Kitts and Nevis,1991,1.4872404,actual,,
 KNA,St. Kitts and Nevis,1992,1.5311319,actual,,
@@ -3769,9 +3769,9 @@ KNA,St. Kitts and Nevis,2022,1.7803161,actual,,
 KNA,St. Kitts and Nevis,2023,1.7924708,actual,,
 KNA,St. Kitts and Nevis,2024,1.8538377,actual,,
 KNA,St. Kitts and Nevis,2025,1.8462932,actual,,
-KNA,St. Kitts and Nevis,2026,1.841694,forecast,1.7788064,1.9201812
-KNA,St. Kitts and Nevis,2027,1.8345836,forecast,1.7330173,1.9704424
-KNA,St. Kitts and Nevis,2028,1.8265007,forecast,1.669123,2.0209552
+KNA,St. Kitts and Nevis,2026,1.841694,forecast,1.7788064,1.920181
+KNA,St. Kitts and Nevis,2027,1.8345836,forecast,1.7330182,1.9704423
+KNA,St. Kitts and Nevis,2028,1.8265006,forecast,1.6691231,2.0209552
 KOR,"Korea, Rep.",1990,562.81864,actual,,
 KOR,"Korea, Rep.",1991,593.74899,actual,,
 KOR,"Korea, Rep.",1992,625.49482,actual,,
@@ -3808,9 +3808,9 @@ KOR,"Korea, Rep.",2022,810.15702,actual,,
 KOR,"Korea, Rep.",2023,811.04804,actual,,
 KOR,"Korea, Rep.",2024,809.26722,actual,,
 KOR,"Korea, Rep.",2025,816.32927,actual,,
-KOR,"Korea, Rep.",2026,814.26718,forecast,794.73592,838.36387
-KOR,"Korea, Rep.",2027,811.339,forecast,779.68241,852.87144
-KOR,"Korea, Rep.",2028,807.84553,forecast,758.54811,867.02482
+KOR,"Korea, Rep.",2026,814.26718,forecast,794.73593,838.36379
+KOR,"Korea, Rep.",2027,811.339,forecast,779.6827,852.87143
+KOR,"Korea, Rep.",2028,807.84553,forecast,758.54814,867.02481
 KWT,Kuwait,1990,0.1023959,actual,,
 KWT,Kuwait,1991,0.099013609,actual,,
 KWT,Kuwait,1992,0.098582963,actual,,
@@ -3847,9 +3847,9 @@ KWT,Kuwait,2022,0.22248709,actual,,
 KWT,Kuwait,2023,0.19728475,actual,,
 KWT,Kuwait,2024,0.18969638,actual,,
 KWT,Kuwait,2025,0.17536157,actual,,
-KWT,Kuwait,2026,0.17195643,forecast,0.15926449,0.18854628
-KWT,Kuwait,2027,0.16920827,forecast,0.14922264,0.19810409
-KWT,Kuwait,2028,0.16706591,forecast,0.13693941,0.20885852
+KWT,Kuwait,2026,0.17195643,forecast,0.15926449,0.18854622
+KWT,Kuwait,2027,0.16920827,forecast,0.14922281,0.19810408
+KWT,Kuwait,2028,0.16706591,forecast,0.13693943,0.20885852
 LAO,Lao PDR,1990,140.38348,actual,,
 LAO,Lao PDR,1991,153.40579,actual,,
 LAO,Lao PDR,1992,158.97782,actual,,
@@ -3886,9 +3886,9 @@ LAO,Lao PDR,2022,3276.849,actual,,
 LAO,Lao PDR,2023,3931.6331,actual,,
 LAO,Lao PDR,2024,4375.3707,actual,,
 LAO,Lao PDR,2025,4564.7413,actual,,
-LAO,Lao PDR,2026,4789.3136,forecast,4462.6737,5213.436
-LAO,Lao PDR,2027,5002.2671,forecast,4455.3015,5784.2708
-LAO,Lao PDR,2028,5207.2782,forecast,4335.6043,6396.4952
+LAO,Lao PDR,2026,4789.3136,forecast,4462.6738,5213.4345
+LAO,Lao PDR,2027,5002.2671,forecast,4455.3063,5784.2707
+LAO,Lao PDR,2028,5207.2781,forecast,4335.6048,6396.4951
 LBN,Lebanon,1990,183.52154,actual,,
 LBN,Lebanon,1991,262.11568,actual,,
 LBN,Lebanon,1992,505.97457,actual,,
@@ -3925,9 +3925,9 @@ LBN,Lebanon,2022,9527.6477,actual,,
 LBN,Lebanon,2023,33538.029,actual,,
 LBN,Lebanon,2024,41699.891,actual,,
 LBN,Lebanon,2025,47081.97,actual,,
-LBN,Lebanon,2026,52096.216,forecast,40145.547,71243.501
-LBN,Lebanon,2027,56640.261,forecast,36949.7,96789.427
-LBN,Lebanon,2028,60968.722,forecast,31017.972,130209.28
+LBN,Lebanon,2026,52096.216,forecast,40145.549,71243.428
+LBN,Lebanon,2027,56640.261,forecast,36949.846,96789.427
+LBN,Lebanon,2028,60968.721,forecast,31017.988,130209.29
 LBR,Liberia,1990,0.21978632,actual,,
 LBR,Liberia,1991,0.22438444,actual,,
 LBR,Liberia,1992,0.21705242,actual,,
@@ -3964,9 +3964,9 @@ LBR,Liberia,2022,0.440262,actual,,
 LBR,Liberia,2023,0.44498269,actual,,
 LBR,Liberia,2024,0.45443233,actual,,
 LBR,Liberia,2025,0.45925599,actual,,
-LBR,Liberia,2026,0.46301772,forecast,0.4190372,0.52199209
-LBR,Liberia,2027,0.46660113,forecast,0.39617909,0.57289329
-LBR,Liberia,2028,0.47057693,forecast,0.36326118,0.6292837
+LBR,Liberia,2026,0.46301771,forecast,0.41903721,0.52199188
+LBR,Liberia,2027,0.46660113,forecast,0.39617968,0.57289329
+LBR,Liberia,2028,0.47057692,forecast,0.36326124,0.6292837
 LBY,Libya,1990,0.10722287,actual,,
 LBY,Libya,1991,0.098397576,actual,,
 LBY,Libya,1992,0.1050533,actual,,
@@ -4003,9 +4003,9 @@ LBY,Libya,2022,2.3578317,actual,,
 LBY,Libya,2023,2.0953091,actual,,
 LBY,Libya,2024,2.2137365,actual,,
 LBY,Libya,2025,1.8374674,actual,,
-LBY,Libya,2026,1.823148,forecast,1.473267,2.3549524
-LBY,Libya,2027,1.8050104,forecast,1.2728604,2.7974706
-LBY,Libya,2028,1.7926092,forecast,1.0315487,3.3339043
+LBY,Libya,2026,1.823148,forecast,1.473267,2.3549505
+LBY,Libya,2027,1.8050104,forecast,1.2728646,2.7974706
+LBY,Libya,2028,1.7926092,forecast,1.0315491,3.3339044
 LCA,St. Lucia,1990,1.6016702,actual,,
 LCA,St. Lucia,1991,1.6342129,actual,,
 LCA,St. Lucia,1992,1.6256859,actual,,
@@ -4042,9 +4042,9 @@ LCA,St. Lucia,2022,1.4339074,actual,,
 LCA,St. Lucia,2023,1.400343,actual,,
 LCA,St. Lucia,2024,1.3917914,actual,,
 LCA,St. Lucia,2025,1.3885043,actual,,
-LCA,St. Lucia,2026,1.3756851,forecast,1.3145053,1.4529508
-LCA,St. Lucia,2027,1.3631137,forecast,1.2651602,1.4967755
-LCA,St. Lucia,2028,1.3510905,forecast,1.2007349,1.5424592
+LCA,St. Lucia,2026,1.3756851,forecast,1.3145053,1.4529505
+LCA,St. Lucia,2027,1.3631137,forecast,1.2651611,1.4967755
+LCA,St. Lucia,2028,1.3510904,forecast,1.200735,1.5424592
 LKA,Sri Lanka,1990,9.9564798,actual,,
 LKA,Sri Lanka,1991,10.653962,actual,,
 LKA,Sri Lanka,1992,11.396128,actual,,
@@ -4081,9 +4081,9 @@ LKA,Sri Lanka,2022,76.444486,actual,,
 LKA,Sri Lanka,2023,86.112342,actual,,
 LKA,Sri Lanka,2024,87.461141,actual,,
 LKA,Sri Lanka,2025,88.213772,actual,,
-LKA,Sri Lanka,2026,90.549227,forecast,81.357529,102.97344
-LKA,Sri Lanka,2027,92.944264,forecast,77.98621,115.82737
-LKA,Sri Lanka,2028,95.268451,forecast,72.175372,130.111
+LKA,Sri Lanka,2026,90.549226,forecast,81.357531,102.97339
+LKA,Sri Lanka,2027,92.944263,forecast,77.986337,115.82737
+LKA,Sri Lanka,2028,95.26845,forecast,72.175387,130.111
 LSO,Lesotho,1990,1.1159991,actual,,
 LSO,Lesotho,1991,1.2719363,actual,,
 LSO,Lesotho,1992,1.4169413,actual,,
@@ -4120,9 +4120,9 @@ LSO,Lesotho,2022,6.0887915,actual,,
 LSO,Lesotho,2023,5.9038672,actual,,
 LSO,Lesotho,2024,6.1062956,actual,,
 LSO,Lesotho,2025,5.8794618,actual,,
-LSO,Lesotho,2026,5.8406978,forecast,5.5071145,6.2682211
-LSO,Lesotho,2027,5.800124,forecast,5.2670721,6.5456843
-LSO,Lesotho,2028,5.7613767,forecast,4.9463951,6.8375062
+LSO,Lesotho,2026,5.8406978,forecast,5.5071145,6.2682196
+LSO,Lesotho,2027,5.800124,forecast,5.2670767,6.5456843
+LSO,Lesotho,2028,5.7613766,forecast,4.9463956,6.8375062
 LTU,Lithuania,1990,0.0013010547,actual,,
 LTU,Lithuania,1991,0.0041321011,actual,,
 LTU,Lithuania,1992,0.042109546,actual,,
@@ -4159,9 +4159,9 @@ LTU,Lithuania,2022,0.467686,actual,,
 LTU,Lithuania,2023,0.490897,actual,,
 LTU,Lithuania,2024,0.49104,actual,,
 LTU,Lithuania,2025,0.513169,actual,,
-LTU,Lithuania,2026,0.52139875,forecast,0.49644797,0.55303314
-LTU,Lithuania,2027,0.52780779,forecast,0.48704096,0.58380265
-LTU,Lithuania,2028,0.53323953,forecast,0.46956135,0.61508423
+LTU,Lithuania,2026,0.52139874,forecast,0.49644798,0.55303303
+LTU,Lithuania,2027,0.52780779,forecast,0.48704132,0.58380265
+LTU,Lithuania,2028,0.53323952,forecast,0.46956139,0.61508423
 LUX,Luxembourg,1990,0.925669,actual,,
 LUX,Luxembourg,1991,0.91171,actual,,
 LUX,Luxembourg,1992,0.924637,actual,,
@@ -4198,9 +4198,9 @@ LUX,Luxembourg,2022,0.799672,actual,,
 LUX,Luxembourg,2023,0.807471,actual,,
 LUX,Luxembourg,2024,0.815579,actual,,
 LUX,Luxembourg,2025,0.832451,actual,,
-LUX,Luxembourg,2026,0.8346799,forecast,0.80862067,0.86709507
-LUX,Luxembourg,2027,0.83463625,forecast,0.79234822,0.89088624
-LUX,Luxembourg,2028,0.83348512,forecast,0.76766766,0.91413314
+LUX,Luxembourg,2026,0.8346799,forecast,0.80862067,0.86709496
+LUX,Luxembourg,2027,0.83463624,forecast,0.7923486,0.89088623
+LUX,Luxembourg,2028,0.83348511,forecast,0.7676677,0.91413314
 LVA,Latvia,1990,0.0047318448,actual,,
 LVA,Latvia,1991,0.012018654,actual,,
 LVA,Latvia,1992,0.12132709,actual,,
@@ -4237,9 +4237,9 @@ LVA,Latvia,2022,0.473591,actual,,
 LVA,Latvia,2023,0.490918,actual,,
 LVA,Latvia,2024,0.496528,actual,,
 LVA,Latvia,2025,0.504702,actual,,
-LVA,Latvia,2026,0.50672655,forecast,0.487455,0.53088558
-LVA,Latvia,2027,0.50778328,forecast,0.47651272,0.54992538
-LVA,Latvia,2028,0.50820865,forecast,0.45959065,0.56895211
+LVA,Latvia,2026,0.50672655,forecast,0.487455,0.5308855
+LVA,Latvia,2027,0.50778328,forecast,0.476513,0.54992537
+LVA,Latvia,2028,0.50820864,forecast,0.45959068,0.56895211
 MAC,"Macao SAR, China",1990,2.7828641,actual,,
 MAC,"Macao SAR, China",1991,3.0054649,actual,,
 MAC,"Macao SAR, China",1992,3.3716076,actual,,
@@ -4276,9 +4276,9 @@ MAC,"Macao SAR, China",2022,4.6251118,actual,,
 MAC,"Macao SAR, China",2023,4.6553072,actual,,
 MAC,"Macao SAR, China",2024,4.5513356,actual,,
 MAC,"Macao SAR, China",2025,4.4502507,actual,,
-MAC,"Macao SAR, China",2026,4.3953193,forecast,4.2414543,4.58754
-MAC,"Macao SAR, China",2027,4.3467993,forecast,4.1001602,4.6772575
-MAC,"Macao SAR, China",2028,4.3027786,forecast,3.9229633,4.7732296
+MAC,"Macao SAR, China",2026,4.3953193,forecast,4.2414543,4.5875393
+MAC,"Macao SAR, China",2027,4.3467993,forecast,4.1001624,4.6772575
+MAC,"Macao SAR, China",2028,4.3027785,forecast,3.9229635,4.7732295
 MAR,Morocco,1990,4.0576064,actual,,
 MAR,Morocco,1991,4.1366732,actual,,
 MAR,Morocco,1992,4.2300618,actual,,
@@ -4315,9 +4315,9 @@ MAR,Morocco,2022,3.7801517,actual,,
 MAR,Morocco,2023,3.9127441,actual,,
 MAR,Morocco,2024,3.9758579,actual,,
 MAR,Morocco,2025,3.9296162,actual,,
-MAR,Morocco,2026,3.9158505,forecast,3.7455012,4.1307488
-MAR,Morocco,2027,3.8964807,forecast,3.6224978,4.26964
-MAR,Morocco,2028,3.875961,forecast,3.4536999,4.4119021
+MAR,Morocco,2026,3.9158504,forecast,3.7455013,4.130748
+MAR,Morocco,2027,3.8964807,forecast,3.6225002,4.26964
+MAR,Morocco,2028,3.875961,forecast,3.4537001,4.4119021
 MDA,Moldova,1990,0.00074299824,actual,,
 MDA,Moldova,1991,0.0017236194,actual,,
 MDA,Moldova,1992,0.017611019,actual,,
@@ -4354,9 +4354,9 @@ MDA,Moldova,2022,6.6020176,actual,,
 MDA,Moldova,2023,6.9579368,actual,,
 MDA,Moldova,2024,7.225633,actual,,
 MDA,Moldova,2025,7.4897651,actual,,
-MDA,Moldova,2026,7.6854943,forecast,7.2879058,8.1918596
-MDA,Moldova,2027,7.8496723,forecast,7.1950712,8.7556246
-MDA,Moldova,2028,7.9996409,forecast,6.9701617,9.3378091
+MDA,Moldova,2026,7.6854943,forecast,7.2879059,8.1918578
+MDA,Moldova,2027,7.8496722,forecast,7.1950769,8.7556245
+MDA,Moldova,2028,7.9996407,forecast,6.9701623,9.337809
 MDG,Madagascar,1990,83.587471,actual,,
 MDG,Madagascar,1991,87.758178,actual,,
 MDG,Madagascar,1992,98.302002,actual,,
@@ -4393,8 +4393,8 @@ MDG,Madagascar,2022,1202.9152,actual,,
 MDG,Madagascar,2023,1257.9907,actual,,
 MDG,Madagascar,2024,1318.7616,actual,,
 MDG,Madagascar,2025,1380.2621,actual,,
-MDG,Madagascar,2026,1421.1063,forecast,1376.9857,1475.9772
-MDG,Madagascar,2027,1452.987,forecast,1379.7754,1550.3381
+MDG,Madagascar,2026,1421.1063,forecast,1376.9857,1475.9771
+MDG,Madagascar,2027,1452.987,forecast,1379.7761,1550.338
 MDG,Madagascar,2028,1479.0017,forecast,1362.8445,1621.2621
 MDV,Maldives,1990,2.0188364,actual,,
 MDV,Maldives,1991,2.3483403,actual,,
@@ -4432,9 +4432,9 @@ MDV,Maldives,2022,7.9270865,actual,,
 MDV,Maldives,2023,7.7791966,actual,,
 MDV,Maldives,2024,7.8082528,actual,,
 MDV,Maldives,2025,7.8685459,actual,,
-MDV,Maldives,2026,7.8488104,forecast,7.5088482,8.2775851
-MDV,Maldives,2027,7.8216803,forecast,7.2740459,8.5672747
-MDV,Maldives,2028,7.7911842,forecast,6.9459358,8.8634046
+MDV,Maldives,2026,7.8488104,forecast,7.5088483,8.2775836
+MDV,Maldives,2027,7.8216802,forecast,7.2740507,8.5672746
+MDV,Maldives,2028,7.7911842,forecast,6.9459364,8.8634046
 MEX,Mexico,1990,1.34958,actual,,
 MEX,Mexico,1991,1.608955,actual,,
 MEX,Mexico,1992,1.799806,actual,,
@@ -4471,9 +4471,9 @@ MEX,Mexico,2022,9.92278,actual,,
 MEX,Mexico,2023,9.751268,actual,,
 MEX,Mexico,2024,9.916562,actual,,
 MEX,Mexico,2025,10.328951,actual,,
-MEX,Mexico,2026,10.464578,forecast,10.117627,10.897103
-MEX,Mexico,2027,10.548045,forecast,9.9808617,11.30529
-MEX,Mexico,2028,10.597615,forecast,9.7102983,11.690877
+MEX,Mexico,2026,10.464578,forecast,10.117627,10.897102
+MEX,Mexico,2027,10.548045,forecast,9.9808667,11.30529
+MEX,Mexico,2028,10.597614,forecast,9.7102989,11.690877
 MHL,Marshall Islands,1990,0.83640317,actual,,
 MHL,Marshall Islands,1991,0.84985401,actual,,
 MHL,Marshall Islands,1992,0.85596187,actual,,
@@ -4510,9 +4510,9 @@ MHL,Marshall Islands,2022,0.86872363,actual,,
 MHL,Marshall Islands,2023,0.90256274,actual,,
 MHL,Marshall Islands,2024,0.93448708,actual,,
 MHL,Marshall Islands,2025,0.942374,actual,,
-MHL,Marshall Islands,2026,0.94571076,forecast,0.89236621,1.0140211
-MHL,Marshall Islands,2027,0.94712781,forecast,0.86114052,1.067228
-MHL,Marshall Islands,2028,0.94795611,forecast,0.81544508,1.1225666
+MHL,Marshall Islands,2026,0.94571076,forecast,0.89236622,1.0140209
+MHL,Marshall Islands,2027,0.94712781,forecast,0.86114128,1.067228
+MHL,Marshall Islands,2028,0.9479561,forecast,0.81544517,1.1225665
 MKD,North Macedonia,1990,0.048205255,actual,,
 MKD,North Macedonia,1991,0.090422354,actual,,
 MKD,North Macedonia,1992,1.2126562,actual,,
@@ -4549,9 +4549,9 @@ MKD,North Macedonia,2022,18.400953,actual,,
 MKD,North Macedonia,2023,19.48322,actual,,
 MKD,North Macedonia,2024,19.575554,actual,,
 MKD,North Macedonia,2025,20.45322,actual,,
-MKD,North Macedonia,2026,20.763,forecast,19.940887,21.79546
-MKD,North Macedonia,2027,20.970387,forecast,19.626569,22.786863
-MKD,North Macedonia,2028,21.131323,forecast,19.029333,23.769366
+MKD,North Macedonia,2026,20.763,forecast,19.940887,21.795456
+MKD,North Macedonia,2027,20.970387,forecast,19.626581,22.786863
+MKD,North Macedonia,2028,21.131323,forecast,19.029335,23.769366
 MLI,Mali,1990,100.79632,actual,,
 MLI,Mali,1991,98.73196,actual,,
 MLI,Mali,1992,98.179119,actual,,
@@ -4588,9 +4588,9 @@ MLI,Mali,2022,202.1802,actual,,
 MLI,Mali,2023,198.94,actual,,
 MLI,Mali,2024,199.98365,actual,,
 MLI,Mali,2025,198.676,actual,,
-MLI,Mali,2026,197.6806,forecast,192.53338,204.04573
-MLI,Mali,2027,196.63098,forecast,188.30816,207.59288
-MLI,Mali,2028,195.60222,forecast,182.66627,211.22157
+MLI,Mali,2026,197.6806,forecast,192.53338,204.04571
+MLI,Mali,2027,196.63098,forecast,188.30823,207.59288
+MLI,Mali,2028,195.60222,forecast,182.66628,211.22157
 MLT,Malta,1990,0.56926092,actual,,
 MLT,Malta,1991,0.56909056,actual,,
 MLT,Malta,1992,0.57618793,actual,,
@@ -4627,9 +4627,9 @@ MLT,Malta,2022,0.55857462,actual,,
 MLT,Malta,2023,0.56416385,actual,,
 MLT,Malta,2024,0.58052085,actual,,
 MLT,Malta,2025,0.58711979,actual,,
-MLT,Malta,2026,0.58906068,forecast,0.57050892,0.61214443
-MLT,Malta,2027,0.58950887,forecast,0.55938193,0.62960357
-MLT,Malta,2028,0.58941122,forecast,0.54247057,0.6469737
+MLT,Malta,2026,0.58906067,forecast,0.57050893,0.61214435
+MLT,Malta,2027,0.58950887,forecast,0.55938219,0.62960356
+MLT,Malta,2028,0.58941122,forecast,0.5424706,0.64697369
 MMR,Myanmar,1990,8.650965,actual,,
 MMR,Myanmar,1991,10.355273,actual,,
 MMR,Myanmar,1992,12.32618,actual,,
@@ -4666,9 +4666,9 @@ MMR,Myanmar,2022,406.83669,actual,,
 MMR,Myanmar,2023,434.64218,actual,,
 MMR,Myanmar,2024,493.05158,actual,,
 MMR,Myanmar,2025,538.16877,actual,,
-MMR,Myanmar,2026,572.41615,forecast,530.86626,626.64773
-MMR,Myanmar,2027,603.49617,forecast,533.36743,704.64232
-MMR,Myanmar,2028,632.47098,forecast,520.19543,787.65721
+MMR,Myanmar,2026,572.41615,forecast,530.86627,626.64754
+MMR,Myanmar,2027,603.49617,forecast,533.36805,704.64232
+MMR,Myanmar,2028,632.47098,forecast,520.19551,787.65721
 MNE,Montenegro,1997,0.21029089,actual,,
 MNE,Montenegro,1998,0.20415694,actual,,
 MNE,Montenegro,1999,0.225786,actual,,
@@ -4698,9 +4698,9 @@ MNE,Montenegro,2022,0.33984281,actual,,
 MNE,Montenegro,2023,0.35580066,actual,,
 MNE,Montenegro,2024,0.35992855,actual,,
 MNE,Montenegro,2025,0.37017116,actual,,
-MNE,Montenegro,2026,0.37395707,forecast,0.35807767,0.39396522
-MNE,Montenegro,2027,0.37643784,forecast,0.35059202,0.41156854
-MNE,Montenegro,2028,0.37845791,forecast,0.33817848,0.4294283
+MNE,Montenegro,2026,0.37395707,forecast,0.35807768,0.39396515
+MNE,Montenegro,2027,0.37643784,forecast,0.35059225,0.41156854
+MNE,Montenegro,2028,0.3784579,forecast,0.3381785,0.4294283
 MNG,Mongolia,1990,1.7534787,actual,,
 MNG,Mongolia,1991,3.2789368,actual,,
 MNG,Mongolia,1992,8.7741934,actual,,
@@ -4737,9 +4737,9 @@ MNG,Mongolia,2022,956.31738,actual,,
 MNG,Mongolia,2023,1122.9469,actual,,
 MNG,Mongolia,2024,1193.6094,actual,,
 MNG,Mongolia,2025,1211.6536,actual,,
-MNG,Mongolia,2026,1249.4482,forecast,1171.3044,1350.2378
-MNG,Mongolia,2027,1285.5858,forecast,1156.437,1468.1675
-MNG,Mongolia,2028,1319.5361,forecast,1116.0403,1592.5583
+MNG,Mongolia,2026,1249.4482,forecast,1171.3044,1350.2375
+MNG,Mongolia,2027,1285.5858,forecast,1156.4381,1468.1675
+MNG,Mongolia,2028,1319.536,forecast,1116.0404,1592.5582
 MOZ,Mozambique,1990,0.84409782,actual,,
 MOZ,Mozambique,1991,1.3150302,actual,,
 MOZ,Mozambique,1992,1.7718671,actual,,
@@ -4776,9 +4776,9 @@ MOZ,Mozambique,2022,23.34324,actual,,
 MOZ,Mozambique,2023,23.656155,actual,,
 MOZ,Mozambique,2024,24.629225,actual,,
 MOZ,Mozambique,2025,24.845944,actual,,
-MOZ,Mozambique,2026,24.994165,forecast,23.498397,26.917297
-MOZ,Mozambique,2027,25.074522,forecast,22.662068,28.466942
-MOZ,Mozambique,2028,25.11722,forecast,21.402624,30.061547
+MOZ,Mozambique,2026,24.994165,forecast,23.498397,26.91729
+MOZ,Mozambique,2027,25.074521,forecast,22.662089,28.466942
+MOZ,Mozambique,2028,25.11722,forecast,21.402626,30.061547
 MRT,Mauritania,1990,3.7267012,actual,,
 MRT,Mauritania,1991,3.990891,actual,,
 MRT,Mauritania,1992,4.1260197,actual,,
@@ -4815,9 +4815,9 @@ MRT,Mauritania,2022,11.167157,actual,,
 MRT,Mauritania,2023,11.178543,actual,,
 MRT,Mauritania,2024,11.305031,actual,,
 MRT,Mauritania,2025,12.166699,actual,,
-MRT,Mauritania,2026,12.446123,forecast,11.64092,13.487307
-MRT,Mauritania,2027,12.617291,forecast,11.307083,14.477493
-MRT,Mauritania,2028,12.727329,forecast,10.70057,15.463871
+MRT,Mauritania,2026,12.446123,forecast,11.64092,13.487304
+MRT,Mauritania,2027,12.617291,forecast,11.307094,14.477493
+MRT,Mauritania,2028,12.727329,forecast,10.700572,15.463871
 MUS,Mauritius,1990,7.5534853,actual,,
 MUS,Mauritius,1991,7.932137,actual,,
 MUS,Mauritius,1992,8.1707354,actual,,
@@ -4854,9 +4854,9 @@ MUS,Mauritius,2022,17.024958,actual,,
 MUS,Mauritius,2023,17.529479,actual,,
 MUS,Mauritius,2024,17.86487,actual,,
 MUS,Mauritius,2025,17.978196,actual,,
-MUS,Mauritius,2026,18.054073,forecast,17.516784,18.7213
-MUS,Mauritius,2027,18.085955,forecast,17.212061,19.245139
-MUS,Mauritius,2028,18.099604,forecast,16.735602,19.764027
+MUS,Mauritius,2026,18.054073,forecast,17.516784,18.721298
+MUS,Mauritius,2027,18.085955,forecast,17.212068,19.245139
+MUS,Mauritius,2028,18.099604,forecast,16.735603,19.764027
 MWI,Malawi,1990,1.4646854,actual,,
 MWI,Malawi,1991,1.6363726,actual,,
 MWI,Malawi,1992,1.8123242,actual,,
@@ -4893,9 +4893,9 @@ MWI,Malawi,2022,322.53533,actual,,
 MWI,Malawi,2023,401.32795,actual,,
 MWI,Malawi,2024,488.22299,actual,,
 MWI,Malawi,2025,583.41558,actual,,
-MWI,Malawi,2026,669.76546,forecast,609.57828,749.97017
-MWI,Malawi,2027,748.95655,forecast,641.83218,908.95661
-MWI,Malawi,2028,822.14385,forecast,644.01295,1081.4947
+MWI,Malawi,2026,669.76545,forecast,609.57829,749.96989
+MWI,Malawi,2027,748.95655,forecast,641.83309,908.95661
+MWI,Malawi,2028,822.14384,forecast,644.01307,1081.4947
 MYS,Malaysia,1990,0.96963203,actual,,
 MYS,Malaysia,1991,0.97153494,actual,,
 MYS,Malaysia,1992,0.97282097,actual,,
@@ -4932,8 +4932,8 @@ MYS,Malaysia,2022,1.5032291,actual,,
 MYS,Malaysia,2023,1.4232348,actual,,
 MYS,Malaysia,2024,1.3986311,actual,,
 MYS,Malaysia,2025,1.3555664,actual,,
-MYS,Malaysia,2026,1.3358265,forecast,1.2906006,1.3922523
-MYS,Malaysia,2027,1.319213,forecast,1.246793,1.4160306
+MYS,Malaysia,2026,1.3358265,forecast,1.2906006,1.3922521
+MYS,Malaysia,2027,1.319213,forecast,1.2467936,1.4160306
 MYS,Malaysia,2028,1.3048609,forecast,1.1933598,1.4425167
 NAM,Namibia,1990,1.4237781,actual,,
 NAM,Namibia,1991,1.4596554,actual,,
@@ -4971,9 +4971,9 @@ NAM,Namibia,2022,6.6733531,actual,,
 NAM,Namibia,2023,6.9305893,actual,,
 NAM,Namibia,2024,7.0536335,actual,,
 NAM,Namibia,2025,7.2773376,actual,,
-NAM,Namibia,2026,7.348361,forecast,6.9816601,7.8143964
-NAM,Namibia,2027,7.3857802,forecast,6.7912929,8.2056001
-NAM,Namibia,2028,7.4047637,forecast,6.4841785,8.5950353
+NAM,Namibia,2026,7.348361,forecast,6.9816602,7.8143948
+NAM,Namibia,2027,7.3857802,forecast,6.7912982,8.2056001
+NAM,Namibia,2028,7.4047636,forecast,6.4841791,8.5950352
 NER,Niger,1990,156.147,actual,,
 NER,Niger,1991,147.05059,actual,,
 NER,Niger,1992,136.29514,actual,,
@@ -5010,9 +5010,9 @@ NER,Niger,2022,207.16184,actual,,
 NER,Niger,2023,206.55668,actual,,
 NER,Niger,2024,216.50418,actual,,
 NER,Niger,2025,203.46464,actual,,
-NER,Niger,2026,200.90474,forecast,190.90659,213.60925
-NER,Niger,2027,198.48761,forecast,182.55425,220.45444
-NER,Niger,2028,196.50474,forecast,172.13885,227.99613
+NER,Niger,2026,200.90474,forecast,190.90659,213.60921
+NER,Niger,2027,198.48761,forecast,182.55439,220.45444
+NER,Niger,2028,196.50474,forecast,172.13886,227.99612
 NGA,Nigeria,1990,2.5598513,actual,,
 NGA,Nigeria,1991,2.9432056,actual,,
 NGA,Nigeria,1992,4.2229879,actual,,
@@ -5049,9 +5049,9 @@ NGA,Nigeria,2022,147.99723,actual,,
 NGA,Nigeria,2023,158.17877,actual,,
 NGA,Nigeria,2024,176.07968,actual,,
 NGA,Nigeria,2025,195.02255,actual,,
-NGA,Nigeria,2026,209.43174,forecast,200.74566,220.36384
-NGA,Nigeria,2027,222.10901,forecast,207.20946,242.32241
-NGA,Nigeria,2028,233.74208,forecast,209.42452,264.42653
+NGA,Nigeria,2026,209.43174,forecast,200.74566,220.3638
+NGA,Nigeria,2027,222.10901,forecast,207.20959,242.32241
+NGA,Nigeria,2028,233.74207,forecast,209.42453,264.42653
 NIC,Nicaragua,1990,0.062825883,actual,,
 NIC,Nicaragua,1991,1.8423808,actual,,
 NIC,Nicaragua,1992,2.2276217,actual,,
@@ -5088,9 +5088,9 @@ NIC,Nicaragua,2022,10.689914,actual,,
 NIC,Nicaragua,2023,11.419948,actual,,
 NIC,Nicaragua,2024,11.960057,actual,,
 NIC,Nicaragua,2025,12.518577,actual,,
-NIC,Nicaragua,2026,12.81864,forecast,12.339286,13.419125
-NIC,Nicaragua,2027,13.040061,forecast,12.250296,14.103094
-NIC,Nicaragua,2028,13.216371,forecast,11.972539,14.767586
+NIC,Nicaragua,2026,12.81864,forecast,12.339286,13.419123
+NIC,Nicaragua,2027,13.040061,forecast,12.250303,14.103093
+NIC,Nicaragua,2028,13.216371,forecast,11.97254,14.767586
 NLD,Netherlands,1990,0.917489,actual,,
 NLD,Netherlands,1991,0.91514,actual,,
 NLD,Netherlands,1992,0.917081,actual,,
@@ -5127,9 +5127,9 @@ NLD,Netherlands,2022,0.714036,actual,,
 NLD,Netherlands,2023,0.730695,actual,,
 NLD,Netherlands,2024,0.731421,actual,,
 NLD,Netherlands,2025,0.746769,actual,,
-NLD,Netherlands,2026,0.74813385,forecast,0.72609578,0.77549221
-NLD,Netherlands,2027,0.74759947,forecast,0.71184004,0.79500548
-NLD,Netherlands,2028,0.74599958,forecast,0.69033846,0.81386165
+NLD,Netherlands,2026,0.74813385,forecast,0.72609579,0.77549212
+NLD,Netherlands,2027,0.74759947,forecast,0.71184036,0.79500547
+NLD,Netherlands,2028,0.74599957,forecast,0.69033849,0.81386164
 NOR,Norway,1990,9.576641,actual,,
 NOR,Norway,1991,9.468258,actual,,
 NOR,Norway,1992,9.198073,actual,,
@@ -5166,9 +5166,9 @@ NOR,Norway,2022,8.371497,actual,,
 NOR,Norway,2023,8.918221,actual,,
 NOR,Norway,2024,9.142143,actual,,
 NOR,Norway,2025,9.451661,actual,,
-NOR,Norway,2026,9.5441684,forecast,9.0468087,10.177881
-NOR,Norway,2027,9.5927745,forecast,8.7870515,10.708703
-NOR,Norway,2028,9.6162394,forecast,8.3700361,11.237905
+NOR,Norway,2026,9.5441684,forecast,9.0468088,10.177879
+NOR,Norway,2027,9.5927744,forecast,8.7870586,10.708703
+NOR,Norway,2028,9.6162393,forecast,8.3700369,11.237905
 NPL,Nepal,1990,6.8545438,actual,,
 NPL,Nepal,1991,7.4620685,actual,,
 NPL,Nepal,1992,8.6447364,actual,,
@@ -5205,9 +5205,9 @@ NPL,Nepal,2022,32.823951,actual,,
 NPL,Nepal,2023,33.472457,actual,,
 NPL,Nepal,2024,33.811252,actual,,
 NPL,Nepal,2025,33.8982,actual,,
-NPL,Nepal,2026,33.983858,forecast,32.836818,35.414784
-NPL,Nepal,2027,34.01807,forecast,32.156257,36.506616
-NPL,Nepal,2028,34.00726,forecast,31.109974,37.583099
+NPL,Nepal,2026,33.983858,forecast,32.836818,35.414779
+NPL,Nepal,2027,34.018069,forecast,32.156274,36.506616
+NPL,Nepal,2028,34.00726,forecast,31.109975,37.583098
 NRU,Naoero,1990,0.46285882,actual,,
 NRU,Naoero,1991,0.51226321,actual,,
 NRU,Naoero,1992,0.59412711,actual,,
@@ -5244,9 +5244,9 @@ NRU,Naoero,2022,1.6389263,actual,,
 NRU,Naoero,2023,1.5343604,actual,,
 NRU,Naoero,2024,1.574193,actual,,
 NRU,Naoero,2025,1.5928709,actual,,
-NRU,Naoero,2026,1.6036085,forecast,1.4328726,1.8358038
-NRU,Naoero,2027,1.60792,forecast,1.3369624,2.0267297
-NRU,Naoero,2028,1.6111761,forecast,1.2032307,2.2361837
+NRU,Naoero,2026,1.6036085,forecast,1.4328726,1.835803
+NRU,Naoero,2027,1.60792,forecast,1.3369647,2.0267297
+NRU,Naoero,2028,1.6111761,forecast,1.2032309,2.2361837
 NZL,New Zealand,1990,1.543486,actual,,
 NZL,New Zealand,1991,1.498887,actual,,
 NZL,New Zealand,1992,1.490943,actual,,
@@ -5283,9 +5283,9 @@ NZL,New Zealand,2022,1.43316,actual,,
 NZL,New Zealand,2023,1.461074,actual,,
 NZL,New Zealand,2024,1.463912,actual,,
 NZL,New Zealand,2025,1.472957,actual,,
-NZL,New Zealand,2026,1.4730603,forecast,1.4279717,1.5291072
-NZL,New Zealand,2027,1.4706644,forecast,1.3975967,1.5677428
-NZL,New Zealand,2028,1.4674003,forecast,1.3537393,1.60643
+NZL,New Zealand,2026,1.4730603,forecast,1.4279717,1.529107
+NZL,New Zealand,2027,1.4706644,forecast,1.3975974,1.5677427
+NZL,New Zealand,2028,1.4674003,forecast,1.3537394,1.60643
 OMN,Oman,1990,0.10783982,actual,,
 OMN,Oman,1991,0.09544328,actual,,
 OMN,Oman,1992,0.094505041,actual,,
@@ -5322,9 +5322,9 @@ OMN,Oman,2022,0.20956478,actual,,
 OMN,Oman,2023,0.1925975,actual,,
 OMN,Oman,2024,0.18655428,actual,,
 OMN,Oman,2025,0.18174371,actual,,
-OMN,Oman,2026,0.17935809,forecast,0.16828903,0.19362104
-OMN,Oman,2027,0.17739906,forecast,0.15980878,0.20222631
-OMN,Oman,2028,0.17573209,forecast,0.14897172,0.211548
+OMN,Oman,2026,0.17935809,forecast,0.16828903,0.19362099
+OMN,Oman,2027,0.17739906,forecast,0.15980893,0.20222631
+OMN,Oman,2028,0.17573209,forecast,0.14897174,0.211548
 PAK,Pakistan,1990,6.2980304,actual,,
 PAK,Pakistan,1991,6.9139695,actual,,
 PAK,Pakistan,1992,7.4495278,actual,,
@@ -5361,9 +5361,9 @@ PAK,Pakistan,2022,46.213379,actual,,
 PAK,Pakistan,2023,56.178289,actual,,
 PAK,Pakistan,2024,67.036914,actual,,
 PAK,Pakistan,2025,68.015453,actual,,
-PAK,Pakistan,2026,71.443609,forecast,66.445208,77.947294
-PAK,Pakistan,2027,74.931715,forecast,66.531773,86.983481
-PAK,Pakistan,2028,78.34537,forecast,64.911477,96.769163
+PAK,Pakistan,2026,71.443609,forecast,66.445209,77.947271
+PAK,Pakistan,2027,74.931714,forecast,66.531846,86.98348
+PAK,Pakistan,2028,78.345369,forecast,64.911485,96.769162
 PAN,Panama,1990,0.51009929,actual,,
 PAN,Panama,1991,0.49584451,actual,,
 PAN,Panama,1992,0.50933255,actual,,
@@ -5400,9 +5400,9 @@ PAN,Panama,2022,0.47838882,actual,,
 PAN,Panama,2023,0.47174324,actual,,
 PAN,Panama,2024,0.4626394,actual,,
 PAN,Panama,2025,0.45183582,actual,,
-PAN,Panama,2026,0.44685014,forecast,0.42702021,0.47189116
-PAN,Panama,2027,0.44231893,forecast,0.41060081,0.48559167
-PAN,Panama,2028,0.43827548,forecast,0.38960271,0.50020795
+PAN,Panama,2026,0.44685014,forecast,0.42702022,0.47189108
+PAN,Panama,2027,0.44231892,forecast,0.41060109,0.48559166
+PAN,Panama,2028,0.43827548,forecast,0.38960274,0.50020794
 PER,Peru,1990,0.073761896,actual,,
 PER,Peru,1991,0.34107721,actual,,
 PER,Peru,1992,0.56444647,actual,,
@@ -5439,9 +5439,9 @@ PER,Peru,2022,1.6914636,actual,,
 PER,Peru,2023,1.7397185,actual,,
 PER,Peru,2024,1.7899027,actual,,
 PER,Peru,2025,1.8359229,actual,,
-PER,Peru,2026,1.8523286,forecast,1.797699,1.9201492
-PER,Peru,2027,1.8616556,forecast,1.7725035,1.9798519
-PER,Peru,2028,1.8671608,forecast,1.7276851,2.0372267
+PER,Peru,2026,1.8523286,forecast,1.797699,1.920149
+PER,Peru,2027,1.8616556,forecast,1.7725043,1.9798518
+PER,Peru,2028,1.8671608,forecast,1.7276852,2.0372267
 PHL,Philippines,1990,7.4870955,actual,,
 PHL,Philippines,1991,8.4295425,actual,,
 PHL,Philippines,1992,8.8913272,actual,,
@@ -5478,9 +5478,9 @@ PHL,Philippines,2022,19.08153,actual,,
 PHL,Philippines,2023,19.247361,actual,,
 PHL,Philippines,2024,19.326553,actual,,
 PHL,Philippines,2025,19.06958,actual,,
-PHL,Philippines,2026,18.957845,forecast,18.498881,19.524235
-PHL,Philippines,2027,18.843496,forecast,18.101472,19.817422
-PHL,Philippines,2028,18.733088,forecast,17.579492,20.1188
+PHL,Philippines,2026,18.957845,forecast,18.498881,19.524233
+PHL,Philippines,2027,18.843496,forecast,18.101478,19.817421
+PHL,Philippines,2028,18.733087,forecast,17.579492,20.1188
 PLW,Palau,1990,0.66805583,actual,,
 PLW,Palau,1991,0.6718026,actual,,
 PLW,Palau,1992,0.68999732,actual,,
@@ -5517,9 +5517,9 @@ PLW,Palau,2022,0.80016843,actual,,
 PLW,Palau,2023,0.84674767,actual,,
 PLW,Palau,2024,0.8532748,actual,,
 PLW,Palau,2025,0.86649786,actual,,
-PLW,Palau,2026,0.86914034,forecast,0.83149685,0.91661775
-PLW,Palau,2027,0.86969074,forecast,0.80880311,0.95258772
-PLW,Palau,2028,0.86934068,forecast,0.77503345,0.98897103
+PLW,Palau,2026,0.86914034,forecast,0.83149685,0.91661759
+PLW,Palau,2027,0.86969073,forecast,0.80880365,0.95258771
+PLW,Palau,2028,0.86934067,forecast,0.77503351,0.98897102
 PNG,Papua New Guinea,1990,0.72710617,actual,,
 PNG,Papua New Guinea,1991,0.75251747,actual,,
 PNG,Papua New Guinea,1992,0.75691084,actual,,
@@ -5556,9 +5556,9 @@ PNG,Papua New Guinea,2022,2.4703491,actual,,
 PNG,Papua New Guinea,2023,2.2787725,actual,,
 PNG,Papua New Guinea,2024,2.2963282,actual,,
 PNG,Papua New Guinea,2025,2.4185828,actual,,
-PNG,Papua New Guinea,2026,2.4589652,forecast,2.3183081,2.639251
-PNG,Papua New Guinea,2027,2.4845217,forecast,2.2558398,2.8044263
-PNG,Papua New Guinea,2028,2.5027319,forecast,2.1481846,2.971009
+PNG,Papua New Guinea,2026,2.4589652,forecast,2.3183082,2.6392504
+PNG,Papua New Guinea,2027,2.4845217,forecast,2.2558418,2.8044262
+PNG,Papua New Guinea,2028,2.5027318,forecast,2.1481848,2.9710089
 POL,Poland,1990,0.265905,actual,,
 POL,Poland,1991,0.399329,actual,,
 POL,Poland,1992,0.541238,actual,,
@@ -5595,9 +5595,9 @@ POL,Poland,2022,1.800275,actual,,
 POL,Poland,2023,1.920474,actual,,
 POL,Poland,2024,1.949414,actual,,
 POL,Poland,2025,1.969559,actual,,
-POL,Poland,2026,1.9860615,forecast,1.9134755,2.0769016
-POL,Poland,2027,1.9983564,forecast,1.8800365,2.1573567
-POL,Poland,2028,2.008935,forecast,1.8240256,2.2389813
+POL,Poland,2026,1.9860615,forecast,1.9134755,2.0769013
+POL,Poland,2027,1.9983564,forecast,1.8800376,2.1573567
+POL,Poland,2028,2.008935,forecast,1.8240257,2.2389813
 PRI,Puerto Rico (US),1990,0.64523104,actual,,
 PRI,Puerto Rico (US),1991,0.64361759,actual,,
 PRI,Puerto Rico (US),1992,0.64548985,actual,,
@@ -5634,9 +5634,9 @@ PRI,Puerto Rico (US),2022,0.78008445,actual,,
 PRI,Puerto Rico (US),2023,0.77719174,actual,,
 PRI,Puerto Rico (US),2024,0.78185755,actual,,
 PRI,Puerto Rico (US),2025,0.77823014,actual,,
-PRI,Puerto Rico (US),2026,0.77272315,forecast,0.74246804,0.81070011
-PRI,Puerto Rico (US),2027,0.76706755,forecast,0.71845333,0.83272488
-PRI,Puerto Rico (US),2028,0.76150941,forecast,0.68657738,0.85543168
+PRI,Puerto Rico (US),2026,0.77272314,forecast,0.74246805,0.81069998
+PRI,Puerto Rico (US),2027,0.76706755,forecast,0.71845376,0.83272487
+PRI,Puerto Rico (US),2028,0.7615094,forecast,0.68657743,0.85543168
 PRT,Portugal,1990,0.475965,actual,,
 PRT,Portugal,1991,0.506832,actual,,
 PRT,Portugal,1992,0.552259,actual,,
@@ -5673,9 +5673,9 @@ PRT,Portugal,2022,0.51669,actual,,
 PRT,Portugal,2023,0.513201,actual,,
 PRT,Portugal,2024,0.515993,actual,,
 PRT,Portugal,2025,0.534218,actual,,
-PRT,Portugal,2026,0.53657102,forecast,0.51876662,0.55876746
-PRT,Portugal,2027,0.53688252,forecast,0.50799033,0.57545835
-PRT,Portugal,2028,0.53623382,forecast,0.49130052,0.59160038
+PRT,Portugal,2026,0.53657102,forecast,0.51876663,0.55876738
+PRT,Portugal,2027,0.53688251,forecast,0.50799059,0.57545834
+PRT,Portugal,2028,0.53623381,forecast,0.49130055,0.59160038
 PRY,Paraguay,1990,314.20494,actual,,
 PRY,Paraguay,1991,380.27261,actual,,
 PRY,Paraguay,1992,424.16011,actual,,
@@ -5712,9 +5712,9 @@ PRY,Paraguay,2022,2650.4337,actual,,
 PRY,Paraguay,2023,2612.6526,actual,,
 PRY,Paraguay,2024,2619.9272,actual,,
 PRY,Paraguay,2025,2627.1179,actual,,
-PRY,Paraguay,2026,2625.1262,forecast,2558.1447,2707.9075
-PRY,Paraguay,2027,2620.037,forecast,2511.3455,2763.0512
-PRY,Paraguay,2028,2612.7841,forecast,2443.3868,2817.0185
+PRY,Paraguay,2026,2625.1262,forecast,2558.1447,2707.9072
+PRY,Paraguay,2027,2620.037,forecast,2511.3465,2763.0511
+PRY,Paraguay,2028,2612.784,forecast,2443.3869,2817.0184
 PSE,West Bank and Gaza,1994,0.57237861,actual,,
 PSE,West Bank and Gaza,1995,0.60427077,actual,,
 PSE,West Bank and Gaza,1996,0.60893186,actual,,
@@ -5747,9 +5747,9 @@ PSE,West Bank and Gaza,2022,0.61664839,actual,,
 PSE,West Bank and Gaza,2023,0.58386481,actual,,
 PSE,West Bank and Gaza,2024,0.63476825,actual,,
 PSE,West Bank and Gaza,2025,0.63425809,actual,,
-PSE,West Bank and Gaza,2026,0.63795688,forecast,0.58663212,0.70557932
-PSE,West Bank and Gaza,2027,0.64034541,forecast,0.55808849,0.76087618
-PSE,West Bank and Gaza,2028,0.64194608,forecast,0.5164546,0.81953116
+PSE,West Bank and Gaza,2026,0.63795688,forecast,0.58663214,0.70557908
+PSE,West Bank and Gaza,2027,0.64034541,forecast,0.5580892,0.76087617
+PSE,West Bank and Gaza,2028,0.64194607,forecast,0.51645468,0.81953116
 QAT,Qatar,1990,1.0640785,actual,,
 QAT,Qatar,1991,0.9788492,actual,,
 QAT,Qatar,1992,0.954879,actual,,
@@ -5786,9 +5786,9 @@ QAT,Qatar,2022,2.6257531,actual,,
 QAT,Qatar,2023,2.296134,actual,,
 QAT,Qatar,2024,2.1726468,actual,,
 QAT,Qatar,2025,2.0472573,actual,,
-QAT,Qatar,2026,2.0071864,forecast,1.8362203,2.2337256
-QAT,Qatar,2027,1.9752118,forecast,1.7070046,2.3719966
-QAT,Qatar,2028,1.9501073,forecast,1.5480661,2.5272055
+QAT,Qatar,2026,2.0071864,forecast,1.8362203,2.2337249
+QAT,Qatar,2027,1.9752118,forecast,1.7070069,2.3719966
+QAT,Qatar,2028,1.9501072,forecast,1.5480664,2.5272055
 ROU,Romania,1990,0.0007002623,actual,,
 ROU,Romania,1991,0.0019982254,actual,,
 ROU,Romania,1992,0.0058583534,actual,,
@@ -5825,9 +5825,9 @@ ROU,Romania,2022,1.7315152,actual,,
 ROU,Romania,2023,1.8149733,actual,,
 ROU,Romania,2024,1.8814796,actual,,
 ROU,Romania,2025,1.9796789,actual,,
-ROU,Romania,2026,2.0312098,forecast,1.946492,2.1378621
-ROU,Romania,2027,2.0703063,forecast,1.9306545,2.2598498
-ROU,Romania,2028,2.1034341,forecast,1.8834111,2.3812508
+ROU,Romania,2026,2.0312098,forecast,1.946492,2.1378617
+ROU,Romania,2027,2.0703063,forecast,1.9306557,2.2598498
+ROU,Romania,2028,2.1034341,forecast,1.8834113,2.3812508
 RUS,Russian Federation,1990,0.00054231653,actual,,
 RUS,Russian Federation,1991,0.0011993377,actual,,
 RUS,Russian Federation,1992,0.018649493,actual,,
@@ -5864,9 +5864,9 @@ RUS,Russian Federation,2022,26.143406,actual,,
 RUS,Russian Federation,2023,26.889304,actual,,
 RUS,Russian Federation,2024,29.033073,actual,,
 RUS,Russian Federation,2025,29.612263,actual,,
-RUS,Russian Federation,2026,30.23191,forecast,28.708829,32.168646
-RUS,Russian Federation,2027,30.73855,forecast,28.241098,34.185841
-RUS,Russian Federation,2028,31.192587,forecast,27.279033,36.259648
+RUS,Russian Federation,2026,30.23191,forecast,28.708829,32.16864
+RUS,Russian Federation,2027,30.73855,forecast,28.24112,34.18584
+RUS,Russian Federation,2028,31.192587,forecast,27.279035,36.259647
 RWA,Rwanda,1990,61.46338,actual,,
 RWA,Rwanda,1991,68.358196,actual,,
 RWA,Rwanda,1992,71.702912,actual,,
@@ -5903,9 +5903,9 @@ RWA,Rwanda,2022,324.72326,actual,,
 RWA,Rwanda,2023,349.80403,actual,,
 RWA,Rwanda,2024,369.1273,actual,,
 RWA,Rwanda,2025,385.46304,actual,,
-RWA,Rwanda,2026,395.94575,forecast,374.01261,423.99903
-RWA,Rwanda,2027,404.6471,forecast,368.55763,454.95382
-RWA,Rwanda,2028,412.18926,forecast,355.55854,486.5912
+RWA,Rwanda,2026,395.94575,forecast,374.01262,423.99893
+RWA,Rwanda,2027,404.6471,forecast,368.55794,454.95381
+RWA,Rwanda,2028,412.18925,forecast,355.55857,486.5912
 SAU,Saudi Arabia,1990,0.895829,actual,,
 SAU,Saudi Arabia,1991,0.90003498,actual,,
 SAU,Saudi Arabia,1992,0.87239603,actual,,
@@ -5942,9 +5942,9 @@ SAU,Saudi Arabia,2022,2.0069488,actual,,
 SAU,Saudi Arabia,2023,1.8930612,actual,,
 SAU,Saudi Arabia,2024,1.8520453,actual,,
 SAU,Saudi Arabia,2025,1.7491026,actual,,
-SAU,Saudi Arabia,2026,1.7232832,forecast,1.6258622,1.8480539
-SAU,Saudi Arabia,2027,1.7008266,forecast,1.5460762,1.917023
-SAU,Saudi Arabia,2028,1.6825199,forecast,1.4468285,1.9932056
+SAU,Saudi Arabia,2026,1.7232832,forecast,1.6258622,1.8480534
+SAU,Saudi Arabia,2027,1.7008266,forecast,1.5460776,1.917023
+SAU,Saudi Arabia,2028,1.6825199,forecast,1.4468287,1.9932056
 SDN,Sudan,1990,0.0038537938,actual,,
 SDN,Sudan,1991,0.0070369403,actual,,
 SDN,Sudan,1992,0.014395593,actual,,
@@ -5981,9 +5981,9 @@ SDN,Sudan,2022,173.56544,actual,,
 SDN,Sudan,2023,217.06459,actual,,
 SDN,Sudan,2024,728.41882,actual,,
 SDN,Sudan,2025,1175.5877,actual,,
-SDN,Sudan,2026,1770.0355,forecast,1533.1685,2103.4285
-SDN,Sudan,2027,2517.0272,forecast,1988.8881,3382.0598
-SDN,Sudan,2028,3370.8361,forecast,2322.3572,5121.727
+SDN,Sudan,2026,1770.0355,forecast,1533.1685,2103.4273
+SDN,Sudan,2027,2517.0272,forecast,1988.8924,3382.0598
+SDN,Sudan,2028,3370.8361,forecast,2322.3579,5121.7271
 SEN,Senegal,1990,172.26019,actual,,
 SEN,Senegal,1991,165.08616,actual,,
 SEN,Senegal,1992,160.07231,actual,,
@@ -6020,9 +6020,9 @@ SEN,Senegal,2022,210.27653,actual,,
 SEN,Senegal,2023,216.8217,actual,,
 SEN,Senegal,2024,212.63931,actual,,
 SEN,Senegal,2025,211.16835,actual,,
-SEN,Senegal,2026,209.56262,forecast,202.35648,218.55874
-SEN,Senegal,2027,208.01444,forecast,196.41831,223.53297
-SEN,Senegal,2028,206.55993,forecast,188.64041,228.71632
+SEN,Senegal,2026,209.56262,forecast,202.35648,218.55871
+SEN,Senegal,2027,208.01443,forecast,196.41841,223.53297
+SEN,Senegal,2028,206.55993,forecast,188.64043,228.71632
 SGP,Singapore,1990,0.97139735,actual,,
 SGP,Singapore,1991,0.98129658,actual,,
 SGP,Singapore,1992,0.97274658,actual,,
@@ -6059,9 +6059,9 @@ SGP,Singapore,2022,0.87089506,actual,,
 SGP,Singapore,2023,0.80144397,actual,,
 SGP,Singapore,2024,0.82791163,actual,,
 SGP,Singapore,2025,0.79088571,actual,,
-SGP,Singapore,2026,0.78200575,forecast,0.74144866,0.83366675
-SGP,Singapore,2027,0.77415255,forecast,0.70943413,0.86374418
-SGP,Singapore,2028,0.76743444,forecast,0.66843402,0.89616904
+SGP,Singapore,2026,0.78200575,forecast,0.74144867,0.83366657
+SGP,Singapore,2027,0.77415255,forecast,0.7094347,0.86374417
+SGP,Singapore,2028,0.76743444,forecast,0.66843409,0.89616904
 SLB,Solomon Islands,1990,1.8904207,actual,,
 SLB,Solomon Islands,1991,1.9610745,actual,,
 SLB,Solomon Islands,1992,2.169651,actual,,
@@ -6098,9 +6098,9 @@ SLB,Solomon Islands,2022,6.1351635,actual,,
 SLB,Solomon Islands,2023,6.0669657,actual,,
 SLB,Solomon Islands,2024,6.1019616,actual,,
 SLB,Solomon Islands,2025,6.2316213,actual,,
-SLB,Solomon Islands,2026,6.2264704,forecast,5.924351,6.6098159
-SLB,Solomon Islands,2027,6.2030714,forecast,5.7173746,6.8710642
-SLB,Solomon Islands,2028,6.1708313,forecast,5.4240407,7.132533
+SLB,Solomon Islands,2026,6.2264704,forecast,5.9243511,6.6098146
+SLB,Solomon Islands,2027,6.2030713,forecast,5.7173789,6.8710641
+SLB,Solomon Islands,2028,6.1708313,forecast,5.4240412,7.132533
 SLE,Sierra Leone,1990,0.026535593,actual,,
 SLE,Sierra Leone,1991,0.058717549,actual,,
 SLE,Sierra Leone,1992,0.10449842,actual,,
@@ -6137,9 +6137,9 @@ SLE,Sierra Leone,2022,3.8448613,actual,,
 SLE,Sierra Leone,2023,4.7925421,actual,,
 SLE,Sierra Leone,2024,5.1651828,actual,,
 SLE,Sierra Leone,2025,5.1588367,actual,,
-SLE,Sierra Leone,2026,5.3574304,forecast,4.9754003,5.8553049
-SLE,Sierra Leone,2027,5.5682108,forecast,4.9322869,6.4830554
-SLE,Sierra Leone,2028,5.777103,forecast,4.7685631,7.1658009
+SLE,Sierra Leone,2026,5.3574304,forecast,4.9754003,5.8553031
+SLE,Sierra Leone,2027,5.5682107,forecast,4.9322924,6.4830553
+SLE,Sierra Leone,2028,5.7771029,forecast,4.7685637,7.1658009
 SLV,El Salvador,1990,0.31245212,actual,,
 SLV,El Salvador,1991,0.32465799,actual,,
 SLV,El Salvador,1992,0.32828002,actual,,
@@ -6176,9 +6176,9 @@ SLV,El Salvador,2022,0.42736784,actual,,
 SLV,El Salvador,2023,0.41995135,actual,,
 SLV,El Salvador,2024,0.41507228,actual,,
 SLV,El Salvador,2025,0.40895349,actual,,
-SLV,El Salvador,2026,0.40517963,forecast,0.39378034,0.41930965
-SLV,El Salvador,2027,0.40168105,forecast,0.38332303,0.42595682
-SLV,El Salvador,2028,0.39850282,forecast,0.37007496,0.43303213
+SLV,El Salvador,2026,0.40517963,forecast,0.39378034,0.4193096
+SLV,El Salvador,2027,0.40168105,forecast,0.38332319,0.42595682
+SLV,El Salvador,2028,0.39850282,forecast,0.37007497,0.43303212
 SMR,San Marino,1997,0.7494309,actual,,
 SMR,San Marino,1998,0.75464566,actual,,
 SMR,San Marino,1999,0.75568399,actual,,
@@ -6206,11 +6206,11 @@ SMR,San Marino,2020,0.70454998,actual,,
 SMR,San Marino,2021,0.70738214,actual,,
 SMR,San Marino,2022,0.67866857,actual,,
 SMR,San Marino,2023,0.70259023,actual,,
-SMR,San Marino,2024,0.70283363,forecast,0.6769995,0.73517238
-SMR,San Marino,2025,0.7012903,forecast,0.65953284,0.75742734
-SMR,San Marino,2026,0.6985757,forecast,0.63391887,0.77906369
-SMR,San Marino,2027,0.69543455,forecast,0.63106845,0.77556063
-SMR,San Marino,2028,0.69219216,forecast,0.62812616,0.77194466
+SMR,San Marino,2024,0.70283363,forecast,0.6769995,0.73517227
+SMR,San Marino,2025,0.7012903,forecast,0.65953321,0.75742733
+SMR,San Marino,2026,0.69857569,forecast,0.63391891,0.77906369
+SMR,San Marino,2027,0.69543454,forecast,0.63106849,0.77556063
+SMR,San Marino,2028,0.69219215,forecast,0.6281262,0.77194466
 SOM,"Somalia, Fed. Rep.",1990,0.34341892,actual,,
 SOM,"Somalia, Fed. Rep.",1991,0.22463795,actual,,
 SOM,"Somalia, Fed. Rep.",1992,0.23710459,actual,,
@@ -6247,9 +6247,9 @@ SOM,"Somalia, Fed. Rep.",2022,0.38547362,actual,,
 SOM,"Somalia, Fed. Rep.",2023,0.39201811,actual,,
 SOM,"Somalia, Fed. Rep.",2024,0.40118311,actual,,
 SOM,"Somalia, Fed. Rep.",2025,0.40575025,actual,,
-SOM,"Somalia, Fed. Rep.",2026,0.40995684,forecast,0.38866812,0.43707618
-SOM,"Somalia, Fed. Rep.",2027,0.41329597,forecast,0.37870142,0.46119244
-SOM,"Somalia, Fed. Rep.",2028,0.41552567,forecast,0.3618565,0.48532751
+SOM,"Somalia, Fed. Rep.",2026,0.40995684,forecast,0.38866812,0.43707609
+SOM,"Somalia, Fed. Rep.",2027,0.41329597,forecast,0.37870172,0.46119244
+SOM,"Somalia, Fed. Rep.",2028,0.41552566,forecast,0.36185654,0.48532751
 SRB,Serbia,1995,1.6560304,actual,,
 SRB,Serbia,1996,3.0180767,actual,,
 SRB,Serbia,1997,3.4979703,actual,,
@@ -6281,9 +6281,9 @@ SRB,Serbia,2022,42.818225,actual,,
 SRB,Serbia,2023,44.7114,actual,,
 SRB,Serbia,2024,45.078864,actual,,
 SRB,Serbia,2025,46.797068,actual,,
-SRB,Serbia,2026,47.520535,forecast,45.861408,49.593032
-SRB,Serbia,2027,48.051595,forecast,45.332264,51.694429
-SRB,Serbia,2028,48.498621,forecast,44.228559,53.786252
+SRB,Serbia,2026,47.520535,forecast,45.861408,49.593025
+SRB,Serbia,2027,48.051595,forecast,45.332288,51.694429
+SRB,Serbia,2028,48.49862,forecast,44.228561,53.786251
 SSD,South Sudan,2021,126.74305,actual,,
 STP,Sao Tome and Principe,1990,0.092422265,actual,,
 STP,Sao Tome and Principe,1991,0.1120573,actual,,
@@ -6321,9 +6321,9 @@ STP,Sao Tome and Principe,2022,9.2951971,actual,,
 STP,Sao Tome and Principe,2023,11.092012,actual,,
 STP,Sao Tome and Principe,2024,12.73535,actual,,
 STP,Sao Tome and Principe,2025,13.867256,actual,,
-STP,Sao Tome and Principe,2026,14.803263,forecast,13.514316,16.515102
-STP,Sao Tome and Principe,2027,15.634617,forecast,13.465799,18.855551
-STP,Sao Tome and Principe,2028,16.423782,forecast,12.967877,21.412991
+STP,Sao Tome and Principe,2026,14.803263,forecast,13.514316,16.515096
+STP,Sao Tome and Principe,2027,15.634617,forecast,13.465818,18.855551
+STP,Sao Tome and Principe,2028,16.423782,forecast,12.967879,21.412991
 SUR,Suriname,1990,0.0020540168,actual,,
 SUR,Suriname,1991,0.0026491014,actual,,
 SUR,Suriname,1992,0.0034939864,actual,,
@@ -6360,9 +6360,9 @@ SUR,Suriname,2022,7.4887453,actual,,
 SUR,Suriname,2023,9.6146427,actual,,
 SUR,Suriname,2024,10.258137,actual,,
 SUR,Suriname,2025,12.01819,actual,,
-SUR,Suriname,2026,13.446925,forecast,11.484517,16.252417
-SUR,Suriname,2027,14.760271,forecast,11.396919,20.415884
-SUR,Suriname,2028,16.015484,forecast,10.638111,25.353289
+SUR,Suriname,2026,13.446925,forecast,11.484517,16.252407
+SUR,Suriname,2027,14.760271,forecast,11.396946,20.415883
+SUR,Suriname,2028,16.015484,forecast,10.638114,25.353289
 SVK,Slovak Republic,1990,0.22220751,actual,,
 SVK,Slovak Republic,1991,0.28932282,actual,,
 SVK,Slovak Republic,1992,0.3146,actual,,
@@ -6399,9 +6399,9 @@ SVK,Slovak Republic,2022,0.487459,actual,,
 SVK,Slovak Republic,2023,0.496348,actual,,
 SVK,Slovak Republic,2024,0.501903,actual,,
 SVK,Slovak Republic,2025,0.512288,actual,,
-SVK,Slovak Republic,2026,0.5143166,forecast,0.49693585,0.53600004
-SVK,Slovak Republic,2027,0.51472474,forecast,0.48651963,0.55242741
-SVK,Slovak Republic,2028,0.51442949,forecast,0.47054981,0.56859231
+SVK,Slovak Republic,2026,0.5143166,forecast,0.49693585,0.53599996
+SVK,Slovak Republic,2027,0.51472473,forecast,0.48651988,0.5524274
+SVK,Slovak Republic,2028,0.51442948,forecast,0.47054983,0.56859231
 SVN,Slovenia,1990,0.034724,actual,,
 SVN,Slovenia,1991,0.065473,actual,,
 SVN,Slovenia,1992,0.197279,actual,,
@@ -6438,9 +6438,9 @@ SVN,Slovenia,2022,0.514727,actual,,
 SVN,Slovenia,2023,0.53794,actual,,
 SVN,Slovenia,2024,0.550461,actual,,
 SVN,Slovenia,2025,0.558308,actual,,
-SVN,Slovenia,2026,0.56056421,forecast,0.53856699,0.58817845
-SVN,Slovenia,2027,0.56123832,forecast,0.52559055,0.60939155
-SVN,Slovenia,2028,0.56128509,forecast,0.5059357,0.63067923
+SVN,Slovenia,2026,0.56056421,forecast,0.538567,0.58817835
+SVN,Slovenia,2027,0.56123832,forecast,0.52559086,0.60939155
+SVN,Slovenia,2028,0.56128508,forecast,0.50593574,0.63067923
 SWE,Sweden,1990,8.882127,actual,,
 SWE,Sweden,1991,9.300106,actual,,
 SWE,Sweden,1992,9.185216,actual,,
@@ -6477,9 +6477,9 @@ SWE,Sweden,2022,8.338151,actual,,
 SWE,Sweden,2023,8.516641,actual,,
 SWE,Sweden,2024,8.490485,actual,,
 SWE,Sweden,2025,8.548493,actual,,
-SWE,Sweden,2026,8.5363322,forecast,8.3249917,8.7973007
-SWE,Sweden,2027,8.5126192,forecast,8.1698794,8.9629413
-SWE,Sweden,2028,8.4851503,forecast,7.9510364,9.1277284
+SWE,Sweden,2026,8.5363321,forecast,8.3249917,8.7972998
+SWE,Sweden,2027,8.5126191,forecast,8.1698825,8.9629412
+SWE,Sweden,2028,8.4851502,forecast,7.9510367,9.1277283
 SWZ,Eswatini,1990,1.1494255,actual,,
 SWZ,Eswatini,1991,1.2094189,actual,,
 SWZ,Eswatini,1992,1.31477,actual,,
@@ -6516,9 +6516,9 @@ SWZ,Eswatini,2022,5.9921596,actual,,
 SWZ,Eswatini,2023,6.1281868,actual,,
 SWZ,Eswatini,2024,6.1863467,actual,,
 SWZ,Eswatini,2025,6.1032268,actual,,
-SWZ,Eswatini,2026,6.0818198,forecast,5.8101382,6.4250127
-SWZ,Eswatini,2027,6.0563179,forecast,5.6191925,6.6530244
-SWZ,Eswatini,2028,6.0304827,forecast,5.3564905,6.8888157
+SWZ,Eswatini,2026,6.0818198,forecast,5.8101383,6.4250116
+SWZ,Eswatini,2027,6.0563178,forecast,5.6191964,6.6530243
+SWZ,Eswatini,2028,6.0304826,forecast,5.356491,6.8888157
 SXM,Sint Maarten (Dutch part),2009,1.370852,actual,,
 SXM,Sint Maarten (Dutch part),2010,1.3696801,actual,,
 SXM,Sint Maarten (Dutch part),2011,1.3459524,actual,,
@@ -6536,9 +6536,9 @@ SXM,Sint Maarten (Dutch part),2022,1.387602,actual,,
 SXM,Sint Maarten (Dutch part),2023,1.3651611,actual,,
 SXM,Sint Maarten (Dutch part),2024,1.3786522,actual,,
 SXM,Sint Maarten (Dutch part),2025,1.3657042,actual,,
-SXM,Sint Maarten (Dutch part),2026,1.3588601,forecast,1.3063637,1.4247154
-SXM,Sint Maarten (Dutch part),2027,1.3522521,forecast,1.2676774,1.4663622
-SXM,Sint Maarten (Dutch part),2028,1.3455429,forecast,1.2148499,1.5091129
+SXM,Sint Maarten (Dutch part),2026,1.35886,forecast,1.3063638,1.4247151
+SXM,Sint Maarten (Dutch part),2027,1.3522521,forecast,1.2676781,1.4663622
+SXM,Sint Maarten (Dutch part),2028,1.3455429,forecast,1.21485,1.5091129
 SYC,Seychelles,1990,3.3625196,actual,,
 SYC,Seychelles,1991,3.1860712,actual,,
 SYC,Seychelles,1992,3.260503,actual,,
@@ -6575,9 +6575,9 @@ SYC,Seychelles,2022,8.1500347,actual,,
 SYC,Seychelles,2023,7.9687739,actual,,
 SYC,Seychelles,2024,8.003449,actual,,
 SYC,Seychelles,2025,7.9879739,actual,,
-SYC,Seychelles,2026,7.9627149,forecast,7.6282795,8.3838814
-SYC,Seychelles,2027,7.9313045,forecast,7.3926052,8.6628709
-SYC,Seychelles,2028,7.8989664,forecast,7.0671302,8.9501856
+SYC,Seychelles,2026,7.9627149,forecast,7.6282796,8.38388
+SYC,Seychelles,2027,7.9313044,forecast,7.39261,8.6628708
+SYC,Seychelles,2028,7.8989663,forecast,7.0671307,8.9501855
 SYR,Syrian Arab Republic,2017,1.3299591,actual,,
 SYR,Syrian Arab Republic,2018,1.4160333,actual,,
 SYR,Syrian Arab Republic,2019,1.6302744,actual,,
@@ -6603,9 +6603,9 @@ TCA,Turks and Caicos Islands,2022,1.0352299,actual,,
 TCA,Turks and Caicos Islands,2023,1.0029506,actual,,
 TCA,Turks and Caicos Islands,2024,0.98677362,actual,,
 TCA,Turks and Caicos Islands,2025,0.96895896,actual,,
-TCA,Turks and Caicos Islands,2026,0.95926431,forecast,0.91884048,1.0101797
-TCA,Turks and Caicos Islands,2027,0.95074178,forecast,0.8859541,1.0387489
-TCA,Turks and Caicos Islands,2028,0.94298445,forecast,0.84335888,1.0689355
+TCA,Turks and Caicos Islands,2026,0.9592643,forecast,0.91884048,1.0101795
+TCA,Turks and Caicos Islands,2027,0.95074177,forecast,0.88595467,1.0387489
+TCA,Turks and Caicos Islands,2028,0.94298443,forecast,0.84335894,1.0689355
 TCD,Chad,1990,110.98313,actual,,
 TCD,Chad,1991,110.65215,actual,,
 TCD,Chad,1992,94.223551,actual,,
@@ -6642,9 +6642,9 @@ TCD,Chad,2022,229.6658,actual,,
 TCD,Chad,2023,213.17838,actual,,
 TCD,Chad,2024,216.02826,actual,,
 TCD,Chad,2025,205.80408,actual,,
-TCD,Chad,2026,203.01533,forecast,192.14452,216.88958
-TCD,Chad,2027,200.59016,forecast,183.28615,224.62372
-TCD,Chad,2028,198.61964,forecast,172.20167,233.14107
+TCD,Chad,2026,203.01533,forecast,192.14452,216.88954
+TCD,Chad,2027,200.59016,forecast,183.28631,224.62371
+TCD,Chad,2028,198.61964,forecast,172.20169,233.14107
 TGO,Togo,1990,141.03975,actual,,
 TGO,Togo,1991,140.07015,actual,,
 TGO,Togo,1992,141.39387,actual,,
@@ -6681,9 +6681,9 @@ TGO,Togo,2022,202.19138,actual,,
 TGO,Togo,2023,200.77393,actual,,
 TGO,Togo,2024,201.23709,actual,,
 TGO,Togo,2025,197.41576,actual,,
-TGO,Togo,2026,195.55502,forecast,189.90092,202.56977
-TGO,Togo,2027,193.81008,forecast,184.70937,205.8623
-TGO,Togo,2028,192.2398,forecast,178.1551,209.38536
+TGO,Togo,2026,195.55502,forecast,189.90092,202.56974
+TGO,Togo,2027,193.81007,forecast,184.70945,205.8623
+TGO,Togo,2028,192.2398,forecast,178.15511,209.38535
 THA,Thailand,1990,8.9631307,actual,,
 THA,Thailand,1991,9.1681496,actual,,
 THA,Thailand,1992,9.3663947,actual,,
@@ -6720,9 +6720,9 @@ THA,Thailand,2022,10.890866,actual,,
 THA,Thailand,2023,10.633894,actual,,
 THA,Thailand,2024,10.466022,actual,,
 THA,Thailand,2025,10.091324,actual,,
-THA,Thailand,2026,9.9396878,forecast,9.7029199,10.231746
-THA,Thailand,2027,9.8108577,forecast,9.4306867,10.309473
-THA,Thailand,2028,9.700901,forecast,9.1129344,10.406397
+THA,Thailand,2026,9.9396878,forecast,9.7029199,10.231745
+THA,Thailand,2027,9.8108576,forecast,9.4306902,10.309473
+THA,Thailand,2028,9.700901,forecast,9.1129348,10.406397
 TJK,Tajikistan,1990,5.2281975e-06,actual,,
 TJK,Tajikistan,1991,1.0095813e-05,actual,,
 TJK,Tajikistan,1992,6.6531098e-05,actual,,
@@ -6759,9 +6759,9 @@ TJK,Tajikistan,2022,2.5715685,actual,,
 TJK,Tajikistan,2023,2.5726436,actual,,
 TJK,Tajikistan,2024,2.7169641,actual,,
 TJK,Tajikistan,2025,2.7689058,actual,,
-TJK,Tajikistan,2026,2.8057057,forecast,2.6530464,3.0007384
-TJK,Tajikistan,2027,2.830239,forecast,2.5822204,3.1752959
-TJK,Tajikistan,2028,2.8504242,forecast,2.4654523,3.3547517
+TJK,Tajikistan,2026,2.8057057,forecast,2.6530464,3.0007377
+TJK,Tajikistan,2027,2.8302389,forecast,2.5822226,3.1752959
+TJK,Tajikistan,2028,2.8504241,forecast,2.4654526,3.3547517
 TKM,Turkmenistan,1990,2.5204891e-07,actual,,
 TKM,Turkmenistan,1991,4.9433347e-07,actual,,
 TKM,Turkmenistan,1992,1.5466218e-05,actual,,
@@ -6798,9 +6798,9 @@ TKM,Turkmenistan,2022,1.5542521,actual,,
 TKM,Turkmenistan,2023,1.4633341,actual,,
 TKM,Turkmenistan,2024,1.5253577,actual,,
 TKM,Turkmenistan,2025,1.5731522,actual,,
-TKM,Turkmenistan,2026,1.5871616,forecast,1.5188083,1.673347
-TKM,Turkmenistan,2027,1.5953071,forecast,1.484241,1.746449
-TKM,Turkmenistan,2028,1.5993983,forecast,1.42684,1.8181369
+TKM,Turkmenistan,2026,1.5871616,forecast,1.5188084,1.6733467
+TKM,Turkmenistan,2027,1.5953071,forecast,1.484242,1.746449
+TKM,Turkmenistan,2028,1.5993983,forecast,1.4268401,1.8181369
 TLS,Timor-Leste,1990,0.2460617,actual,,
 TLS,Timor-Leste,1991,0.24768093,actual,,
 TLS,Timor-Leste,1992,0.2788637,actual,,
@@ -6837,9 +6837,9 @@ TLS,Timor-Leste,2022,0.40875685,actual,,
 TLS,Timor-Leste,2023,0.31232798,actual,,
 TLS,Timor-Leste,2024,0.29581396,actual,,
 TLS,Timor-Leste,2025,0.28646264,actual,,
-TLS,Timor-Leste,2026,0.28111215,forecast,0.23162819,0.354721
-TLS,Timor-Leste,2027,0.27701387,forecast,0.20167783,0.41248426
-TLS,Timor-Leste,2028,0.27357694,forecast,0.16557847,0.48076729
+TLS,Timor-Leste,2026,0.28111215,forecast,0.2316282,0.35472072
+TLS,Timor-Leste,2027,0.27701387,forecast,0.20167842,0.41248426
+TLS,Timor-Leste,2028,0.27357694,forecast,0.16557853,0.4807673
 TON,Tonga,1990,0.61796788,actual,,
 TON,Tonga,1991,0.65430818,actual,,
 TON,Tonga,1992,0.68737359,actual,,
@@ -6876,9 +6876,9 @@ TON,Tonga,2022,1.6496525,actual,,
 TON,Tonga,2023,1.7080752,actual,,
 TON,Tonga,2024,1.8162875,actual,,
 TON,Tonga,2025,1.7881627,actual,,
-TON,Tonga,2026,1.7971707,forecast,1.7270787,1.8851365
-TON,Tonga,2027,1.8026203,forecast,1.6888157,1.9562771
-TON,Tonga,2028,1.8048269,forecast,1.6279034,2.0264915
+TON,Tonga,2026,1.7971707,forecast,1.7270787,1.8851362
+TON,Tonga,2027,1.8026203,forecast,1.6888167,1.9562771
+TON,Tonga,2028,1.8048269,forecast,1.6279035,2.0264915
 TTO,Trinidad and Tobago,1990,2.5009833,actual,,
 TTO,Trinidad and Tobago,1991,2.4572104,actual,,
 TTO,Trinidad and Tobago,1992,2.236335,actual,,
@@ -6915,9 +6915,9 @@ TTO,Trinidad and Tobago,2022,4.2385879,actual,,
 TTO,Trinidad and Tobago,2023,3.5761928,actual,,
 TTO,Trinidad and Tobago,2024,3.5054167,actual,,
 TTO,Trinidad and Tobago,2025,3.4263511,actual,,
-TTO,Trinidad and Tobago,2026,3.3779574,forecast,3.1375352,3.6912335
-TTO,Trinidad and Tobago,2027,3.3378222,forecast,2.9573249,3.8850608
-TTO,Trinidad and Tobago,2028,3.3036057,forecast,2.7279028,4.0959961
+TTO,Trinidad and Tobago,2026,3.3779574,forecast,3.1375352,3.6912325
+TTO,Trinidad and Tobago,2027,3.3378221,forecast,2.9573283,3.8850608
+TTO,Trinidad and Tobago,2028,3.3036057,forecast,2.7279031,4.0959961
 TUN,Tunisia,1990,0.39792864,actual,,
 TUN,Tunisia,1991,0.41199713,actual,,
 TUN,Tunisia,1992,0.42574404,actual,,
@@ -6954,9 +6954,9 @@ TUN,Tunisia,2022,0.84500825,actual,,
 TUN,Tunisia,2023,0.87372494,actual,,
 TUN,Tunisia,2024,0.89535825,actual,,
 TUN,Tunisia,2025,0.91244706,actual,,
-TUN,Tunisia,2026,0.92156652,forecast,0.8902192,0.96068387
-TUN,Tunisia,2027,0.9274075,forecast,0.87625962,0.99580752
-TUN,Tunisia,2028,0.93107873,forecast,0.85115385,1.0297962
+TUN,Tunisia,2026,0.92156651,forecast,0.8902192,0.96068373
+TUN,Tunisia,2027,0.92740749,forecast,0.87626007,0.99580751
+TUN,Tunisia,2028,0.93107871,forecast,0.8511539,1.0297962
 TUR,Turkiye,1990,0.001186,actual,,
 TUR,Turkiye,1991,0.001822,actual,,
 TUR,Turkiye,1992,0.002916,actual,,
@@ -6993,9 +6993,9 @@ TUR,Turkiye,2022,4.517801,actual,,
 TUR,Turkiye,2023,7.350289,actual,,
 TUR,Turkiye,2024,11.554529,actual,,
 TUR,Turkiye,2025,16.203626,actual,,
-TUR,Turkiye,2026,21.600579,forecast,18.035713,26.826151
-TUR,Turkiye,2027,27.170274,forecast,20.215595,39.369859
-TUR,Turkiye,2028,32.440219,forecast,20.320585,54.850169
+TUR,Turkiye,2026,21.600579,forecast,18.035714,26.826131
+TUR,Turkiye,2027,27.170273,forecast,20.21565,39.369858
+TUR,Turkiye,2028,32.440218,forecast,20.320592,54.850168
 TUV,Tuvalu,1990,0.83911338,actual,,
 TUV,Tuvalu,1991,0.8331173,actual,,
 TUV,Tuvalu,1992,0.87437623,actual,,
@@ -7032,9 +7032,9 @@ TUV,Tuvalu,2022,1.476745,actual,,
 TUV,Tuvalu,2023,1.528251,actual,,
 TUV,Tuvalu,2024,1.5226274,actual,,
 TUV,Tuvalu,2025,1.5811522,actual,,
-TUV,Tuvalu,2026,1.6067391,forecast,1.535263,1.6970096
-TUV,Tuvalu,2027,1.6266294,forecast,1.509706,1.7861803
-TUV,Tuvalu,2028,1.6400988,forecast,1.4575298,1.8724767
+TUV,Tuvalu,2026,1.6067391,forecast,1.535263,1.6970093
+TUV,Tuvalu,2027,1.6266294,forecast,1.5097071,1.7861803
+TUV,Tuvalu,2028,1.6400988,forecast,1.4575299,1.8724767
 TZA,Tanzania,1990,57.873801,actual,,
 TZA,Tanzania,1991,69.215838,actual,,
 TZA,Tanzania,1992,82.541974,actual,,
@@ -7071,9 +7071,9 @@ TZA,Tanzania,2022,752.8976,actual,,
 TZA,Tanzania,2023,743.75288,actual,,
 TZA,Tanzania,2024,752.55657,actual,,
 TZA,Tanzania,2025,764.36044,actual,,
-TZA,Tanzania,2026,763.51698,forecast,728.52977,807.77229
-TZA,Tanzania,2027,761.20971,forecast,704.87171,838.2873
-TZA,Tanzania,2028,758.23128,forecast,671.38278,869.20241
+TZA,Tanzania,2026,763.51698,forecast,728.52977,807.77214
+TZA,Tanzania,2027,761.20971,forecast,704.87221,838.2873
+TZA,Tanzania,2028,758.23127,forecast,671.38284,869.20241
 UGA,Uganda,1990,190.24679,actual,,
 UGA,Uganda,1991,231.90515,actual,,
 UGA,Uganda,1992,328.92451,actual,,
@@ -7110,9 +7110,9 @@ UGA,Uganda,2022,1178.5588,actual,,
 UGA,Uganda,2023,1213.1972,actual,,
 UGA,Uganda,2024,1242.4954,actual,,
 UGA,Uganda,2025,1271.5153,actual,,
-UGA,Uganda,2026,1279.8908,forecast,1226.7608,1346.7617
-UGA,Uganda,2027,1283.7325,forecast,1197.5415,1400.6712
-UGA,Uganda,2028,1284.7927,forecast,1151.0135,1453.6161
+UGA,Uganda,2026,1279.8908,forecast,1226.7608,1346.7615
+UGA,Uganda,2027,1283.7325,forecast,1197.5423,1400.6712
+UGA,Uganda,2028,1284.7927,forecast,1151.0136,1453.6161
 UKR,Ukraine,1990,4.2265757e-06,actual,,
 UKR,Ukraine,1991,8.0173059e-06,actual,,
 UKR,Ukraine,1992,0.00014644466,actual,,
@@ -7149,9 +7149,9 @@ UKR,Ukraine,2022,9.1975558,actual,,
 UKR,Ukraine,2023,10.63211,actual,,
 UKR,Ukraine,2024,11.616403,actual,,
 UKR,Ukraine,2025,12.935398,actual,,
-UKR,Ukraine,2026,14.053988,forecast,12.887783,15.595188
-UKR,Ukraine,2027,15.091202,forecast,13.093393,18.033605
-UKR,Ukraine,2028,16.093042,forecast,12.854948,20.710347
+UKR,Ukraine,2026,14.053988,forecast,12.887783,15.595183
+UKR,Ukraine,2027,15.091202,forecast,13.09341,18.033605
+UKR,Ukraine,2028,16.093042,forecast,12.85495,20.710346
 URY,Uruguay,1990,0.56021892,actual,,
 URY,Uruguay,1991,1.0881656,actual,,
 URY,Uruguay,1992,1.6982684,actual,,
@@ -7188,9 +7188,9 @@ URY,Uruguay,2022,26.18473,actual,,
 URY,Uruguay,2023,26.273918,actual,,
 URY,Uruguay,2024,26.710334,actual,,
 URY,Uruguay,2025,27.108347,actual,,
-URY,Uruguay,2026,27.285877,forecast,26.449691,28.325331
-URY,Uruguay,2027,27.387983,forecast,26.025646,29.198123
-URY,Uruguay,2028,27.432631,forecast,25.305299,30.03505
+URY,Uruguay,2026,27.285877,forecast,26.449692,28.325328
+URY,Uruguay,2027,27.387982,forecast,26.025658,29.198122
+URY,Uruguay,2028,27.432631,forecast,25.3053,30.035049
 USA,United States,1990,1,actual,,
 USA,United States,1991,1,actual,,
 USA,United States,1992,1,actual,,
@@ -7266,9 +7266,9 @@ UZB,Uzbekistan,2022,2738.9446,actual,,
 UZB,Uzbekistan,2023,3004.9921,actual,,
 UZB,Uzbekistan,2024,3362.9786,actual,,
 UZB,Uzbekistan,2025,3677.1786,actual,,
-UZB,Uzbekistan,2026,3968.0277,forecast,3721.4953,4285.8499
-UZB,Uzbekistan,2027,4241.4863,forecast,3818.1461,4839.4867
-UZB,Uzbekistan,2028,4499.0877,forecast,3809.5979,5423.0242
+UZB,Uzbekistan,2026,3968.0277,forecast,3721.4954,4285.8488
+UZB,Uzbekistan,2027,4241.4862,forecast,3818.1498,4839.4866
+UZB,Uzbekistan,2028,4499.0876,forecast,3809.5983,5423.0242
 VCT,St. Vincent and the Grenadines,1990,1.3971727,actual,,
 VCT,St. Vincent and the Grenadines,1991,1.4166993,actual,,
 VCT,St. Vincent and the Grenadines,1992,1.4202529,actual,,
@@ -7305,9 +7305,9 @@ VCT,St. Vincent and the Grenadines,2022,1.3983081,actual,,
 VCT,St. Vincent and the Grenadines,2023,1.392692,actual,,
 VCT,St. Vincent and the Grenadines,2024,1.3991992,actual,,
 VCT,St. Vincent and the Grenadines,2025,1.4271876,actual,,
-VCT,St. Vincent and the Grenadines,2026,1.4269715,forecast,1.3740066,1.4932993
-VCT,St. Vincent and the Grenadines,2027,1.4235857,forecast,1.3380003,1.5387229
-VCT,St. Vincent and the Grenadines,2028,1.4182619,forecast,1.2857478,1.583392
+VCT,St. Vincent and the Grenadines,2026,1.4269715,forecast,1.3740067,1.4932991
+VCT,St. Vincent and the Grenadines,2027,1.4235857,forecast,1.338001,1.5387229
+VCT,St. Vincent and the Grenadines,2028,1.4182619,forecast,1.2857479,1.583392
 VEN,"Venezuela, RB",1990,1.2078854e-13,actual,,
 VEN,"Venezuela, RB",1991,1.4209149e-13,actual,,
 VEN,"Venezuela, RB",1992,1.7824707e-13,actual,,
@@ -7394,9 +7394,9 @@ VNM,Viet Nam,2022,6942.5522,actual,,
 VNM,Viet Nam,2023,6839.7711,actual,,
 VNM,Viet Nam,2024,6954.9782,actual,,
 VNM,Viet Nam,2025,6990.8707,actual,,
-VNM,Viet Nam,2026,6980.3164,forecast,6805.1129,7196.7456
-VNM,Viet Nam,2027,6958.7647,forecast,6674.7496,7332.1715
-VNM,Viet Nam,2028,6932.0338,forecast,6489.7798,7464.6122
+VNM,Viet Nam,2026,6980.3163,forecast,6805.1129,7196.7448
+VNM,Viet Nam,2027,6958.7646,forecast,6674.7521,7332.1714
+VNM,Viet Nam,2028,6932.0337,forecast,6489.78,7464.612
 VUT,Vanuatu,1990,77.334748,actual,,
 VUT,Vanuatu,1991,82.485847,actual,,
 VUT,Vanuatu,1992,82.894996,actual,,
@@ -7433,9 +7433,9 @@ VUT,Vanuatu,2022,108.31282,actual,,
 VUT,Vanuatu,2023,105.11943,actual,,
 VUT,Vanuatu,2024,108.03518,actual,,
 VUT,Vanuatu,2025,105.96635,actual,,
-VUT,Vanuatu,2026,105.33281,forecast,102.03695,109.43286
-VUT,Vanuatu,2027,104.68799,forecast,99.372174,111.75984
-VUT,Vanuatu,2028,104.0376,forecast,95.804335,114.12805
+VUT,Vanuatu,2026,105.33281,forecast,102.03695,109.43284
+VUT,Vanuatu,2027,104.68799,forecast,99.372221,111.75984
+VUT,Vanuatu,2028,104.0376,forecast,95.80434,114.12805
 WSM,Samoa,1990,0.79982675,actual,,
 WSM,Samoa,1991,0.82094437,actual,,
 WSM,Samoa,1992,0.87140808,actual,,
@@ -7472,9 +7472,9 @@ WSM,Samoa,2022,1.5583725,actual,,
 WSM,Samoa,2023,1.6054013,actual,,
 WSM,Samoa,2024,1.6984939,actual,,
 WSM,Samoa,2025,1.7541382,actual,,
-WSM,Samoa,2026,1.7763972,forecast,1.6988783,1.8742038
-WSM,Samoa,2027,1.7895064,forecast,1.6632892,1.9614567
-WSM,Samoa,2028,1.79719,forecast,1.6008082,2.0465387
+WSM,Samoa,2026,1.7763972,forecast,1.6988784,1.8742035
+WSM,Samoa,2027,1.7895063,forecast,1.6632904,1.9614567
+WSM,Samoa,2028,1.79719,forecast,1.6008083,2.0465387
 XKX,Kosovo,2008,0.30922469,actual,,
 XKX,Kosovo,2009,0.29862203,actual,,
 XKX,Kosovo,2010,0.31389641,actual,,
@@ -7493,9 +7493,9 @@ XKX,Kosovo,2022,0.36069682,actual,,
 XKX,Kosovo,2023,0.36370056,actual,,
 XKX,Kosovo,2024,0.36287104,actual,,
 XKX,Kosovo,2025,0.36296956,actual,,
-XKX,Kosovo,2026,0.36177808,forecast,0.35289997,0.37273831
-XKX,Kosovo,2027,0.36040994,forecast,0.3460254,0.37930183
-XKX,Kosovo,2028,0.3589677,forecast,0.33656641,0.38590152
+XKX,Kosovo,2026,0.36177808,forecast,0.35289997,0.37273827
+XKX,Kosovo,2027,0.36040994,forecast,0.34602554,0.37930183
+XKX,Kosovo,2028,0.3589677,forecast,0.33656643,0.38590152
 YEM,"Yemen, Rep.",1990,6.1141481,actual,,
 YEM,"Yemen, Rep.",1991,6.6233977,actual,,
 YEM,"Yemen, Rep.",1992,7.3288021,actual,,
@@ -7556,9 +7556,9 @@ ZAF,South Africa,2022,7.2757558,actual,,
 ZAF,South Africa,2023,7.3440068,actual,,
 ZAF,South Africa,2024,7.4657192,actual,,
 ZAF,South Africa,2025,7.5113285,actual,,
-ZAF,South Africa,2026,7.5443273,forecast,7.2853448,7.8676189
-ZAF,South Africa,2027,7.5576002,forecast,7.1369968,8.1204105
-ZAF,South Africa,2028,7.5581003,forecast,6.9035023,8.3673357
+ZAF,South Africa,2026,7.5443273,forecast,7.2853448,7.8676178
+ZAF,South Africa,2027,7.5576002,forecast,7.1370005,8.1204104
+ZAF,South Africa,2028,7.5581002,forecast,6.9035027,8.3673356
 ZMB,Zambia,1990,0.009566476,actual,,
 ZMB,Zambia,1991,0.017827366,actual,,
 ZMB,Zambia,1992,0.046282988,actual,,
@@ -7595,9 +7595,9 @@ ZMB,Zambia,2022,6.382824,actual,,
 ZMB,Zambia,2023,6.5917528,actual,,
 ZMB,Zambia,2024,7.3589908,actual,,
 ZMB,Zambia,2025,8.0627665,actual,,
-ZMB,Zambia,2026,8.6351715,forecast,8.1196088,9.2979297
-ZMB,Zambia,2027,9.1581834,forecast,8.2790787,10.39405
-ZMB,Zambia,2028,9.6438803,forecast,8.22081,11.537286
+ZMB,Zambia,2026,8.6351715,forecast,8.1196088,9.2979274
+ZMB,Zambia,2027,9.1581833,forecast,8.2790863,10.39405
+ZMB,Zambia,2028,9.6438801,forecast,8.2208109,11.537286
 ZWE,Zimbabwe,1990,0.00029790053,actual,,
 ZWE,Zimbabwe,1991,0.00026862975,actual,,
 ZWE,Zimbabwe,1992,0.00022553362,actual,,
@@ -7634,6 +7634,6 @@ ZWE,Zimbabwe,2022,0.085172884,actual,,
 ZWE,Zimbabwe,2023,0.71331295,actual,,
 ZWE,Zimbabwe,2024,8.3332806,actual,,
 ZWE,Zimbabwe,2025,14.104321,actual,,
-ZWE,Zimbabwe,2026,21.786746,forecast,17.865006,27.651798
-ZWE,Zimbabwe,2027,31.722974,forecast,22.913236,47.708959
-ZWE,Zimbabwe,2028,43.421884,forecast,25.952803,77.389486
+ZWE,Zimbabwe,2026,21.786746,forecast,17.865007,27.651777
+ZWE,Zimbabwe,2027,31.722976,forecast,22.913307,47.708961
+ZWE,Zimbabwe,2028,43.421889,forecast,25.952816,77.389497
